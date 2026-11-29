@@ -1,0 +1,5589 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T05:18+09:00",
+ "hours": 28,
+ "stats": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_sent": 11,
+  "failed_batches": 0,
+  "cluster_requests": 1,
+  "enrich": {
+   "mode": "body",
+   "stories": 9,
+   "ok": 5,
+   "partial": 1,
+   "none": 3,
+   "refilled": 1,
+   "image": 9,
+   "merged": 0,
+   "secs": 66,
+   "decode_ok": 13,
+   "decode_ng": 1
+  },
+  "summary": {
+   "requests": 2,
+   "done": 9,
+   "failed": 0,
+   "dropped_fields": 0,
+   "demoted": 1
+  },
+  "final": {
+   "region": 0,
+   "review": 4,
+   "promo": 0,
+   "big": [
+    "消費税減税法案:15本/11媒体"
+   ],
+   "not_counted": {}
+  }
+ },
+ "counts": {
+  "S": 1,
+  "A": 7,
+  "B": 122,
+  "C": 62
+ },
+ "stories": [
+  {
+   "story": "消費税減税法案",
+   "level": "S",
+   "summary": "消費税減税と価格巡り政府が値下がり明言できず業界身構え",
+   "why": "消費税率変更時の価格設定や表示に直結するため。",
+   "tags": [
+    "制度・法令",
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "熊本日日新聞社",
+    "沖縄タイムス社",
+    "佐賀新聞",
+    "日本海新聞",
+    "西日本新聞me",
+    "中国新聞デジタル",
+    "Yahoo!ニュース",
+    "読売新聞",
+    "NHKニュース"
+   ],
+   "latest": "2026-11-30T05:14:18+09:00",
+   "articles": [
+    {
+     "id": "c5266a3d54b7",
+     "title": "消費税減税法案 会期末まで2週間切る 論戦や与野党協議活発に",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BWC1yeW9MMDBkbndsOVgwVEpweWZTakFZdFdsdURER1pROUdEbXVja0k3SVFwTkhGWXVfa3phU19rWUxEU0VfMWRhMkZISHhmbnVvU1dXaDc4WE9OcDA0?oc=5",
+     "source": "NHKニュース",
+     "published": "2026-11-30T05:14:18+09:00",
+     "level": "A",
+     "src_url": "https://news.web.nhk/newsweb/na/nd-20261130de83390"
+    },
+    {
+     "id": "9421995ffa70",
+     "title": "与野党 消費減税法案巡り攻防激化",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fbHFCSE9IUkNKLU4yQlg4dU9KVkV4aVkxb2Jpd3hFT0lJZEVqNlVTRHZ5Z2g3OTdFWU9DMDRzb3ZLd2pJOG91c2xGckYwRWot?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T16:51:14+09:00",
+     "level": "A",
+     "src_url": "https://news.yahoo.co.jp/pickup/6604426"
+    },
+    {
+     "id": "e48143b405b2",
+     "title": "消費税減税と価格を巡る主な発言 - 【消費減税】政府、値下がり明言できず 首相のけん制、業界身構え - 写真・画像(2/3)",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2X29Bek0xMWgyUTJKVVBtOUlpdzdpSXZ0ZC1uOGsxeTBiTzBvT2lRUXhDY0czdVI1ZVJGaEZPVlVsYWc5NkI2bnBCaFlTd1pzX185TFBnSQ?oc=5",
+     "source": "西日本新聞me",
+     "published": "2026-11-29T15:41:11+09:00",
+     "level": "A",
+     "src_url": "https://www.nishinippon.co.jp/image/1107798/"
+    },
+    {
+     "id": "45d7eaffc9fb",
+     "title": "消費税減税関連法案 与党 成立へ協力を 野党 負担増など懸念",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V1hoTHNjQnJZWHZvRHVJLXg3TFhnLWctb1BQTDR4Tl9FMUdOUE9yTGRNN3FTZmdaWjRtNmVkYm1xbzF4ckU3OWhfNF9xeF91ekExNlJyTXVCb0NzOHNz?oc=5",
+     "source": "NHKニュース",
+     "published": "2026-11-29T12:12:06+09:00",
+     "level": "A",
+     "src_url": "https://news.web.nhk/newsweb/na/nd-20261129de83181"
+    },
+    {
+     "id": "7c1b7cf7b475",
+     "title": "消費税減税法案の攻防は最終盤、野党はあすの参院審議再開は拒否…与党内で会期延長論広がる (読売新聞オンライン)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2VMb05vUkZuZWV1V3RBX2Y5MHRHQ2VJR2pOQTdxSkhFRVFNQVp4RHhzM3gtSWtUamduYkNaRUZldjRIdUJoWlpHUGtjdnlSemdQZlJTaFlrdnJkQ002Y0NUbnk5Y3VKeXdqLTlsaDY5bWVERWRDa2RXYWJtNjVkSXdiR1F6eGJCRk10amR3?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T11:33:15+09:00",
+     "level": "A"
+    },
+    {
+     "id": "bf85bc7a86c0",
+     "title": "【消費減税】政府、値下がり明言できず 首相のけん制、業界身構え（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZRXJnV3dCWGFXbXBXVnBBOEk2MmNZNEk1UGRxZVJRNUNqT25lQkZicFUzYVBMcjV1RXpmTGsxZElMVm45RGl1d0hhdzgyN0k?oc=5",
+     "source": "熊本日日新聞社",
+     "published": "2026-11-29T10:11:54+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-11-30:消費税減税法案",
+   "first_seen": "2026-11-28",
+   "theme": "消費税減税法案",
+   "big": 15,
+   "level_before_boost": "A",
+   "boosted": true,
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83390/20261130de83390_E0000222621_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "消費税減税法案を巡る国会審議と与野党の攻防",
+    "when": "会期末まで2週間切る",
+    "me": "価格設定や販促の前提が変わる可能性があるため動向を注視する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "大手カーシェアで660万件の個人情報流出、弁護士が解説",
+   "why": "100万件超の大規模な個人情報流出事故のため。",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "Excite エキサイト"
+   ],
+   "latest": "2026-11-29T06:12:00+09:00",
+   "articles": [
+    {
+     "id": "cd40abe3b702",
+     "title": "大手カーシェアサービスで660万件の個人情報流出 免許証情報の悪用が心配です もし銀行口座やカードを作られたら…【弁護士が解説】",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11dnNiQlRVRVl6bHI5UUFpalJ6VHFFRlVXdEdudW91TDQzS3BsS3pnei1MUGFDbnpOTzZ4bUQydVgzbXpqX3RPWVVHbWRZc21TLWVHRm8wT3ZYaS10XzJ5V0J3WTNhWFVCeXFIYlJJYmpNemNJUmY4Wg?oc=5",
+     "source": "Excite エキサイト",
+     "published": "2026-11-29T06:12:00+09:00",
+     "level": "A",
+     "src_url": "http://www.excite.co.jp/news/article/maidonanews_1499518810096075131/"
+    }
+   ],
+   "key": "2026-11-30:cd40abe3b702",
+   "theme": "",
+   "body": "ok",
+   "image": "https://p.potaufeu.asahi.com/de9b-p/picture/31500293/a017e0caf9119cc47e6729799c0161ba.jpg",
+   "refill": {
+    "source": "maidonanews.jp",
+    "title": "大手カーシェアサービスで660万件の個人情報流出 免許証情報の悪用が心配です もし銀行口座やカードを作られたら…【弁護士が解説】",
+    "url": "https://maidonanews.jp/article/17003273",
+    "sim": 1.0
+   },
+   "quick": {
+    "what": "大手カーシェアで660万件の個人情報流出が発生",
+    "when": "2026年9月公表",
+    "me": "顧客情報の管理体制や本人確認方法の動向を再点検する。"
+   },
+   "points": [
+    "大手カーシェアサービスで最大約660万件の個人情報が流出し、免許証画像も含まれていた。",
+    "カードや口座の不正開設リスクがあるが、本人申告の登録などの対策が解説されている。",
+    "本人確認におけるスマホ撮影方式は、法改正により原則廃止される予定となっている。"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "影響と対策",
+    "impact": [
+     "競合調査"
+    ]
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "家具のオカムラが電子棚札参入、食品減税の値札切り替え負担軽減へ",
+   "why": "減税時の価格・値札変更対応の参考になるため。",
+   "tags": [
+    "新商品・サービス",
+    "税・価格"
+   ],
+   "company": "オカムラ",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "日本経済新聞"
+   ],
+   "latest": "2026-11-29T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "279b45659397",
+     "title": "家具のオカムラが電子棚札参入 食品減税の値札切り替え負担を軽減",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZmZkZ3M5TnpfOWs4SE8wQW5OLWdPdnhUQVhMdDZzNEpTdS1sejNVNDZoaDNrcGQ0bURJZHFPVGRiZFcwbi0zVUhOOFAxY1lmV2dUVjRwTE1OS3ZKTlNUQzY3MDhsaGVGQzNQNQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-29T11:00:00+09:00",
+     "level": "A",
+     "src_url": "https://www.nikkei.com/article/DGXZQOUC256B90V21C26A1000000/"
+    }
+   ],
+   "key": "2026-11-30:279b45659397",
+   "theme": "",
+   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3932484025112026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=19bc67773a7564e687150a8181d90e9e",
+   "body": "none",
+   "quick": {
+    "what": "家具のオカムラが電子棚札に参入し、食品減税時の値札切り替え負担を軽減",
+    "when": "記事に記載なし",
+    "me": "実店舗を持つ場合は値札管理の効率化手法として動向を把握する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": true
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "フェリシモ、不正アクセスで顧客情報167万件漏洩の恐れ",
+   "why": "大規模なECの個人情報流出事例として警戒が必要。",
+   "tags": [
+    "セキュリティ",
+    "EC・販促"
+   ],
+   "company": "フェリシモ",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "日本経済新聞"
+   ],
+   "latest": "2026-11-29T15:24:06+09:00",
+   "articles": [
+    {
+     "id": "dfbc8e7f933d",
+     "title": "フェリシモ、顧客情報167万件漏洩の恐れ 不正アクセスで",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PclgwQ09GcWxFa1h1ZTNrR1ZPeWg2YzExbWZiLUMtcW5yRTluaW9sS2tUVkJYTE1EU214ZGx0Qi1rSFd3ZUdYUENpck1FQWY4Z1p6cEdxem5RNlhBU3F0YUFZMm5kd3FIVjRpTg?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-29T15:24:06+09:00",
+     "level": "A",
+     "src_url": "https://www.nikkei.com/article/DGXZQOUF290890Z21C26A1000000/"
+    }
+   ],
+   "key": "2026-11-30:dfbc8e7f933d",
+   "theme": "",
+   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3950834029112026000000-2.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=a80b35987213b9869c945e2604c5e855",
+   "body": "none",
+   "quick": {
+    "what": "フェリシモで不正アクセスにより顧客情報167万件漏洩の恐れ",
+    "when": "記事に記載なし",
+    "me": "自社ECサイトにおけるセキュリティ体制や顧客情報の管理状況を再点検する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "洋服の青山、ゼニア生地採用の最上級ハンドメイドスーツ発売",
+   "why": "直接競合の高価格帯商品の展開動向として重要。",
+   "tags": [
+    "競合",
+    "新商品・サービス"
+   ],
+   "company": "青山商事",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "山陽新聞"
+   ],
+   "latest": "2026-11-29T15:32:17+09:00",
+   "articles": [
+    {
+     "id": "32d3e1fdd449",
+     "title": "『洋服の青山』最上級ブランド「HILTON（ヒルトン）」から伊・ゼニア社の銘品「ELECTA」を採用した本格ハンドメイドスーツが登場",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xTkxOcDNKekxIemJCYnY5NmQzR2hmOVUyUUhZZlFPM191aENWX3M2RnZqa1J5elgzMzBBQ2x4MWVFYndXa1lnNmVSeGhMSllxNHc?oc=5",
+     "source": "山陽新聞",
+     "published": "2026-11-29T15:32:17+09:00",
+     "level": "A",
+     "src_url": "https://www.sanyonews.jp/article/2023748"
+    }
+   ],
+   "key": "2026-11-30:32d3e1fdd449",
+   "theme": "",
+   "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/115161/455/resize/d115161-455-ec58cbcf972db8570761-0.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "洋服の音がゼニア生地採用のハンドメイドスーツ発売",
+    "when": "記事に記載なし",
+    "me": "競合の最高級ラインの動向や価格設定を自社の参考にする。"
+   },
+   "points": [
+    "洋服の青山が最上級ブランド「HILTON」からプレミアムラインのハンドメイドスーツを発売した。",
+    "表地には伊ゼニア社のシワになりにくい「ELECTA」を採用し、高級感と復元性を両立している。",
+    "限定70店舗および公式オンラインストアで、税込152,900円で販売されている。"
+   ],
+   "diagram": {
+    "type": "change",
+    "title": "商品概要",
+    "rows": [
+     {
+      "label": "価格",
+      "before": "記事に記載なし",
+      "after": "152,900円（税込）"
+     },
+     {
+      "label": "展開店舗",
+      "before": "記事に記載なし",
+      "after": "限定70店舗・公式オンラインストア"
+     }
+    ]
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "NHK文化センター、約121万人の個人情報漏洩を公表",
+   "why": "100万件以上の大規模な個人情報漏洩のため。",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "朝日新聞"
+   ],
+   "latest": "2026-11-29T21:12:14+09:00",
+   "articles": [
+    {
+     "id": "68fc545ce949",
+     "title": "NHK文化センター、講座受講者ら約121万人の個人情報漏洩を公表",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iOXA0Z3JzdGVWOTFxYmJ6Yk5famxZd0tPWGJLMlh3RzVpMy1idEdLU3RIVUdYS214bGlGUnNadjcySmdtMnhYcGd2QUE2NWdPTzNKbi0yMnp4T3c2YWhvNTdVbEJsYkU?oc=5",
+     "source": "朝日新聞",
+     "published": "2026-11-29T21:12:14+09:00",
+     "level": "A",
+     "src_url": "https://www.asahi.com/articles/ASVCY40WVVCYUCVL01NM.html"
+    }
+   ],
+   "key": "2026-11-30:68fc545ce949",
+   "theme": "",
+   "image": "https://imgopt.asahi.com/ogp/AS20261129003540_comm.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "NHK文化センターが約121万人の個人情報漏洩を公表",
+    "when": "2026年11月29日",
+    "me": "顧客情報を扱うEC・販促担当としてセキュリティ体制を再確認する。"
+   },
+   "points": [
+    "NHK文化センターのホームページがサイバー攻撃を受け、約121万人分の個人情報が漏洩した。",
+    "会員番号、氏名、住所、電話番号などが対象で、口座番号やカード情報は含まれていない。",
+    "安全性の確認と対策が完了するまで、ホームページの公開が停止されている。"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "影響と対応",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "Francfrancの会員情報が最大約598万件流出か",
+   "why": "ECサイト運営に関わる大規模な情報漏えいのため",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "LIMO | くらしとお金の経済メディア"
+   ],
+   "latest": "2026-11-29T23:03:00+09:00",
+   "articles": [
+    {
+     "id": "dfc679cc9fe9",
+     "title": "Francfrancの会員情報が最大約「598万件」流出の可能性、氏名や生年月日など。クレジットカード情報とパスワードの流出は確認されず",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52WmxOaTBBekNLWFVrd1VzcXdNUmFoQjhSemM1MS11aTlpWTI0OXUwQlJQX1ZoZnFRRHRnVk9hSTVvbk9tcENUUEY1WHc?oc=5",
+     "source": "LIMO | くらしとお金の経済メディア",
+     "published": "2026-11-29T23:03:00+09:00",
+     "level": "A",
+     "src_url": "https://limo.media/articles/-/147400"
+    }
+   ],
+   "key": "2026-11-30:dfc679cc9fe9",
+   "theme": "",
+   "image": "https://img.limo.media/mw/3b3801aa12ac18b31fd8bb3a7dc299c5124681.jpg?v=1&variant=ogp",
+   "body": "ok",
+   "quick": {
+    "what": "Francfrancの外部サービス経由で最大約598万件の会員情報流出の可能性",
+    "when": "2026年11月17日発表",
+    "me": "自社ECでの外部連携や類似の不正アクセス対策を確認し、不審な連絡への注意を促す。"
+   },
+   "points": [
+    "会員情報は最大約598万件、購入履歴データは最大約400万件が流出した可能性",
+    "氏名、生年月日、ユーザーID、都道府県・市区町村などが対象",
+    "クレジットカード情報とログインパスワードの流出は確認されていない",
+    "不審な連絡のURLや添付ファイルを開かないよう注意喚起が必要"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "業務への影響",
+    "impact": [
+     "EC基盤",
+     "メルマガ"
+    ]
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "タンスのゲン、ShopifyのAIでEC運営を効率化",
+   "why": "自社ECの効率化施策の参考になるため。",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "タンスのゲン",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "日本経済新聞"
+   ],
+   "latest": "2026-11-30T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "dc8425a6dbb5",
+     "title": "タンスのゲン、ShopifyのAIでEC運営を効率化 データ集計5分に短縮",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hLXZhb3RYN3l4NlFEWm9sZkdBdXczTVZ5dHFqaEtHTllDN3daTjY2anllS2V6RWE5SFc5b2VpZExoQ1k4Q1ZHVTdUZE1aN25KaDAycUVNcmZqNjgwZnltWGJrdGl0M0ZtemtnaQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-30T05:00:00+09:00",
+     "level": "A",
+     "src_url": "https://www.nikkei.com/article/DGXZQOUC160JM0W6A111C2000000/"
+    }
+   ],
+   "key": "2026-11-30:dc8425a6dbb5",
+   "theme": "",
+   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3883767016112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=5f9a5d8cac25ba64530c93c3007169f1",
+   "body": "none",
+   "quick": {
+    "what": "タンスのゲンがShopifyのAIを活用しEC運営のデータを効率化",
+    "when": "記事に記載なし",
+    "me": "自社EC基盤でのAI機能活用やデータ集計の効率化手法の参考にする。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "減税・定数減を巡り年内成立へ国会延長論",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "四国新聞"
+   ],
+   "latest": "2026-11-29T04:48:01+09:00",
+   "articles": [
+    {
+     "id": "34c352c56315",
+     "title": "減税・定数減、首相に難題 年内成立へ国会延長論",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXpTbWpmZVNiUWptQ2pCM1Q5Q0ZMOVRTZUZ5QWVSN1FDVnY1VFRCd3dYQzVDOFFfLThwcGZ3dVZXQjY0WFVZOHM4eHlDcC0yVUdPNzFBRENjbmtQQ2IzcUhoZEd2Z1huWmdmVjhHQmtkaVFsaDZGWDN6SGRpcGdJbTA2WVRkelFP?oc=5",
+     "source": "四国新聞",
+     "published": "2026-11-29T04:48:01+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:34c352c56315",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費税減税前に1〜3月の食品値上げが続出",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "北國新聞"
+   ],
+   "latest": "2026-11-29T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "9e7e7fb09322",
+     "title": "食品値上げ１～３月続出 「消費税１％」前に 減税効果相殺の１０％超上昇も｜経済｜全国のニュース",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZckJzNnNNbWpiRF9jZEgydVFLWGxNa1pZampBNmt6aS1XS1Q1eW8yU2diaDR2dXB5VTdlQ2NyZjFlRC1nODRqR2c0V1hFRXFvQTZOb1ZjZw?oc=5",
+     "source": "北國新聞",
+     "published": "2026-11-29T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:9e7e7fb09322",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費税減税法案の攻防、国会会期延長論広がる",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "読売新聞"
+   ],
+   "latest": "2026-11-29T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "e51b167bcec5",
+     "title": "消費税減税法案 攻防 終盤国会 与党 会期延長論広がる 野党 関氏へ追及緩めず",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95aC1mcGpNU1BNUmxOVDlVQWM2a0J2OGlxazI3RDJhUktCWHM3bnlPdEwtcWNxMTBPZ2NTTHg2M3gzTG9HZWdBLWJvTDVmX21WbFE4RUFuc3VCeUZnWTRqMHlpWQ?oc=5",
+     "source": "読売新聞",
+     "published": "2026-11-29T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:e51b167bcec5",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "食品の駆け込み値上げ、減税前の1〜3月に相次ぐ",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "琉球新報デジタル"
+   ],
+   "latest": "2026-11-29T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "db85c5370d26",
+     "title": "食品、駆け込み値上げ 減税前の１～３月相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBN25MbFg1dlB3dkFSVG1SZnhxNVV5cW5fbll4c09HcmJiamZoVjFyVXkzOXVFM3hhVkFUdHhucUZsR0E1d00teTdQSXctTjJnMjdKbmVqSWlfdXY3MTBSTDlR?oc=5",
+     "source": "琉球新報デジタル",
+     "published": "2026-11-29T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:db85c5370d26",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "食品値上げ1〜3月相次ぎ、減税効果相殺の懸念も",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "聖教新聞"
+   ],
+   "latest": "2026-11-29T05:09:35+09:00",
+   "articles": [
+    {
+     "id": "cf2bcab6afe4",
+     "title": "食品値上げ 1～3月相次ぐ 減税効果相殺の10％超も",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41Y1lWUDBfNEg3YUNBTlEyOWVaMUV6T1d1V3NFME1wcVNvUjV3dmVoLXBkdTQ1VVlsRVNDNmNJT2x1UXBXNFp1YzBjdU1pRGlheHdLLWtPaU8zd3BuWU1CRFJfU25TZ2FWNTl5bHZPVXhadVh4bFBrTA?oc=5",
+     "source": "聖教新聞",
+     "published": "2026-11-29T05:09:35+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:cf2bcab6afe4",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Google Chrome脆弱性修正と1Passwordの不正アクセス",
+   "why": "利用ツールの脆弱性やセキュリティリスクへの対応のため。",
+   "tags": [
+    "セキュリティ",
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia"
+   ],
+   "latest": "2026-11-29T06:00:00+09:00",
+   "articles": [
+    {
+     "id": "854300615457",
+     "title": "「Google Chrome 158」に初のセキュリティアップデート 深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZy14VHl6UWhvV19fT3llaGpEUHpndmNVZEZJUjZ1NzNjQVRvel85dzlhUDV6QTZ0dTE0YnF1MmdtaGF5Z2t5MGk3SFFnM3FLdEdjYTRuMmtIUGp0dmVMdzlDMlVmYkdsMFRpZlJvSdIBaEFVX3lxTE9kXzlHeEYtdWc3R3BUUHh3UW5TUkNUNXZqQWJpckp4MjBJMTFuSTdwSkV6N2ItLVZLV1FCODZxSzNnOGNuS1M4c2dlenBLSmQtdHJfUlVIcm5Pb0ppOEhFNlVLdG9iNV9p?oc=5",
+     "source": "ITmedia",
+     "published": "2026-11-29T06:00:00+09:00",
+     "level": "S",
+     "src_url": "https://www.itmedia.co.jp/pcuser/articles/2611/29/news006.html"
+    }
+   ],
+   "key": "2026-11-30:854300615457",
+   "theme": "",
+   "image": "https://image.itmedia.co.jp/pcuser/articles/2611/29/cover_news006.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "Chrome脆弱性修正と1Passwordの不正アクセス",
+    "when": "2026年11月23日、25日",
+    "me": "直接の業務影響はないが、利用ツールの安全性を確認する。"
+   },
+   "points": [
+    "Google Chromeの安定版に深刻度最大の脆弱性が判明し、アップデートが配信された。",
+    "1Passwordがバックエンドの不正アクセスを受け、一部ユーザーの会員情報が流出した。",
+    "保管庫の中身やマスターキーへの影響はなく、ユーザー側の設定変更は不要とされている。"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "業務への影響",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "level_orig": "S",
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの冬の新作アイテムを紹介",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T06:00:00+09:00",
+   "articles": [
+    {
+     "id": "88fe3b28415c",
+     "title": "＜トレンド・着心地＞妥協しない！【しまむらマニア】のこだわり満載♡『冬の新作』",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcUFGbnBmYTJPX2g5aV9OQThrSlR1Z245NVpYbXdPamJVTFZvaS1uUm9IdVZMa0g4QmtIOXVKVkJLMXJQQ3J1QXNVdUxxY3Qxd190MEJySEkzQkh3MFhVcDNvMFJSMy1WeEtnQ0o2UjBZNzduckNWOFlUQ2ltTHRfWE53dkV2eklxTzREWWEwQk4xTWY5aVBtd1VwN1FtQ2JVMWlsNlZmanFvTUFlRXhDM0JUcUZvYUZoa3fSAboBQVVfeXFMTnFBRm5wZmEyT19oOWlfTkE4a0pUdWduOTVaWG13T2piVUxWb2ktblJvSHVWTGtIOEJrSDl1SlZCSzFyUENydUFzVXVMcWN0MXdfdDBCckhJM0JIdzBYVXAzbzBSUjMtVnhLZ0NKNlIwWTc3bnJDVjhZVENpbUx0X1hOd3ZFdnpJcU80RFlhMEJOMU1mOWlQbXdVcDdRbUNiVTFpbDZWZmpxb01BZUV4QzNCVHFGb2FGaGt3?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T06:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:88fe3b28415c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "博報堂とShopifyに見るAIに選ばれる商品戦略",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ビジネスジャーナル"
+   ],
+   "latest": "2026-11-29T06:00:58+09:00",
+   "articles": [
+    {
+     "id": "d075ce3d3bb7",
+     "title": "もはや「驚くほど軽い」では売れなくなる…博報堂×Shopifyに見る「AIに選ばれる商品」",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkdjh0M29Tb0tvQkRXNGIwOUZHTFBHaURxNHBPWUhpd1ZvYTl3bC02V2RoaGtPMzBGRjRVeDBjVUpDOE41OGItN0ZDY3Y1RDdVT0JkZmQxd2x2MlE?oc=5",
+     "source": "ビジネスジャーナル",
+     "published": "2026-11-29T06:00:58+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:d075ce3d3bb7",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費税減税前に1〜3月の食品値上げが相次ぐ",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "西日本新聞me"
+   ],
+   "latest": "2026-11-29T06:07:28+09:00",
+   "articles": [
+    {
+     "id": "0353e3553f2c",
+     "title": "主な値上げ - 消費減税前に駆け込み？食品値上げ相次ぐ 減税効果相殺の10％超の上昇率も 1～3月、人件費など高騰で - 写真・画像(1/1)",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VMUhpTURtSFBvZmswYUp2NnR5MEtyVzFQTFd2dnNHYk1rQW95bmxqblNaeUJiMU5RT3p5UzFIM19CeVVHc2VEMzlJVGdpNE5rMWQ3ejRROA?oc=5",
+     "source": "西日本新聞me",
+     "published": "2026-11-29T06:07:28+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:0353e3553f2c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "減税法案の造反や更迭を巡る政界の動向",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T06:12:16+09:00",
+   "articles": [
+    {
+     "id": "d6f47f7b4eb9",
+     "title": "高市首相が更迭断行、“参院のドン”石井準一は減税法案に造反するのか「石井氏に従う議員が10人ほどいる」《官邸は警戒ムード、新幹事長は戦々恐々》（文春オンライン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUlZvdEdfamdfWWRZUEg4dWYtRjRKRnNoalRiNzNQWTIyUk9jZlZEZzE5VU1kcHJXcFFHSVNud0UxdUo3VXdxa0Nld21KX20wemF3dWhjTmNfNVRFRHdQRjIxRlZSVXJpek5yUm5RdlktNG85N2tEZnNWTEhDSzg?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T06:12:16+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:d6f47f7b4eb9",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "仏で物価高対策求める4万人デモが7週連続で発生",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "福井新聞社",
+    "西日本新聞me",
+    "佐賀新聞"
+   ],
+   "latest": "2026-11-29T06:31:55+09:00",
+   "articles": [
+    {
+     "id": "73c06e15b7ae",
+     "title": "仏４万人デモ、７週末連続 物価高対策、女性暴力反対 | 全国のニュース",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXdXZCa3hLeXhRNDdPbVVVY21jR056azMyOTRUMnNHOXBWOWZ6eGNQaHNXQlJoNFdWZVZEaVgyS1Jwb3VBaWkzb2dUd1dLc2ZHWjg2VXVZUmNTWF9oWnc?oc=5",
+     "source": "福井新聞社",
+     "published": "2026-11-29T06:31:55+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:73c06e15b7ae",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費税減税と価格を巡る主な発言や食品業界の動向",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "西日本新聞me"
+   ],
+   "latest": "2026-11-29T06:49:34+09:00",
+   "articles": [
+    {
+     "id": "cde06ac798e2",
+     "title": "消費税減税と価格を巡る主な発言 - 消費減税へ官民手探り「もはや社会実験」 値下がり明言できない首相、食品業界は恨み節も - 写真・画像(2/2)",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NcEdaQ0VvWjgzSlVTSThXRUVxc1JlTmdSWVk3S3ZPZ1ZZY3V3eklGdllkN05lNnNxanFYVEZPZGZuNzdoY3hxOU02SHJkSFZzNzgzNEtpRQ?oc=5",
+     "source": "西日本新聞me",
+     "published": "2026-11-29T06:49:34+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:cde06ac798e2",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "焼肉店の倒産が高止まり、食材高騰と大手参入など影響",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T07:03:27+09:00",
+   "articles": [
+    {
+     "id": "036da22c4b43",
+     "title": "11月29日 “いい肉の日”「焼肉店」の倒産が高止まり ～食材高騰と大手参入、消費減税も立ちはだかる～（東京商工リサーチ）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZk5mNzRidkc1VXlLSnh1dXdKSXpydzNLZjZxSVlIT0t0M2RRWHlvTjNwZ0dkVmZuc2JEZzdMWXByWWZNTndGNUpoTmdfTWhBN004eVVrZmhFMkZJV0lrUkdDbVk3SENPVFZNVjNvSl9TNU1iMV93QkJGbmtLems?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T07:03:27+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:036da22c4b43",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "韓国銀行の政策金利引き上げ後の物価動向",
+   "why": "",
+   "tags": [
+    "為替・金利"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "BigGo ファイナンス"
+   ],
+   "latest": "2026-11-29T07:05:00+09:00",
+   "articles": [
+    {
+     "id": "b3b913560baa",
+     "title": "韓国銀行が政策金利3.25%に引き上げ後、初の物価指標…半導体の業績給与に起因する物価圧力が試金石に",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsZ2JnYlBlSDJNSm05cC10TlFybVB1dGhQNlFjQlBkVzZ3VUhmZFZ6SHFfb3o5NzRqYS1md0QtYTlTMWktR18tNlFId3ZvYlhsWlpMbXFnNTV6S0hlVGtoUXBsNWVIQjA0LUtEWjNYRDl6cWZO?oc=5",
+     "source": "BigGo ファイナンス",
+     "published": "2026-11-29T07:05:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:b3b913560baa",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日銀金融政策決定会合の日程と預金金利への影響",
+   "why": "",
+   "tags": [
+    "為替・金利",
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T07:05:33+09:00",
+   "articles": [
+    {
+     "id": "64c9d883c782",
+     "title": "日銀会合は12月17〜18日、前回の利上げで三菱UFJ銀行の普通預金は年0.50％に。1000万円なら利息は年3万9843円",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45SXdPQTQ1WXp2cXh1N0NxU2tMQktXSUJYaDA3YWpQNXVYZk5iSkxEUkpPU0VwUjkxX21Dd0ZMMFItcmlrVFFUSmZXajFvYnItV3VJYzFBeFl0Smpjbm92a2RObllvQW9vMHBXakV6ZkVReVg2emlCVk1Vc0FFcEU?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T07:05:33+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:64c9d883c782",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロ、47都道府県ごとのご当地キティデザイン展開",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T07:15:00+09:00",
+   "articles": [
+    {
+     "id": "2ed20249a9e4",
+     "title": "【ユニクロ】47都道府県ごとデザインに「これは欲しい（ハート）」…の声！ ご当地キティで自分グッズ（LASISA）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKTDE2bURBVW9nQ0o0N1J5RTRkS0FuRUltM2NOQnBwUXhDbWFlVWNfYkpwdnV4dllld2E5dVd4RVRESXlWbUFKR3I4blowZE1NOEM1enh5aUg2cWx2T2p3RlRWbkw1UFdXcGRXV1NZMlhiYkxXNUQtTDZUTWJ6Yjg?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T07:15:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:2ed20249a9e4",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "減税・定数減を巡る首相の難題と野党の協力",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "山陰中央新報デジタル",
+    "琉球新報デジタル"
+   ],
+   "latest": "2026-11-29T07:21:35+09:00",
+   "articles": [
+    {
+     "id": "4872cc0577f1",
+     "title": "減税・定数減、首相に難題 年内対処、野党の協力必須",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0aVNmN1RDaFh5LUJLdS1vN2dCWnFjcmRkSG9hYWZDMHpoQUdyX1VEalh4RFJsWGhqOHhzZXJKc09XRHZHdy12RFZ5MEJFak5ETnNpazlxdU4tRHc?oc=5",
+     "source": "山陰中央新報デジタル",
+     "published": "2026-11-29T07:21:35+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:4872cc0577f1",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "北九州市平尾台のコンサートで利用者情報流出か",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "au Webポータル"
+   ],
+   "latest": "2026-11-29T07:32:27+09:00",
+   "articles": [
+    {
+     "id": "8a066f9e886a",
+     "title": "電子チケット販売 利用者情報流出か 北九州市・平尾台のコンサート",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PMHB2NThkUXAwQ2tDRUQ5OTFmVjJxbW1qTUhtNS05aXBRd2prUEdJeFB4YnYyUGxSajJkM3gwRmhyeDdtc2pVamhVM3M4cHJ2V2hDSjlGWHgyY0J3OEpteVlKN05MU1AtVW9PYWtR?oc=5",
+     "source": "au Webポータル",
+     "published": "2026-11-29T07:32:27+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:8a066f9e886a",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの1100円巾着を紹介",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T07:47:52+09:00",
+   "articles": [
+    {
+     "id": "f3fcbe65edd6",
+     "title": "【しまむら】の赤い1100円巾着→開けたら…… 「しまむらありがとう」大興奮の中身に「これほしかった！」 (ねとらぼ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGIzTE9hbFhDU3Mxd1hTMlJ5UEtneWM4VGRZMHBrRTJTTVRkcl8xdkVkSlluWE1sVmtrUHFIUDVHeFZxZXhuT01sMU55RmtVU2VrV0pHcDlrSHViM2RsLUU2cjFLOVBuaHZBZFM5SXB0X2dtYXNBdjRZb2pwc1ZzOVZITDFnSmdMQlJubVdB?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T07:47:52+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:f3fcbe65edd6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの2189円ボアジャケットを紹介",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T07:50:00+09:00",
+   "articles": [
+    {
+     "id": "45b44b2817fd",
+     "title": "「思わず頬をすりすりしたくなる」 しまむらの“2189円ボアジャケット” 「着た瞬間からぬくぬく」「風をほぼ通さない」 (ねとらぼ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZy13OTFSVkhmeUw4SHBiQVdpWVJTWGtJTlV1ZTNFLXk5aHVhbS1HRWJzMGVfVlRTM1hLcWkydXNqTTdycElTV1ZzR3VNQmowcWxOQ3JucVVUcG5tTDZjNTF2czhWN3daSjZ4cnRIZEl1MjZHU3YtZW05Q2g4OWJybFhzV01XTk83a3c4UzZR?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T07:50:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:45b44b2817fd",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの1軍トップス紹介記事",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T08:00:00+09:00",
+   "articles": [
+    {
+     "id": "f76a1d65ce41",
+     "title": "「着回し力抜群」「これは推せる」【しまむら】大人がヘビロテしたい『1軍トップス』",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTNFaEl2VDZaUlFKb1g4Q2d0dnhadTZvbXluZG9UWWxXdlEwa3FxT2N3UVFjWU1jQmpFRVB4RWtuQTF5TjMwUFBTaURBZkRpSnJxTXN6cG0yMmFmOXdSeHllWU9uNGFySFpKTC0wRWgtY1ZVc2NNSWtyd255c09xbDR1Mm9JM28wdVlZNlVFcDdXYTUxZmR5VmQtVDRyVW1SN3BtTXBERdIBpwFBVV95cUxPUTNFaEl2VDZaUlFKb1g4Q2d0dnhadTZvbXluZG9UWWxXdlEwa3FxT2N3UVFjWU1jQmpFRVB4RWtuQTF5TjMwUFBTaURBZkRpSnJxTXN6cG0yMmFmOXdSeHllWU9uNGFySFpKTC0wRWgtY1ZVc2NNSWtyd255c09xbDR1Mm9JM28wdVlZNlVFcDdXYTUxZmR5VmQtVDRyVW1SN3BtTXBERQ?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T08:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:f76a1d65ce41",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの新作ダウン、軽さと暖かさを両立した本格派モデル",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "MEN'S NON-NO WEB"
+   ],
+   "latest": "2026-11-29T08:04:48+09:00",
+   "articles": [
+    {
+     "id": "eb8a4c12662f",
+     "title": "【ユニクロの新作ダウン】750フィルパワーなのに約400g！驚きの軽さを誇る本格派／ライトダウンボリュームジャケット - MEN'S NON-NO WEB",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uNzVBWlhOTDhhd1Jmdk5Da3ZaOGVZOEJySnNJTjVMamRLU0ZrOE5lZmcwRF95N2NOMzhQOXRxN2hfeUpHVk8yVmZLcGFBdzZrTGloZnV0c3EwR2x4UHBDaA?oc=5",
+     "source": "MEN'S NON-NO WEB",
+     "published": "2026-11-29T08:04:48+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-11-30:eb8a4c12662f",
+   "theme": "",
+   "capped": "review"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのフリースがSNSでバズり中",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T08:44:25+09:00",
+   "articles": [
+    {
+     "id": "87b934e3b252",
+     "title": "「2着買って2着買い足しました」 ユニクロの“フリース”がSNSでバズり中！ 「暖かいのに着ぶくれせずゴワゴワもしない」「日中5度位はアウターなしでいけます」 (ねとらぼ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkdOTGlVcWgwbWNiOUtYNVN5cFc1TXFaMXB5XzkwaWJ5UVRiQV9QQ1ViNDBnZWIwSWZIeWs1YTFjNmVjWVlZRmhKelZIZnhEYkhzNWhSOXdoc1ZlRDFaQUYtVklQaFhrcjlMVXdveHdTSUVIdnZCaldOUEZTd0lBVVlIdE85ZllINzNCOFl3?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T08:44:25+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:87b934e3b252",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのふんわりフリースの値下げが高評価",
+   "why": "",
+   "tags": [
+    "新商品・サービス",
+    "競合"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T08:45:00+09:00",
+   "articles": [
+    {
+     "id": "c4f724cac7b6",
+     "title": "「暖かさも最高」【値下げ】ユニクロのふんわりフリースが高評価「デザインが素敵で一目ぼれ」「軽いので気軽に羽織れる」",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTllpTkE3TkozVHFPMVlpOXN2Y3RkQ3hTcVpuOV9GQkdET3U4SmtianN6MzBocmtsTUdoVnVkdjhRZWdaM2owbHdKdThJMC13d2R0X19idFN0S2Nvd3lCRWpzX0R0cnlfcEhsQ2xiOHhLeE1kVHNsSVhGbFVUQ19CT3U4T3VKdHNRdEFMQjJn?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T08:45:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:c4f724cac7b6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ブリーザーが呼吸を整える機能性インナー開発",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-11-29T08:59:00+09:00",
+   "articles": [
+    {
+     "id": "fee9cbf7c9bb",
+     "title": "ブリーザーが呼吸を整えるインナー開発 “プレカバリーウェア”で市場創出",
+     "url": "https://www.fashionsnap.com/article/2026-11-29/breather-dodai-precovery/",
+     "source": "FASHIONSNAP",
+     "published": "2026-11-29T08:59:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:fee9cbf7c9bb",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "嗅覚デザインについてのインタビュー記事",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T09:00:00+09:00",
+   "articles": [
+    {
+     "id": "4141971f61c6",
+     "title": "「美しい香り」とは？ 嗅覚デザイン「アオイロ」吉国志津子が語る「いい違和感」【美の価値観—あなたの「美しさ」とは？】",
+     "url": "https://www.wwdjapan.com/articles/2562108",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T09:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:4141971f61c6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "A.P.C.とグレゴリーの日本限定コラボバックパック",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-11-29T09:00:00+09:00",
+   "articles": [
+    {
+     "id": "03de19a518f9",
+     "title": "「A.P.C.」と「グレゴリー」の日本限定コラボ再び 定番バックパックをデニムでアレンジ",
+     "url": "https://www.fashionsnap.com/article/2026-11-29/apc-gregory-2nd/",
+     "source": "FASHIONSNAP",
+     "published": "2026-11-29T09:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:03de19a518f9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費税減税と物価高に揺れる外食産業の生き残り策",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Yahoo!ニュース",
+    "TVer",
+    "日テレNEWS NNN"
+   ],
+   "latest": "2026-11-29T09:00:22+09:00",
+   "articles": [
+    {
+     "id": "8b7140cdc158",
+     "title": "消費税減税と物価高に揺れる外食産業 値下げや新たな戦略など… “生き残り策”が本格化 【フカよみ】 (STVニュース北海道)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDNLVVdsRmt6c3VGSXBMM3pvQmkxOEpxRzRhNUtsc0IxbWl4LUVCZHJvTTZFUTV4MEpWRnZaa0JiYUhFYUJkelRBb2N0T3YtZW9PaXZoVUtmSFYtN3k1NnRfQXFOa1dWZTZPb3RNOW16TmVkcXBUSGc5UFhIRHJLMnBaY1NNZXIwWGQzZVp3?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T09:00:22+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:8b7140cdc158",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの中綿ジャケットが値下げ",
+   "why": "",
+   "tags": [
+    "競合",
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T09:20:00+09:00",
+   "articles": [
+    {
+     "id": "93da322c35b7",
+     "title": "「ダウンと迷ったけど洗えるので購入」 ユニクロの“リュックに収まる中綿ジャケット”が5990円→4990円に！ 「スーツの上からでも綺麗に羽織れて軽くて暖かい」「薄いが一枚あるだけで全然違う」（ねとらぼ）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlLVRWb19yc0FQeTg1NW1RT0hLbml6MDYzamtudm5yaDhWWHF0ZHllZmV3TEpTZ2dTYW9KbHh5VkMtc0c1cXV4Vk5Geml3U3B2NmxkMG5OZURCbWlhbGpQMnNqVFR6dHl1MkNOSkdVZ2pUelNodGZESmp4b0gya00?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T09:20:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-11-30:93da322c35b7",
+   "theme": "",
+   "capped": "review"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Amazonブラックフライデー2026キャンペーン一覧",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "Goal.com"
+   ],
+   "latest": "2026-11-29T09:42:59+09:00",
+   "articles": [
+    {
+     "id": "af46bbfd6e42",
+     "title": "最大何％ポイントアップ？Amazonブラックフライデー2026のキャンペーン一覧",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1VUbHE4ZS1WcTZVMVh3UERreE9XVEZaRGRXOUNoUmpYeWdoVk15M3I4N19CS05QU0JYSUxDRHJiQ1RNcy1GUzBTZU9Lajh5a2d6XzktSFJJWjU1eFB4ZERNeGNXZXI3QTNaUnF3V0x2QTdEZlVSLUlMRlpQelVqUE04ck1GU0NSNUlaMUhaaGFjR0xnMEtKUUtnTTY4RHFSOG1NZnlaYkNsVDloSGtLM0JBQ20wUndBSG5tb0YtZXlSRnlxdmhwSg?oc=5",
+     "source": "Goal.com",
+     "published": "2026-11-29T09:42:59+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:af46bbfd6e42",
+   "theme": "Amazonブラックフライデー2026"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "シニアのスポットワーク急増、最低賃金水準での働き方を考察",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "note"
+   ],
+   "latest": "2026-11-29T09:47:32+09:00",
+   "articles": [
+    {
+     "id": "7c6f36a9ac55",
+     "title": "シニアのスポットワーク急増、最低賃金水準でも充実感を語る働き方を考えてみる｜BRIDGE VIEW ロケットスター荻原猛",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZaTlTZWFER2NaamFJNUZvblJ6R0QyVl9oRGE0N08tVkhSUW1BS1VWeE5RNFd5ZXhYRTFYcE5hOGR6eHpHM0w1TWVLVlF3QmtKVXVGVkczUEMtUFE?oc=5",
+     "source": "note",
+     "published": "2026-11-29T09:47:32+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:7c6f36a9ac55",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "CJ大韓通運、仁川の海上EC物流拠点を拡充",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "Chosunbiz"
+   ],
+   "latest": "2026-11-29T10:01:00+09:00",
+   "articles": [
+    {
+     "id": "c09fd8a7b610",
+     "title": "CJ大韓通運、仁川の海上EC物流拠点でアジア配送拡大へ",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRU51UW83MUtuak9WSnhfWGxOT0JWTVdJLXdjNjFvRVBGUklRaC1jWjNac2RJNDBDU1VnSEJ5WF9za2VQMFdDZzM5cWxsS1lsZU9XM09kdEk5RmpNcHJTaXBUbWVHRlJMeUJnSk9jSk9sSi1qeDR1cDZycnBybjlTeHJ30gGWAUFVX3lxTE94MWZRZEtfdTk0WF9MTUZVOGd4bjE2ZDA2WTRKZ0piQnpYdUhaX1o3aDgzZmpMcjVVN2Fyd1RENktpeGZRTHJQZTVsMVo2SENqZWx4ZkZjaGpMWTJ6VXA2R0V0bEdTVzB2bTdXRmR4RnpUTDMwN1ZhY0k5dl9kOWwzZUR4cWtaVkFfU1lsTEpmbkYyY252dw?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-11-29T10:01:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:c09fd8a7b610",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Amazonブラックフライデー2026攻略法",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "Goal.com"
+   ],
+   "latest": "2026-11-29T10:04:36+09:00",
+   "articles": [
+    {
+     "id": "42c2d1535585",
+     "title": "Amazonブラックフライデー2026完全攻略法は？お得に安く買うためにやるべきこと",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGxuYzlxeUxnVFRnbWl2TzN5X1ZCVWxRV2lJbG9OeHJVeE55UTlGM1dLakJrenFUdHRPZ1ZRU2c2NHcxaWVVSC1CN2xTS2w4RENUV1JxZ3J2UDAxWV9IT3EtU0szZ2tEWkxfUk9CaFlQMjc4ZEdKNG5DLU1TLTl1MWsxdFJnYU42a0xJWVV1dHFVOUJ0UFF5bERRZWcwVHR0X3l6RFJveHVMM0NtNExKd21qT0UyY3NwYk11Sy05a3h2RFVHY0VaLWJKS0tWU2NNU3c?oc=5",
+     "source": "Goal.com",
+     "published": "2026-11-29T10:04:36+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:42c2d1535585",
+   "theme": "Amazonブラックフライデー2026"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "高校生が普段着パワースーツを考案",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "山陽新聞"
+   ],
+   "latest": "2026-11-29T10:09:54+09:00",
+   "articles": [
+    {
+     "id": "38bde619fa21",
+     "title": "普段着パワースーツ考案 ロボットアイデア甲子園県代表 湯浅さん（総社南高） 必要な時だけ補助、健康維持や介護予防",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PLTRKc3IzMk1HaVBsU1NTN1VqR0NVSU5FQlk2Q0RJNDBzVjY5UzNyTlZFcFpJNnhZem5tUUdLQzNrb3pVRElxaUY1S2V6RTlHSlFuZ3ZfbHR1dnNJWVF5QTRLUzUtekU?oc=5",
+     "source": "山陽新聞",
+     "published": "2026-11-29T10:09:54+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:38bde619fa21",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日曜討論で消費税減税法案を巡り伊佐氏が見解",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "公明新聞電子版プラス"
+   ],
+   "latest": "2026-11-29T10:11:02+09:00",
+   "articles": [
+    {
+     "id": "3c677e741f1f",
+     "title": "(きょうの出席番組=29日)消費税減税法案巡り伊佐氏が見解 NHK「日曜討論」(午前9時～10時) 2026.11.29付",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zb1RQcGJsUVZ5RTNXeTVkd29oamxWS2NGaUROYUxGTDVycFN2Um45eDdvRmlTeDRfOTBtcXhtYXpyci1Qcl8wMUdnaGFmczlIeEk0ZkMzNUEwV0FyaHVIUUxJM1M4MWRnNjEwMk9B?oc=5",
+     "source": "公明新聞電子版プラス",
+     "published": "2026-11-29T10:11:02+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:3c677e741f1f",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらのハローキティ柄福袋4点セット",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T10:15:33+09:00",
+   "articles": [
+    {
+     "id": "2b7208132111",
+     "title": "レトロなハローキティ柄〈しまむら3300円福袋〉バッグなど4点セット。赤とアイボリーの2種。どちらも可愛い！（LIMO）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GeXR5eVU4dm1tMHVxRWZWS2R5Z0lQN0xQZEtLYVVBQkpZZUJ2eVVYYTl6cWR1MUp0eWVmd19uaXFPbFptdXFaZGJHdHhNRnF0VnpnUjRBQzJCTFBpTGVZUVZuNzRZZFZqczlRRk1neTVKN0tGLVVYRGdjbFE1eWc?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T10:15:33+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:2b7208132111",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ワークマン開発のアウターとバッグを両立するアイテム",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ワークマン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ENCOUNT",
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T10:24:45+09:00",
+   "articles": [
+    {
+     "id": "046cf36dad55",
+     "title": "「見た瞬間に欲しくなった！」“手荷物から解放”で話題沸騰、アウターとバッグを両立 ワークマン開発のワケ",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QaW1ZMFo1MFY2YU9XUVd4YWg0ZlI0c2R1Q3JlNmVTU2xITVRmVWJBLV9KdVYyd3pZa2ZKQjlXTG41cExFVzVZdU9hVUxnakFsV3Jn?oc=5",
+     "source": "ENCOUNT",
+     "published": "2026-11-29T10:24:45+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:046cf36dad55",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ファンケルが2027年春限定メイクアイテムを発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ファンケル",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T10:30:00+09:00",
+   "articles": [
+    {
+     "id": "c0466a50fb03",
+     "title": "【2027年春コスメ】「ファンケル」は“生き生きとした春の花園の風景”をイメージ 淡いカラーのチークやリップなど5アイテムを用意",
+     "url": "https://www.wwdjapan.com/articles/2561249",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T10:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:c0466a50fb03",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "福岡県警職員の情報流出か 1万人超が不正アクセス被害",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "山陽新聞"
+   ],
+   "latest": "2026-11-29T10:33:13+09:00",
+   "articles": [
+    {
+     "id": "a2cc3911ef0c",
+     "title": "福岡県警職員の情報流出か １万人超、不正アクセス",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMmFyS19VZG55RmpkRzlBb2VhRWZqUmxCeVh5V3BYUXFfMEd0RDZWa2I5OWRQbnlfc0wzeFk4S3VyeHhsaFRtZzZtTVhTZlFFRC1TeTBQTXE5dS1CWXdQSVhxOA?oc=5",
+     "source": "山陽新聞",
+     "published": "2026-11-29T10:33:13+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:a2cc3911ef0c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "2026年の賃上げ動向業種別ランキング",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "DXマガジン"
+   ],
+   "latest": "2026-11-29T10:43:26+09:00",
+   "articles": [
+    {
+     "id": "62b211e2ed0a",
+     "title": "【2026年の賃上げ動向を業種別に徹底比較！】全15産業の1人平均賃金改定率ランキングTOP15",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DVXZGaXJhbkgzM2FZYW01dnAxQTRZcVlHbVROay1mUkRnXzZURXg3dmNkbnFWWFhqbWhHMUhhd3ZPLWR2LURj?oc=5",
+     "source": "DXマガジン",
+     "published": "2026-11-29T10:43:26+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:62b211e2ed0a",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "米アップルとオープンAIが訴訟合戦",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-29T10:46:00+09:00",
+   "articles": [
+    {
+     "id": "dcbc353e6a53",
+     "title": "【深刻バトル】オープンAIvs.アップル､機密情報の不正利用や雇用慣行を巡って訴訟合戦",
+     "url": "https://toyokeizai.net/articles/-/966255?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-29T10:46:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:dcbc353e6a53",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロUの白Tシャツの黄ばみ落とし術",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T10:58:20+09:00",
+   "articles": [
+    {
+     "id": "685440a941aa",
+     "title": "ユニクロUの“黄ばんだ白T”→歯ブラシでこすったら…… 「本当に綺麗になりました」「この方法ガチで良い」 (ねとらぼ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDYwX3dBMWdhQTVRY0s2OTRwdVZHV1pPaVRMeWtWXzRhWDVPeTRJblRtc1NHZnI0WnhISzdoR0x2eGpyN1VhblZXSU1RVlA1cXlFNXZoRTBBNlcwVHZFNWRFLVluS2JESHRfYkFUeXRHTmJVV3NNS1owcld4MEpjSlk0SzRKdlNsMDNnbEpn?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T10:58:20+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:685440a941aa",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費減税や衆院削減を巡る福島民報の解説記事",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "福島民報デジタル"
+   ],
+   "latest": "2026-11-29T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "6173d50e8c72",
+     "title": "年内の対処 首相に難題 消費減税 衆院削減",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTnNkZjhCV25ybUVkV3hYUFFMdjBqeUhqVHJ3ZUdLWFpaN2tZOGZuZ2hjNjNxcUF1dWlReXo4d3JlMnk2Z1p1SnVTa0pMRnM?oc=5",
+     "source": "福島民報デジタル",
+     "published": "2026-11-29T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:6173d50e8c72",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロマニアが選ぶ冬の一軍アイテム",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "ea1fc93decff",
+     "title": "「薄いのにしっかり暖かい！」アラフォーの【ユニクロマニア】が今年も頼る『冬の一軍アイテム』",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbi1OSzJKcXZxWXQ4RE94X09oOGRDTG5vdkV0cEc5MWNTVWN2SlNBZ1ptM3dRaWc0TktxN3NGN1U3VjBRY0NFMlhTMTR2UExWUEhnclowaHQzdkhPWk9fb0JKVjU0c2RCUXZHdXZFUU9uZUFuZGpzWHBid0VwckVLUEpMallkcmJKYnlRdFdTWW5GWDVMOWZGMUNjYVpQak42VjF2VUw4b9IBpwFBVV95cUxPbi1OSzJKcXZxWXQ4RE94X09oOGRDTG5vdkV0cEc5MWNTVWN2SlNBZ1ptM3dRaWc0TktxN3NGN1U3VjBRY0NFMlhTMTR2UExWUEhnclowaHQzdkhPWk9fb0JKVjU0c2RCUXZHdXZFUU9uZUFuZGpzWHBid0VwckVLUEpMallkcmJKYnlRdFdTWW5GWDVMOWZGMUNjYVpQak42VjF2VUw4bw?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:ea1fc93decff",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "シピシピのプランパーに限定2色が登場",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "bd4803799d66",
+     "title": "“恋のお守り”「シピシピ」のプランパーに甘く濃厚なショコラトーン2色が限定登場",
+     "url": "https://www.wwdjapan.com/articles/2562778",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:bd4803799d66",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "給与引き上げに関する経済ジャーナリストのインタビュー",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-29T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "21ccc7349bf3",
+     "title": "｢戦略17分野｣への投資より､給料を上げたほうが日本は豊かになる､｢知日派ジャーナリスト｣が語る経済復活の処方箋",
+     "url": "https://toyokeizai.net/articles/-/965942?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-29T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:21ccc7349bf3",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらオンラインでマンダロリアン福袋先行販売",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "インサイド"
+   ],
+   "latest": "2026-11-29T11:10:03+09:00",
+   "articles": [
+    {
+     "id": "1f4417ad8359",
+     "title": "「マンダロリアン・アンド・グローグー」ハッピーバッグがしまむらオンラインで先行販売！Tシャツやバッグ、ポーチなど豪華8点セット",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fM2VfNU1abjJ6bmZIamN5XzlHYW5pYW1CS3NaelFXUTdFeEl5a3pHN2ota1hRMWtHd2hLV2FXcnBXaXVpWEtLTExVR0xhRmNwajlqLUc3aWNzaWYyV2lIRmozUTJqcnhPWWc?oc=5",
+     "source": "インサイド",
+     "published": "2026-11-29T11:10:03+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:1f4417ad8359",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ワークマンのトップス購入レビュー記事",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ワークマン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース",
+    "ダイヤモンド・オンライン"
+   ],
+   "latest": "2026-11-29T11:12:16+09:00",
+   "articles": [
+    {
+     "id": "ee10ff361a77",
+     "title": "すぽんと着るだけであったかい…！ワークマンの「大人かわいいトップス」おしりや背中がポカポカしてくるの！《購入レビュー》",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkFWU1ZEMFZ3czRBM2xXZ1NrN3h2UmNud1NheGZPdkhXT3BUVEFhaVhiX0VpM05iNTZwNkdvX2hVbTNFcndiNTI4YXNUVkxyZnVzQi1ySnBNZ01ZdlVCZWJJVjFzREZCZHU1UGNhbzIyY0dreTJRZjRGY2d2cVg5OFR0UVo4UmMtZnpnd25n?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T11:12:16+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:ee10ff361a77",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ミスターマックスの戦略に関する記事",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ダイヤモンド・チェーンストアオンライン"
+   ],
+   "latest": "2026-11-29T11:26:37+09:00",
+   "articles": [
+    {
+     "id": "928d1c7ccf35",
+     "title": "ミスターマックスの逆襲",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IaGNZam9GUU4zLWxlallGaUx1d1NTS1ZkNFIyeVpvYkJLeklhQzNZZFNDWHR0WHp1cU9IM2FEQWpvZGpSZDdWX0NPN2U5M3BSUlBITDI3NWV6dw?oc=5",
+     "source": "ダイヤモンド・チェーンストアオンライン",
+     "published": "2026-11-29T11:26:37+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:928d1c7ccf35",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "英アーム7〜9月期決算、ライセンス収入5割増",
+   "why": "",
+   "tags": [
+    "決算・業績"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-29T11:30:00+09:00",
+   "articles": [
+    {
+     "id": "fe18ad0ecd73",
+     "title": "半導体設計のアームはライセンス収入5割増 AI需要は｢まったく減速していない｣ 自社チップ売上見通し最大20億ドルへ",
+     "url": "https://toyokeizai.net/articles/-/965066?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-29T11:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:fe18ad0ecd73",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらが「頭文字D」福袋を発売",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T11:30:03+09:00",
+   "articles": [
+    {
+     "id": "fb07e3605257",
+     "title": "しまむらの「頭文字D」福袋/ハッピーバッグが豪華！“藤原とうふ店（自家用）”ツールボックス入り10点セット、カー用品9点セットを用意（インサイド）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yTEFkTzBVcDRtQ0t3dThIb3dXZndOcU40TjNyMEluY1lVWUVYbF9DNVFQNkNuVTgtRGVVTnZLdEM0V01IZ3g4alluSXA2SGMtd2lNUmstUG90UC1uWWsyY0ROWG5DTE9EcFpKSVp1UEhsWEJLbFFHRmxUUUNSRFk?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T11:30:03+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:fb07e3605257",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのスウェットが好評",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T11:45:00+09:00",
+   "articles": [
+    {
+     "id": "12e2293e0fc9",
+     "title": "「色違いで3着購入して満足」ユニクロのスウェットが好評「着た時の形が良すぎ」「重ね着したらかわいい」（Fav-Log by ITmedia）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jTjBDemJhZW56VGhxaVM2X1RLUUtYZlRoeFJMdm14OWg2cGtzTGVCajRWS3B0eTE2MDZYMVZKLUVRQXdpelZmVjFJSUpsWlFkOGxuemo4WG9DVnoyZDdvR1hOSVZ0YzRlRkgxZEl2Q3ZfYTBNNWZxb05acE8zems?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T11:45:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:12e2293e0fc9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらが三菱自動車コラボグッズをオンライン販売",
+   "why": "",
+   "tags": [
+    "新商品・サービス",
+    "EC・販促"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース",
+    "インサイド"
+   ],
+   "latest": "2026-11-29T11:45:02+09:00",
+   "articles": [
+    {
+     "id": "96682bcc2f62",
+     "title": "しまむらで三菱「DELICA」「PAJERO」グッズがオンライン販売！車種を大きくデザインした帽子やバッグ、GIベルトも (インサイド)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlJSRDZkU2xTck9FRDlJWVA2SGZldnUyTTlQR0xyU0RoS3UtblhkMlpKM3FEancyUzcwZld5aDM1SUU2V2IxbU9kanFyTEJPX2ZEcGRIN29lamxWTEMyckVLejd6Ym02Y1M5ZTlnbVRhejJNcGlnUlJBOXltYkxQUmY1U0lOWXNMY3hYamRB?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T11:45:02+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:96682bcc2f62",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "スタイリスト愛用のタイツ特集",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "mi-mollet（ミモレ）"
+   ],
+   "latest": "2026-11-29T12:00:00+09:00",
+   "articles": [
+    {
+     "id": "303b49488240",
+     "title": "ユニクロ、無印、タビオ…スタイリストの「愛用タイツ」この冬はきたい頼れる１枚とは？ - mi-mollet（ミモレ）",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iYmhrOUNVem8zZV9ub05tZnN3a1lzSXdOUXRja3Q0MlYyRFIxUFdPaDFxTGtyMTZJSkRkRlJnVXlsTXUxVkFYZ0c3SkI0YWM?oc=5",
+     "source": "mi-mollet（ミモレ）",
+     "published": "2026-11-29T12:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:303b49488240",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "検定事業のPR成功事例に関する解説記事",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-29T12:00:00+09:00",
+   "articles": [
+    {
+     "id": "2d9c9964f0b8",
+     "title": "｢過去最高の受験者数｣と書いたら検定事業の売り上げが急増→受験者殺到で企業が劇的に変わった \"PR表現\"の考え方",
+     "url": "https://toyokeizai.net/articles/-/964311?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-29T12:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:2d9c9964f0b8",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "英紙が日本の金利上昇と世代間闘争を報道",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T12:00:00+09:00",
+   "articles": [
+    {
+     "id": "0faaa2cb0b4c",
+     "title": "英紙「金利の上昇が日本で『世代間戦争』を引き起こす」 上下の格差から「高齢者 vs. 若者」へ（クーリエ・ジャポン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12OGVWWnlyTVRKekM3dmJYUWRLSzd2RkJrZGhqUzgyX2N0aGVBZjZ3VjJfUkNGVDNBV0pDcVBRNDRHUHR2NzJlYXlFYU9MdVMtczY3a2MtOEQ1ekdiUnZFblRrWjVVRThKaVo5YktFd3lkZnpGZU5DNE5hQUgyb2s?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T12:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:0faaa2cb0b4c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "無印良品が薬用スキンケアシリーズを発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "無印良品",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-11-29T12:00:16+09:00",
+   "articles": [
+    {
+     "id": "b41d70172b3e",
+     "title": "無印良品「薬用リンクルスムース」シリーズ発売 シワ改善とシミ予防を実現",
+     "url": "https://www.fashionsnap.com/article/2026-11-29/muji-wrinkle-mousse/",
+     "source": "FASHIONSNAP",
+     "published": "2026-11-29T12:00:16+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:b41d70172b3e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの防寒小物・隠れ名品を紹介",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T12:03:05+09:00",
+   "articles": [
+    {
+     "id": "248169eb2221",
+     "title": "【ユニクロの防寒アイテム】ヒートテック靴下やアームウォーマなど隠れ名品 (＠BAILA)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2VuOXlXSW1mUWhsRXhLYjJZQUt3eENXTFBIdEN0a2Fwc0MyOHZJMUtud2ZBc2tFMnQwdkRZTGhBblowRnZOTU1JOUdubVVGd0dkRExrZkdVUm03cnA0cGdXZEV3Z3pRS2Fsem1ZVkhWQnZQenJ1Uml1RUM5S0xPY1RTa1B6MVlQRFluTUFR?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T12:03:05+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:248169eb2221",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Z世代の半数が返品前提でネット購入と調査",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "AMP[アンプ]"
+   ],
+   "latest": "2026-11-29T12:59:41+09:00",
+   "articles": [
+    {
+     "id": "4574cd6b3c1b",
+     "title": "Z世代の半数が「返品前提」でネット購入──なぜ環境意識と消費行動が矛盾して見えるのか",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBYnZUdUdLSnhza2FMNVpIR3RnT1huVjRxVWRLWXJIclRHQ0ROdVUtNmZlUDQ4dXdvaEhPbzJ3NlRWdFpPN0pHRTRvN1dFT1pTeC1WWmhB?oc=5",
+     "source": "AMP[アンプ]",
+     "published": "2026-11-29T12:59:41+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:4574cd6b3c1b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ポール・スミスが表参道に紅茶の期間限定店",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T13:00:00+09:00",
+   "articles": [
+    {
+     "id": "832046d4436c",
+     "title": "「ポール・スミス」が紅茶の店を開く理由 仕掛け人・山本宇一氏に聞く",
+     "url": "https://www.wwdjapan.com/articles/2563757",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T13:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:832046d4436c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらのポケモン福袋・ハッピーバッグ情報",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "インサイド"
+   ],
+   "latest": "2026-11-29T13:00:03+09:00",
+   "articles": [
+    {
+     "id": "4d07d91a6b0b",
+     "title": "しまむらの「ポケモン」福袋/ハッピーバッグに備えて！メンズルームウェアセット、キッズのアパレル4点セットなど用意",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZ1gxWjlKYWtXSXJKZ2otZDhIMG1mWndpMjNQT091WDFEcGgzYW9mQlJvejR2SVdneVJHUlh0dGpvMkJpYjV3TDRwUGE1OFZTRUNUck9DVFJzZ2lzNzBuVl83d0l4NW9lOFE?oc=5",
+     "source": "インサイド",
+     "published": "2026-11-29T13:00:03+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:4d07d91a6b0b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "リーバイスとFTCの40周年記念コレクション",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "PR TIMES"
+   ],
+   "latest": "2026-11-29T13:03:29+09:00",
+   "articles": [
+    {
+     "id": "87c4dffeaddb",
+     "title": "Levi's® x FTC 40TH ANNIVERSARY COLLECTION",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yQnktb1dpZEJzZW1fcGhVM3ZmZ0VjQzlVUzhpd1ZKRnZYSDhwekIyT2c5SWpRR1dCT08zeEQ4aE9wbU52OG0yWWhNOXFjeUNSaVI5WENkdVVHd0Y0bXg1dVd5OHFXRmtIRkE?oc=5",
+     "source": "PR TIMES",
+     "published": "2026-11-29T13:03:29+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:87c4dffeaddb",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ミスターマックス、被災店舗をリニューアルオープン",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ダイヤモンド・チェーンストアオンライン"
+   ],
+   "latest": "2026-11-29T13:32:49+09:00",
+   "articles": [
+    {
+     "id": "ebbd92004d41",
+     "title": "ミスターマックス、熊本地震で被災した「MrMax熊本インター店」をリニューアルオープン",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UME5vVmdmX1VxUDlPNFhESjdQMHI1X3UyaV93YnZZS2xSbjZySmd4c3dwbE1pNUwxbnl6eFo1LWY2bURDVDA1bHZ1ZlUtUmhOMlc4?oc=5",
+     "source": "ダイヤモンド・チェーンストアオンライン",
+     "published": "2026-11-29T13:32:49+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:ebbd92004d41",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロとGUのあったかインナー比較",
+   "why": "",
+   "tags": [
+    "新商品・サービス",
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T13:35:00+09:00",
+   "articles": [
+    {
+     "id": "22c4e0496d9b",
+     "title": "【あったかインナー】ユニクロ「極暖ヒートテック」とGUの1290円「12分袖リブT」を比較してみた。暖かさやコーデの合わせ方は？",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ya0swNExWQVZTNEdhR0FlcmRUWmtyQWZFSW5xWW0xRWhCZGljMVRrUnItLV9WQmhncUFLblJQN2czcGRoM1pJaE9uTGU5WnM0cDFiS2EwTTZhWDFRM1RBcmpzRDJ0YmZtS3JSSDVmYV9fTU1QMnZUdzFhaG1STTg?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T13:35:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:22c4e0496d9b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの『グラップラー刃牙』グッズに反響",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T13:45:00+09:00",
+   "articles": [
+    {
+     "id": "13bba74882c8",
+     "title": "「財布も銀行も底見えてまう」しまむらの『グラップラー刃牙』グッズに反響。物欲刺激のラインナップに歓喜の声",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnNHRlZrZWVncHBZcXAwem1KRGE5VTlsVjItMnA5ZjJQS1pEMjZsd2ZuUmNDUldqRVpLc2s1SnJtUjF3YVdHV0hMMFR4U0ZJNm45VEtqOFlUREU5REhoUVJBalJrWVViNm16RHVscnpfU1ZOczFEbDQxZjFNZmgwejZpNVloWURz0gGIAUFVX3lxTFBKc0dGVmtlZWdwcFlxcDB6bUpEYTlVOWxWMi0ycDlmMlBLWkQyNmx3Zm5SY0NSV2pFWktzazVKcm1SMXdhV0dXSEwwVHhTRkk2bjlUS2o4WVRERTlESGhRUkFqUmtZVWI2bXpEdWxyel9TVk5zMURsNDFmMU1maDB6Nmk1WWhZRHM?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T13:45:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:13bba74882c8",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらで日産コラボグッズをオンライン販売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "インサイド",
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T14:00:03+09:00",
+   "articles": [
+    {
+     "id": "d3e529efb0ba",
+     "title": "しまむらで日産「180SX」「silvia」グッズが12月2日15時よりオンライン販売！車種をシンプルにデザインしたアパレルやバッグ、キーケースも",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SVNST200Rk82V0xwamVOVWkyRWZPVlBORW5qNGdkZnJIZDVXWHllTkZkWW1nYTlpOElXNTRWWE9LLXpHdTVsVTQ5cXd4Wkw0bGhXVUU2VENlZGpjR1poRHNEWGZ1WjBXR2c?oc=5",
+     "source": "インサイド",
+     "published": "2026-11-29T14:00:03+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:d3e529efb0ba",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "緩衝包装材の世界市場調査レポートが発表",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "アットプレス"
+   ],
+   "latest": "2026-11-29T14:30:00+09:00",
+   "articles": [
+    {
+     "id": "0eb1fbce7dbf",
+     "title": "緩衝包装材の世界市場（2026年～2032年）、市場規模（発泡ポリスチレン、発泡ポリエチレン、発泡ポリウレタン、成形パルプ、気泡緩衝材および空気充填袋、その他）・分析レポートを発表",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40UXlRUjIyc0ltTEhPTHZtTXIyUXFfZ0RRUjhXQWNtQlREMjlnS2xrVzVYNFRWVHEzR0syYzF1eHppbUZtQ2NrWklfUzlTNGs?oc=5",
+     "source": "アットプレス",
+     "published": "2026-11-29T14:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:0eb1fbce7dbf",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの軽量アウターに絶賛の声",
+   "why": "",
+   "tags": [
+    "トレンド",
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T14:40:00+09:00",
+   "articles": [
+    {
+     "id": "3042e8ff8cb7",
+     "title": "「ダウンよりも暖かい」「3着目です」 ユニクロの“軽量アウター”に絶賛の声 「飛行機でも荷物にならないので移動が楽」「軽くて暖かくて最高」「お洒落なデザインがとても良い」 (ねとらぼ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzBoX2x6QTBTWXZYZDJIeWdEbl9MRE9KbnNBY180b1dOSy1XRHYzdFNYa0g4SVJUWWtiTEtMS05pODVVaG9fVVJScDBmUmRsdFluUUotNkNHV3cwWlZxVWtWSXhyV1dOV19UczZvTzhOSVFUR213eF9LZ1JPa3FWYzJrLUlEWllqUlJ3MHV3?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T14:40:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:3042e8ff8cb7",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "財務金融委員会における消費税減税の質疑",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "選挙ドットコム"
+   ],
+   "latest": "2026-11-29T15:43:14+09:00",
+   "articles": [
+    {
+     "id": "903b2c329743",
+     "title": "消費税減税を問う～財務金融委員会での質疑",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fR3pLR2dVbmpfd3lmT1NaU3p6NnZzblBhQm9zWWFtUTE1ZlB4MU1KcWVNekNENV80R0pZSFA1UGpMRkE3RXdFVUUxUFh3UG5jYUlRc1k3MDlobWRmaThj?oc=5",
+     "source": "選挙ドットコム",
+     "published": "2026-11-29T15:43:14+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:903b2c329743",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "カフェ キツネの新業態マッチャ キツネが京都にオープン",
+   "why": "",
+   "tags": [
+    "出店・閉店",
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T16:00:00+09:00",
+   "articles": [
+    {
+     "id": "af5df5a3873c",
+     "title": "「カフェ キツネ」の新業態「マッチャ キツネ」が京都にオープン 世界初の常設店で限定メニューを提供",
+     "url": "https://www.wwdjapan.com/articles/2562787",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T16:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:af5df5a3873c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "米中間選挙の共和党大敗と通商・関税政策の行方",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-29T16:00:00+09:00",
+   "articles": [
+    {
+     "id": "505a77f52eea",
+     "title": "共和党大敗､関税への｢消費者の反乱｣で民主党は全米の利益と地域の利害の綱引きに回帰､自由貿易の復権は見通せず",
+     "url": "https://toyokeizai.net/articles/-/965924?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-29T16:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:505a77f52eea",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの本革ベルトが高コスパで話題",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース",
+    "ｄメニューニュース",
+    "ねとらぼ"
+   ],
+   "latest": "2026-11-29T16:55:00+09:00",
+   "articles": [
+    {
+     "id": "c9fd031f9fa5",
+     "title": "「ユニクロの本革ベルトが画期的」“ベルト難民”だった筆者が買ってよかった「高見えベルト」3選（Fav-Log by ITmedia）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2M2RJNE5Ga0ttcXN4N1NoY2cxWDhGWkItalhZdlJJYkZ3RjVCaVhORjZoTTg0VWRVdHZvUmxyNjFqeXVqQVJub0tKR2w2eWkySFhobUxaRVhGM3NYQm5KOUI0cThzX21HOW9lSzc4eGcyM1VLemZMb1BqbFNZam8?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T16:55:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:c9fd031f9fa5",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ハッチがチョコをモチーフにしたコレクションを発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T17:00:00+09:00",
+   "articles": [
+    {
+     "id": "14043430fd6d",
+     "title": "「ハッチ」がチョコをモチーフにしたコレクションを発売 好評の“ボディウォッシュ BEE ショコラ”は定番化",
+     "url": "https://www.wwdjapan.com/articles/2561840",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T17:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:14043430fd6d",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの暖パンがゴルフ用途などで好評",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース",
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T17:16:00+09:00",
+   "articles": [
+    {
+     "id": "506681265880",
+     "title": "「2本目買いました」ユニクロの“暖パン”が好評「スタイル抜群に見える」「ゴルフでヘビロテしてます」 (Fav-Log by ITmedia)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzJZa0J6eERoVDh2bVR5eU5yd2pJU09YRG9tMXBqZjJCSEFIZmVXTkhraUZka3k3TGN4Z2FUODR3a05HbnVzLXRSMVJ0STVEc1YtelNQYm5xOGVVZkFrVm1DWEVQNzhkOXl3SFNqc2l2WWEtbGdGUmV1UDlaNVNLZjFvZjYwd2dEMm9wQ1Zn?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T17:16:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:506681265880",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのレースアップシューズが好評",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ねとらぼ",
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T17:26:59+09:00",
+   "articles": [
+    {
+     "id": "5faeed6eeee9",
+     "title": "「石畳も楽々」 ユニクロの“レースアップシューズ”が好評 「足が疲れなくて良い」「コスパ最強の1足」（1/2） | ファッション ねとらぼリサーチ",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yTkc2SUhJaVZ6RjRmeUxrWFlNanlRZ0s0YnU5WmNpVmNXSXhyWUdVdFQ1aFVrOGxteU9LaFJ6LWItd0p5d3Fld2IyZGdYVXlLVTR1TWQxaUVKeWp1ek4yQlB2VdIBaEFVX3lxTE1veFlaWl9PQTJweHk2aVQ1VXFiY2FZU2M0SzFTMWhzcC1ZWjJ1by1VdjN0YjFxX2V6UXprSzBQX0FVSG9wb0dPcDZrWDN2MUhvZ3VMbDY4dzNzeWkzTTNYeEw1SER0QmlE?oc=5",
+     "source": "ねとらぼ",
+     "published": "2026-11-29T17:26:59+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:5faeed6eeee9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Neolixが日本法人設立とSmart Logistics Expo出展",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ツーリズムメディアサービス"
+   ],
+   "latest": "2026-11-29T17:31:42+09:00",
+   "articles": [
+    {
+     "id": "9e216b110db8",
+     "title": "Neolix、日本法人を設立し、Smart Logistics Expoに初出展、現地サービス体制の強化へ",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9INHhTc2FRczVsY1B1dkhDVzExeF9jVWN1ZThhVmVHRllmQWE5eExyNUg2THVwZGxzVlVaSnVRQWRNOWdCbl9pbDln?oc=5",
+     "source": "ツーリズムメディアサービス",
+     "published": "2026-11-29T17:31:42+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:9e216b110db8",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロがピーナッツUT2柄とUVカットキャップ発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T17:35:33+09:00",
+   "articles": [
+    {
+     "id": "a52528113104",
+     "title": "ユニクロ〈ピーナッツ〉UT2柄とUVカットキャップは各1990円。同じポーズで座るチャーリー・ブラウンとライナスや、雪に恋するウッドストック（LIMO）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VRjVLalA3SHZYeWJoUkRhcHc3aVZkLXI2NEdZb0hTSVJCXzVlNHVWV2Frc3N0TWFxZV9kSTB0bjdQS0U0UUZxVW9rQzVIcGVJSEZVQ0RCMlBsTU5Ya3hNS2NjOGZKUTFJWnp1MTdtb1g4YVNjSk1KRi1CZ2RHM2M?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T17:35:33+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:a52528113104",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "韓国CJオリーブヤングで790人の個人情報が流出",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "AFPBB News",
+    "Yahoo!ニュース",
+    "Infoseek"
+   ],
+   "latest": "2026-11-29T17:39:16+09:00",
+   "articles": [
+    {
+     "id": "3d1f315cbc56",
+     "title": "韓国CJオリーブヤング、790人の個人情報が流出…業務システムに不正アクセス",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QY0k2LXhDeFVSUjFseFJoZGZIZEthdnJHUF9KYi1qcUs1Q3NCRTNWNnpIZ3Azbmt0MGZtUmxfVExjdk8ycTJqOE1yM1Fxd2ZYUFdXb9IBVEFVX3lxTE9QY0k2LXhDeFVSUjFseFJoZGZIZEthdnJHUF9KYi1qcUs1Q3NCRTNWNnpIZ3Azbmt0MGZtUmxfVExjdk8ycTJqOE1yM1Fxd2ZYUFdXbw?oc=5",
+     "source": "AFPBB News",
+     "published": "2026-11-29T17:39:16+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:3d1f315cbc56",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "SHIPS anyの中綿マウンテンパーカーが好評",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T17:45:00+09:00",
+   "articles": [
+    {
+     "id": "04a92f944115",
+     "title": "「スーツにも合うし暖かく軽い」SHIPS anyの“中綿マウンテンパーカー”が好評「高級感がある」「ロゴがないのもよい」",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QbEotUXlMbUlDRU50d244R0owc0t1TzFDSHV6dFhlNlZFWVpUUkluOEh6SGk0QmdqWFIxYVdMZFg4TFBiNjdkT2JTMzJINnZIVVg4QXJsWWdjM2luaGN2OWR4TzJVOThUd25WUHI0V0psNm9kenZQenFtWXNuOVU?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T17:45:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:04a92f944115",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "クシタニから新作レザースーツとカラーオーダー登場",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "carview!"
+   ],
+   "latest": "2026-11-29T18:00:00+09:00",
+   "articles": [
+    {
+     "id": "365e9aeac56a",
+     "title": "世界最高峰のレース技術を凝縮！ クシタニから新作レザースーツ「K-0088XX レフトフィールドスーツ」が登場、カラーオーダー受注もスタート（モーサイ） | 自動車情報・ニュース",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUdnMmhnQndkNG5tcTJxdmZRYmZZTmZGLTFMOEhHX09zZk1qTFJtMmNGbUJ1RVhtTnlyUWdRVFR5Vnd2emtpOWxjUUl4emNYTnNNUEh6MHlWbC1kVTJFem1uWDZDVEM5RmRJVHU2bVI2djhkMEJwaUo1N0xpbmg2MVZDdjVHRkVM?oc=5",
+     "source": "carview!",
+     "published": "2026-11-29T18:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:365e9aeac56a",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "クラランスなどの新作ボディーケアアイテム9選",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T18:00:00+09:00",
+   "articles": [
+    {
+     "id": "6707953446ec",
+     "title": "乾燥対策本格化！「クラランス」「キールズ」「オサジ」のボディーケアアイテムが登場 今週発売のビューティーアイテム9選【11/30〜12/6】",
+     "url": "https://www.wwdjapan.com/articles/2451330",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T18:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:6707953446ec",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "大人の装いを格上げするイージーパンツのピックアップ",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-11-29T18:00:00+09:00",
+   "articles": [
+    {
+     "id": "5cea49925d6d",
+     "title": "快適さと洒落感を両立、大人の装いを格上げするイージーパンツをピックアップ",
+     "url": "https://www.fashionsnap.com/article/fstore26aw-easy-pants/",
+     "source": "FASHIONSNAP",
+     "published": "2026-11-29T18:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:5cea49925d6d",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Shopify社長が語るEC市場での優位性とAmazonへの警告",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "TIKR.com"
+   ],
+   "latest": "2026-11-29T18:55:47+09:00",
+   "articles": [
+    {
+     "id": "43323972d42b",
+     "title": "Shopify Gets “Half of Every New Incremental Dollar” in E-Commerce, Says Its President. A Warning for Amazon",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRExtNXhFOE00bExzdWZSUGh5QlREdHdrc1k3dnM0OHdGSEozdmhHUFZSbmptUkFmYkpfYkhrR05SNWdqbmRqY2xvWk16NUxteHFadERNZEF1ZUxIeGZhcVkxakMtQzdweGpZRXM0Mkh3eXU0MzY5d1JSN0xZNXZwVFJmMFpKN2w0NFlRb00wWFBJVDhWQVRVMXlBVHNsM3h0VWJkQUk2YTdiSi03WjBja1RsZHVvVEtsSlVaQ2I0aVBmaVRNZjJRREszbm1tZw?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-11-29T18:55:47+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:43323972d42b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "米年末商戦、AI経由の購買率が通常の約2倍に",
+   "why": "",
+   "tags": [
+    "EC・販促",
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-11-29T18:59:00+09:00",
+   "articles": [
+    {
+     "id": "39516216d4c4",
+     "title": "買い物も「検索から会話へ」 米年末商戦、AI経由の購買率は通常の約2倍に",
+     "url": "https://www.fashionsnap.com/article/2026-11-29/ai-shopping-agents/",
+     "source": "FASHIONSNAP",
+     "published": "2026-11-29T18:59:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:39516216d4c4",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ビームスの新ブランドが合同ポップアップを開催",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-11-29T19:00:00+09:00",
+   "articles": [
+    {
+     "id": "606f90b621e3",
+     "title": "ビームスの新ブランド「マアイ」と「ガジェス」が合同ポップアップを開催 ホリデー限定リングも販売",
+     "url": "https://www.wwdjapan.com/articles/2563707",
+     "source": "WWDJAPAN",
+     "published": "2026-11-29T19:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:606f90b621e3",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ブルガリグループ会長死去や渋谷大規模再開発の主要ニュース",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-11-29T19:00:16+09:00",
+   "articles": [
+    {
+     "id": "2fc2dcdc499a",
+     "title": "ブルガリ・グループ会長が死去、渋谷大規模再開発の詳細発表…【5分でわかる主要ニュース 11/22〜11/28】",
+     "url": "https://www.fashionsnap.com/article/roundup-november-28/",
+     "source": "FASHIONSNAP",
+     "published": "2026-11-29T19:00:16+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:2fc2dcdc499a",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "北海道の秋サケ漁獲量が10月末時点でほぼ半減",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-11-29T19:34:00+09:00",
+   "articles": [
+    {
+     "id": "863c58432ec3",
+     "title": "秋サケ漁獲量 10月末現在でほぼ半減 北海道で困惑も",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83221",
+     "source": "NHK 経済",
+     "published": "2026-11-29T19:34:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:863c58432ec3",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "はるやまが乃木坂46のイケメン男装姿による新CMを発表",
+   "why": "",
+   "tags": [
+    "競合",
+    "新商品・サービス"
+   ],
+   "company": "はるやま商事",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ウォーカープラス"
+   ],
+   "latest": "2026-11-29T19:41:56+09:00",
+   "articles": [
+    {
+     "id": "3d6e411f99b7",
+     "title": "＜画像10 / 20＞【写真特集】乃木坂46“イケメン男装姿”in「はるやま」新CM",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTklRUkEtYlJIMENtZmhyQ1poeUwtWHN3azd2dWxxX0ZDQUdWVG1rUzNONXctNk15VTVnUVNWaF9vOUxnUE14Q0VoTl9PVTRPcUp5aGNKY0xIOHVYNXpSUkF3Zl8wem9pc1E?oc=5",
+     "source": "ウォーカープラス",
+     "published": "2026-11-29T19:41:56+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-11-30:3d6e411f99b7",
+   "theme": "",
+   "capped": "review"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "最低賃金引き上げが米国人に与える影響についての専門家警告",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Mezha.net"
+   ],
+   "latest": "2026-11-29T19:56:00+09:00",
+   "articles": [
+    {
+     "id": "9bec0075fbde",
+     "title": "最低賃金の引き上げは苦境にある米国人に打撃となる可能性 - 専門家が警告",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFhaX1hITE91ZGdaV3RlYmNvQW9YZS1qdHRkaHFQSVFDUnRnc1Y3dmZrSlpDSTU4UGZINVFmalZCOWF5eUVnbW1pRnhsX3F6UEl5SHY0akFrc0NLVFhJM2pLUGZNQ1diTE9UNTVSWDRNNWd3Ni12UkY0N2RaMmtLQXJhandiMmtXWmxPTnFiWHJOMkNxN1lGMlhqS1lzX3c?oc=5",
+     "source": "Mezha.net",
+     "published": "2026-11-29T19:56:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:9bec0075fbde",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ワークマンのスエード調リュックが仕事にも活躍",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ワークマン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ぴあエンタメ情報"
+   ],
+   "latest": "2026-11-29T20:00:00+09:00",
+   "articles": [
+    {
+     "id": "ce01fe81d224",
+     "title": "この安さで高見え＆多機能！ワークマン「スエード調リュック」が仕事にも旅行にも活躍",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mTG5nMGlLQXlrUzFrZUptaWlQa3VLTGZjRW9xZHpuT0s2VUY0dGpCMFlBQ2duOWhvVmFDaHF5dUluMFVJenQtaGZWS25FQjZhMlNQRGpZWGRSWl90cmow?oc=5",
+     "source": "ぴあエンタメ情報",
+     "published": "2026-11-29T20:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:ce01fe81d224",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "星野リゾート トマムにゲレンデ直結の新拠点誕生",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ライブドアニュース"
+   ],
+   "latest": "2026-11-29T20:00:00+09:00",
+   "articles": [
+    {
+     "id": "7ca25639dc5e",
+     "title": "星野リゾート トマムにゲレンデ直結の新拠点「Adventure Base」が12月1日誕生 (2026年11月29日掲載)",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUbXB5Zzg2SFpMMU1BRXBrNWxuN0swUDl6dFYwUVY4NmVicy1pY0xzdng5dkhXekNTd2Vockp6NXRCMTZ1YUFUMVFsMVpNcDlvd2lvRmRua0hyem9JSEE?oc=5",
+     "source": "ライブドアニュース",
+     "published": "2026-11-29T20:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:7ca25639dc5e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "モス公式オンラインショップが4周年アパレル展開",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "山陽新聞"
+   ],
+   "latest": "2026-11-29T20:18:43+09:00",
+   "articles": [
+    {
+     "id": "f328926e5ed1",
+     "title": "「モス公式オンラインショップ ～Life with MOS～」4周年オリジナルアパレルの企画から受注生産・配送まで一気通貫でサービス提供",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zRkI0RGl5SEV4LVJWRk9BRG5aQjVfNmZyMDR2ZHZBdHBFUEtUa19sdEVvNnVhbW9HX0RWRUMzVVJKNThDVXZnWkVGNkY2WVQwWFE?oc=5",
+     "source": "山陽新聞",
+     "published": "2026-11-29T20:18:43+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:f328926e5ed1",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "消費税減税に伴う住民税増税に関する解説記事",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "選挙ドットコム"
+   ],
+   "latest": "2026-11-29T20:32:11+09:00",
+   "articles": [
+    {
+     "id": "da935fcb2900",
+     "title": "消費税減税、影で住民税増税、だけじゃない、胡麻化されてはいけない【税金の取り方】【使い方】",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XU0k5R1JrQW9uYTVCMExBTXk3N0NWVnBwd1ZlQm1PVEVnVGFVRHNfQ05QX2ttT01KQldxYzZNb2g2MXB3V3A1QWRFbUdxbWlQWFozNzNjQzlCbjJBcXc?oc=5",
+     "source": "選挙ドットコム",
+     "published": "2026-11-29T20:32:11+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:da935fcb2900",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "【しまむら】刺繍がキュートなモンチッチコラボトート",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T20:37:19+09:00",
+   "articles": [
+    {
+     "id": "89b47c8c278e",
+     "title": "【しまむら】刺繍がキュートな「モンチッチ×ポムポムプリン」のコラボトートは裏地まで激かわ仕様！ (ぴあ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3JFQ0VvLXcwbk15cExTWlBnbXVubEhZUFZHcmF2TktIQ2Zaald2OEhwSUZIQmN0MUlWV3FaNzQ2TkxXbV9ZU1hPTkJJT1lHWFZhU2xUY0ZKSUJGQlZtOHk5cHV5WmU5TjdkeWpEZkZfWEdkTzBpNzlBdWZDc2I0emZUZ3V5eElmU1BkMktR?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T20:37:19+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:89b47c8c278e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの2足649円モコモコソックスの実物レビュー",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T20:40:00+09:00",
+   "articles": [
+    {
+     "id": "33572f9350d0",
+     "title": "「ソックスにしておくのはもったいないくらいふかふか！」 しまむらの“2足649円モコモコソックス”を履いてみた 「締め付け感ゼロ」「足が柔らかく包まれる」（ねとらぼ）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SX28tY0FKYmRyVjRaOGpUdWlfRG9wdTc2Y09CcVFNaGZDNGhubV9lcEZJRlZRWHg4N1Y3THZFUVJQQ2tOSWtjMENXdVBLcUhpOXJhd0ZHd2t2dVJXNmg0RXZhbm5PMk84dVlERXhBeUQxeGlhNmlIa25sT3hVQUE?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T20:40:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:33572f9350d0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "洋服の青山が佐々木希と武井咲起用の新CMを発表",
+   "why": "",
+   "tags": [
+    "競合",
+    "EC・販促"
+   ],
+   "company": "青山商事",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ウォーカープラス"
+   ],
+   "latest": "2026-11-29T20:40:06+09:00",
+   "articles": [
+    {
+     "id": "ff1784335f7c",
+     "title": "＜画像3 / 18＞佐々木希＆武井咲が超強力タッグ！ 洋服の青山が新CMを発表",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42ZjRMUHowZ2dxVXFjZjN6d2RtWTVBbjE1eF9vM2VRSXJmMGRibjdKYklFODlRcmM2YXByRG5RREdxSGItQ1Ezd2dBSXRqd1lpMVF2QmIyam9aYmpZUTMydUhZaTYzMkxD?oc=5",
+     "source": "ウォーカープラス",
+     "published": "2026-11-29T20:40:06+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-11-30:ff1784335f7c",
+   "theme": "",
+   "capped": "review"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "食料品の消費税減税、賛成57%反対37% 日経世論調査",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "日本経済新聞"
+   ],
+   "latest": "2026-11-29T20:53:50+09:00",
+   "articles": [
+    {
+     "id": "65137faa13a4",
+     "title": "食料品の消費税減税、賛成57%反対37% 日経世論調査",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kS3pxcUdOdVI5eGx0Qmt2cXZTT2xxT2Y5VHhaZTJKT2NaaUQzNkNZU3FZanV4TFNsS3M4QVFldXp5Rk1LSURuMHJsX0FWR20xYWpvUHJjUUF0ci1PWjRHbG5LcTg2a2VOM2RYbw?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-29T20:53:50+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:65137faa13a4",
+   "theme": "消費税減税法案",
+   "big": 15
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "【しまむら】ポムポムプリン×モンチッチコラボトート登場",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "しまむら",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ぴあエンタメ情報"
+   ],
+   "latest": "2026-11-29T21:22:09+09:00",
+   "articles": [
+    {
+     "id": "8198239de5ec",
+     "title": "【しまむら】ポムポムプリン×モンチッチの刺繍が可愛い！サブバッグにぴったりなトートバッグ登場（実物レビュー）",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaME41NGpGTm5sYU9FVFpyeU1ybllPUFpwQ2NhRzlaREd2Ujdpbko4NGNxRWVMU0hOc0tvRGN4MU9rU2JEb3k1MkdpZFpicFEza3pYWE9lcEVtY1lwSVZIQjJ3MVp5OVFfTDFKY00ySUFqcHpLUjA1Yg?oc=5",
+     "source": "ぴあエンタメ情報",
+     "published": "2026-11-29T21:22:09+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:8198239de5ec",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの万能ブラウンデニムが好評",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T21:30:00+09:00",
+   "articles": [
+    {
+     "id": "9d468f1f82b1",
+     "title": "「好きすぎて、めちゃくちゃ着回してる」【ユニクロの万能ブラウンデニム】が何にでも合う！",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1hydlEwNVRWVnV1QVJwU1YzWjJ2SHgxY2hGcWVtcUJxcEQyMkJZY1BpODI1M3BBQ1FabmR3d3djbi1FWDBWRlBxd3c4eHZ3SDk2SElHVkdsWWw0M2EwaEFuTjFYa3N1QkdmY1luRmg2dVdRTlBRNXlsSHg4MElpLW1Cc2hZZ3NWdFVheEotSGFzU2tzTzlEMTRKaU9PTDI4clhUSjVxRjc5TTh2ZHppV0kxOFVHV20tT0HSAboBQVVfeXFMTmNYcnZRMDVUVlZ1dUFScFNWM1oydkh4MWNoRnFlbXFCcXBEMjJCWWNQaTgyNTNwQUNRWm5kd3d3Y24tRVgwVkZQcXd3OHh2d0g5NkhJR1ZHbFlsNDNhMGhBbk4xWGtzdUJHZmNZbkZoNnVXUU5QUTV5bEh4ODBJaS1tQnNoWWdzVnRVYXhKLUhhc1Nrc085RDE0SmlPT0wyOHJYVEo1cUY3OU04dmR6aVdJMThVR1dtLU9B?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T21:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:9d468f1f82b1",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "121万人分の情報漏えいの可能性",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "京都新聞デジタル"
+   ],
+   "latest": "2026-11-29T21:30:09+09:00",
+   "articles": [
+    {
+     "id": "0fdc87e6de34",
+     "title": "１２１万人分情報漏えいか",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtaDU5dEMyRDZHYWZjeHB1d2NETnlHSmNvVk1UQ2NlcVFBV0FNUXRwemhZUnNYcnd6ZHJUdW9mRnJ3YWRzWFI5MXpxSUZCUXBkUmZ3MHpmb3dkVUE?oc=5",
+     "source": "京都新聞デジタル",
+     "published": "2026-11-29T21:30:09+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:0fdc87e6de34",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ワークマンハウス、北海道31店・1,030室を展開",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "ワークマン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "HotelBank"
+   ],
+   "latest": "2026-11-29T21:33:28+09:00",
+   "articles": [
+    {
+     "id": "0394942174e7",
+     "title": "ワークマンハウスとは｜北海道31店・1,030室、工事関係者の宿の立地と料金",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDF1d2lHYkZfajNQS2JTeElsOEdxQl9JX1Z2R3VUWklYQzBYTUQzZFZncl80cHpaSHFGcmw0MWx0VllOZ3RKandQVGNXVkpFY2RxU1poTHRDOUt5bTB4V2FtZmNCeFB1b2pEYXg3OWFwVDEtQXJzWEg2UG9GYWtHMjFWZEQwR1JkT296VjVNcHctMkJfRzViS2xjOW5LRHdmNmxZ?oc=5",
+     "source": "HotelBank",
+     "published": "2026-11-29T21:33:28+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:0394942174e7",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "長期金利が一時2.100%に急上昇、来年度予算への警戒も",
+   "why": "",
+   "tags": [
+    "為替・金利"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T21:33:42+09:00",
+   "articles": [
+    {
+     "id": "54bfdb085744",
+     "title": "長期金利は一時2.100%に急上昇、来年度予算への警戒も #エキスパートトピ(久保田博幸)へのコメント",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkJBYVNEWHlFdlRIYUlMcklIVVF0Z2NyZlJ1YXNQdXRGc2IwTGtYcTlEX2F5STI0YW43NnVHam5ZZ2xLampBay1mSmREZmdBY1Vva1doNlFrS2k4ZkJrdHlZZ1JVcGRIeVhpYlQ4WWd5Yl9uMWhfV3ZxTlBSSGdLWjEtNVl2NEI3d256U0ZR?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T21:33:42+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:54bfdb085744",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのロングダウンコートが高評価",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ねとらぼ",
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T21:42:46+09:00",
+   "articles": [
+    {
+     "id": "4c3523ae3a41",
+     "title": "「冬はこのコート以外は着ません」 ユニクロの“ロングダウンコート”が大好評 「まるで布団の中にいるような暖かさ」「－6度の朝でも重宝しました」（1/2） | ウェア ねとらぼリサーチ",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwaUV3UXp0SWRLMGljblEzWDFIWWg5VGpEU19RZ0YwU0hSY0w3R0E2T3N4dzI4Sm85OElUbXZaT1BEWXVOWXRvekZLM3JRLVJXVktHMG15SWdJSXJoWjMyTHR2Y9IBaEFVX3lxTE1jRnpndHJvd3JGNDdKeHZNRHdQOVMtcjFxWWRwN0ZFLUhNaXJiU0lHSlZVOERYQWpkM01fbVVMcGdkRXl4WmNhNUNvc2V0U2FBZUNKZXp4NVp2ajNndmlUM1lQRDFFWXBt?oc=5",
+     "source": "ねとらぼ",
+     "published": "2026-11-29T21:42:46+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:4c3523ae3a41",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "カンフェティ不正アクセスで会員情報漏洩",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "shiritomo"
+   ],
+   "latest": "2026-11-29T21:50:40+09:00",
+   "articles": [
+    {
+     "id": "6d094f5c90f2",
+     "title": "「こういうことがおきると、二度とできなくなってしまう」――カンフェティ不正アクセスで会員情報漏洩",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1UTGF4cEktbWRWVzg4V3A1NkVkeUxKRndYSEdPUEJxZjdFVHBGaS1sTTBIWWVHOE1jSXF1UVQ1MDFJeGM?oc=5",
+     "source": "shiritomo",
+     "published": "2026-11-29T21:50:40+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:6d094f5c90f2",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむら限定「モンチッチ×ポムポムプリン」ミニトートのレビュー",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース",
+    "ぴあエンタメ情報"
+   ],
+   "latest": "2026-11-29T21:54:43+09:00",
+   "articles": [
+    {
+     "id": "b31893d899b8",
+     "title": "「モンチッチ×ポムポムプリン」が神コラボ！しまむら限定のプチプラミニトートを購入レビュー (ぴあ)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0YxTE9MenBRNFZYSzBGaTF0aFNLUGl5ZUNjQmRXU1hzNGMza09xVzJGQ1FGYnpNVDBZYnU1QzZUUk9TSEpNRUFndHZ5RlpLQkJ3Z0ctSXVJRWJJbzBXd1N0czB5eEVJXzBUR3RIRURhYXl5Y3ZNbV82QU5zWTk5TWM0dEdYX09iMGt6U0Fn?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T21:54:43+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:b31893d899b8",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "平塚市議選で檜山氏が地方税減税などを訴え出馬意向",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T22:00:00+09:00",
+   "articles": [
+    {
+     "id": "66050cfa0b82",
+     "title": "平塚市議選 檜山氏が出馬意向 地方税の減税など訴え〈平塚市・大磯町・二宮町・中井町〉",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNE5Jc2pkeEhJcDV3TjdTeVNOVmVteHc2Z2NGdko1TXJsVnhMelE4QlVYUWRfQjhNY2U5NTg3RG0zNlVPWWd1WllzbWlIXzFVOUlBODh2YkpkWVRscHU5VVlyeG1mSXhEd01aUHdIcFNNQTJZSGt2V204b1d0THlYOdIBgAFBVV95cUxQNE5Jc2pkeEhJcDV3TjdTeVNOVmVteHc2Z2NGdko1TXJsVnhMelE4QlVYUWRfQjhNY2U5NTg3RG0zNlVPWWd1WllzbWlIXzFVOUlBODh2YkpkWVRscHU5VVlyeG1mSXhEd01aUHdIcFNNQTJZSGt2V204b1d0THlYOQ?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T22:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:66050cfa0b82",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロの人気レーヨンブラウスが値下げに",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "LIMO | くらしとお金の経済メディア"
+   ],
+   "latest": "2026-11-29T22:30:00+09:00",
+   "articles": [
+    {
+     "id": "31d97d10051e",
+     "title": "ユニクロに急いで！人気の「シワになりにくいレーヨンブラウス」が期間限定で値下げに！3990円→2990円！12月3日まで",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lQ2x3WWF3Z2tuVmtCR2FTWmNpamFtdTZsX1luZU1faUVXYmZGVzExemhBbGE3WHJoRkVBb3JFX2FRZmItZUN2OEZmUjQ?oc=5",
+     "source": "LIMO | くらしとお金の経済メディア",
+     "published": "2026-11-29T22:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:31d97d10051e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "LINEギフトでブラックフライデー特集、最大50％OFF",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "Dellows News"
+   ],
+   "latest": "2026-11-29T22:31:09+09:00",
+   "articles": [
+    {
+     "id": "e27ac5784b00",
+     "title": "LINEヤフーのLINEギフトでブラックフライデー特集 最大50％OFF",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tM1dYX0xPTUM3ak90NlNBcW9XVEJkMzZPclNzLXJNSFZnb3V3OEpTUlg2MmJfWkxLdk9iUUJ4bFhPOFZ0YXc?oc=5",
+     "source": "Dellows News",
+     "published": "2026-11-29T22:31:09+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:e27ac5784b00",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのレーヨンブラウスが期間限定値下げ",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Yahoo!ニュース"
+   ],
+   "latest": "2026-11-29T22:35:33+09:00",
+   "articles": [
+    {
+     "id": "ce512d86dde9",
+     "title": "「アイロンは不要！」ユニクロの“レーヨンブラウス”が好評！今なら3990円→2990円「リピ買いのチャンス」（LIMO）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kTGs2TGVUcURDNExid09PclRXVF9yVzIzRHVUTFhSLV95dDAwWTR2a042ckV6MkNzQUtMbEtqSTQxQmJfNDdhcS1wYUczSTV3OEhGbTBXd0Rlanc2TG84R2VqR0hNR0FGeUFpYU1BLUhQWEx4ZnI0NmtKRE5haU0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-11-29T22:35:33+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:ce512d86dde9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日銀利上げに伴い大手やネット銀で預金金利が上昇",
+   "why": "",
+   "tags": [
+    "為替・金利"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "SmartNews"
+   ],
+   "latest": "2026-11-29T22:37:00+09:00",
+   "articles": [
+    {
+     "id": "25019d81b4ee",
+     "title": "日銀利上げで預金金利上昇 大手やネット銀で引き上げ | スマートニュース",
+     "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNWmtKQzdsU1NvdXR6VHRhWDVqY21ZUWVXX3hGVmdHOEhuQTZJYmtTTWs4SWczR203RTlxRk1MY3RDb2Q1M2NkZElDYTNkTTBqTDhzekotRWt6YXhYUnRiNGxrTURZeVBOV3B6NDlxZk5OYlBPa2did2NjSmZ4SnNGSEhSQnRmMlRyZ3pFUHY0V3BVYzc0UTZialE5bE1FUVR2ZGRKVlQxSTFIdlZNTktuUDNpRV9mYWpmSTc2cnZqWTBqM2ZBb09CSlJPVTFSSDhEV3gxbElmY05WdlV6UzhwUlNWbGdKMkpsaF9xaldRWFlDcEF1a1JoU3Y5RlNSeFI5QWFCLXRtMGhIU1pLWVk2MUprSDJqR3U2UmhUdXcyV0E1UDRCaVJ5Z3BMNThULWg1SDlfcTVWNTNIcDd2WndYSTVva29faHVoc3RtOGxuYTdONnNPMDVpVU1IbEpGaE95UUw3OUZmVzRiMDhxWGpYaVB1T21LRE9QX1ZRNDFVYlNxZHNpRWtKX2t3OTFLdC1PUk0xQmtLaw?oc=5",
+     "source": "SmartNews",
+     "published": "2026-11-29T22:37:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:25019d81b4ee",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "しまむらの大人カジュアル服の紹介記事",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-29T23:00:00+09:00",
+   "articles": [
+    {
+     "id": "4dbd4a4768ce",
+     "title": "え、これ【しまむら】！？って驚かれそう！ 気負わず着たい『大人カジュアル服』",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTExejFJZC1KbXVQN0hlVG5zMkNqY21HUW9RNDk0ZFZ5WjlEVE54Y09HNmgwdVp3ZlV1TjlqRDdzS2NmUnFBUGRSTkdCYlRUbE1Pc3F2bjRWS2lfdjdvVVJ1c3lVQzdtTHpSRzJ4dGZWelVHVGZKaTFnclZFQTJwQ0xIMngtbzNKc1hZSGljbjZlb0VDNXNHaFhubGhRZTNHYlA5WVNlamsyN3PSAacBQVVfeXFMT0Vyc0lVMnY5eFlPd1Bfam11eWRnLVVDbkY2ckJEbkZGVHEwNG9uWHRuc04zd1FraXNHcnNWRnZJMVBKQ0phVF9pRDF2QXZ3dDBobGtzcmE2dTZ0Vlk2QjJUTVFWOWJwM0pELV9Wc0J4RUR2VDNCV0ZjTmRzWmRMZHlBMS1LVjZtSG5MdHBVbE9QVEVqZkRpcTlPRWtmR1BQbFllSEFBVG8?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-29T23:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:4dbd4a4768ce",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "楽天とShopifyが語るAI時代のEC戦略",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "楽天",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "日経クロストレンド"
+   ],
+   "latest": "2026-11-30T00:00:00+09:00",
+   "articles": [
+    {
+     "id": "53ec041145d6",
+     "title": "購入決定時間を41％短縮 楽天とShopifyが語るAI時代のEC戦略",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JT2l3UHE5M3g0ZFVtN2RUTzRzWlZpWUNMVTdiWE85azczV1E0MlFEMlZwZU9rMDdYZXdSSVpyMHRCbTFPTGk5bFEycm5Oc3c0ZFFqbmpOSVpkUlE3RU9kR3M3ZHo1QQ?oc=5",
+     "source": "日経クロストレンド",
+     "published": "2026-11-30T00:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:53ec041145d6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "中小企業庁、稼ぐ力型の賃上げに向けた特設サイトを開設",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "日本食糧新聞・電子版"
+   ],
+   "latest": "2026-11-30T00:04:45+09:00",
+   "articles": [
+    {
+     "id": "049c73c7bd66",
+     "title": "中小企業庁、“稼ぐ力型”の賃上げを 特設サイトで制度活用例",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlanM5NWpRc3l4UEg3QXQ3YkJlQ0dMNHN1VGhzNFJ1Z2NKc01uZGM0N01kZHJWdjJtYkFlUGg1RHB3WnJvZjlKakxXc1ZRc1duLVpQSUlMUmtieU10NTlSZG00WnlKYmZU?oc=5",
+     "source": "日本食糧新聞・電子版",
+     "published": "2026-11-30T00:04:45+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:049c73c7bd66",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロのサンリオキャラクターズ新作UTコレクション発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "au Webポータル",
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-30T00:27:41+09:00",
+   "articles": [
+    {
+     "id": "af5ff77f8ba2",
+     "title": "「サンリオキャラクターズ」新作ユニクロUTコレクション第1弾がいよいよ発売！デコレーションシール風デザインのキッズ向けシャツ全3種",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5maTJXMW5odWZzNW9seFJKNXRlV1B4cmtRTU5aS2pqZzlkeGR2ZzdCRTMwaGxNQzgyNTQxQUpPNWJnQTRNQjVzQW9fV0pQR2MyNHhVbUxNZ2d1b2NoSGlCcFJXU3h5cUdGVHdDMkJR?oc=5",
+     "source": "au Webポータル",
+     "published": "2026-11-30T00:27:41+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:af5ff77f8ba2",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "スーツアップの中国・四国地方応援キャンペーン第18弾",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "PR TIMES"
+   ],
+   "latest": "2026-11-30T01:10:02+09:00",
+   "articles": [
+    {
+     "id": "9591870cf585",
+     "title": "「スーツアップ2026年地方応援キャンペーン」第18弾（中国、四国）のお知らせ",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TS1RST0liaU1nN0lCR1BMeVZteGQxcWdZaHJLUVFZTE5ETS1QVkN6TGFJNmprUWJpc1pYSW53QjlpdEZMSFlCbVhjeDZJaFpCTU5FQ0hESloteFp5UkozWl9sS3NTTVFGdEE?oc=5",
+     "source": "PR TIMES",
+     "published": "2026-11-30T01:10:02+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:9591870cf585",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "中四国の社員数100名未満企業向けスーツアップ20%OFF",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "Dellows News"
+   ],
+   "latest": "2026-11-30T01:10:02+09:00",
+   "articles": [
+    {
+     "id": "0a28c04f45ee",
+     "title": "中国・四国の社員数100名未満企業向け、スーツアップが20％割引",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KcXBtTkRjOXZsUExPNVlVanVSRjhlTF9wREVNSDBLVG5jdXJOZlV4ZnVjbzM0aUVVaUMzRTRoU1V4RzQ2ZHpV?oc=5",
+     "source": "Dellows News",
+     "published": "2026-11-30T01:10:02+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:0a28c04f45ee",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ユニクロコラボ新作の注目アイテム紹介記事",
+   "why": "",
+   "tags": [
+    "トレンド",
+    "新商品・サービス"
+   ],
+   "company": "ユニクロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "ｄメニューニュース"
+   ],
+   "latest": "2026-11-30T02:00:00+09:00",
+   "articles": [
+    {
+     "id": "3993fdc49189",
+     "title": "【ユニクロコラボの新作】キターーーーッ！ バズる前に狙いたい『注目アイテム』",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFRUWUtfSEtNaU9ZQmdyUWw1RG5hdDNzYWNRa1QtLVFrMEloSGVFZ1lJa0JNV3ZfbG9lT0tXSURjQml6eXlDam8wNzJJQlNLVkJTM1NfRTBveEM5cWRYdnJnUndHSGxpLXB5cXM3d0FxLWdHY3luc1pmbEF3aG9JQWE0amRIdVcxQUJmSHJQbHYtaHZHeVdUZ29GdU8yNTFZUGE1NF9wTdIBpwFBVV95cUxPWFRUWUtfSEtNaU9ZQmdyUWw1RG5hdDNzYWNRa1QtLVFrMEloSGVFZ1lJa0JNV3ZfbG9lT0tXSURjQml6eXlDam8wNzJJQlNLVkJTM1NfRTBveEM5cWRYdnJnUndHSGxpLXB5cXM3d0FxLWdHY3luc1pmbEF3aG9JQWE0amRIdVcxQUJmSHJQbHYtaHZHeVdUZ29GdU8yNTFZUGE1NF9wTQ?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-11-30T02:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:3993fdc49189",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日銀利上げ見通しと高市財政政策の重要度",
+   "why": "",
+   "tags": [
+    "為替・金利"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "ダイヤモンド・オンライン"
+   ],
+   "latest": "2026-11-30T04:20:00+09:00",
+   "articles": [
+    {
+     "id": "e49ca309c3e4",
+     "title": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5",
+     "source": "ダイヤモンド・オンライン",
+     "published": "2026-11-30T04:20:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:e49ca309c3e4",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "国際鉄道見本市に単独出展した老舗商社の思惑",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-30T04:30:00+09:00",
+   "articles": [
+    {
+     "id": "cea7f5b79e9f",
+     "title": "国際鉄道見本市に｢単独出展｣､ある老舗商社の思惑 新幹線や海外向け車両に供給､｢鉄道産業の黒子｣",
+     "url": "https://toyokeizai.net/articles/-/966083?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-30T04:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:cea7f5b79e9f",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "石破氏政治資金パーティーで防衛力や消費税に言及",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "日本海新聞"
+   ],
+   "latest": "2026-11-30T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "45d34e64d1a2",
+     "title": "日中関係、防衛力強化や消費税減税を巡る議論に懸念 石破氏 在職４０周年政治資金パーティー",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UTzg0S3JyVmM0YmFrM3lfU3dCYXc4dllWUEhQdjZzemxJa2ZydHZ0VXpLM0ZrSWF6Vm9BcHFibTBtcC0tYm1qTE42SFBzNG95?oc=5",
+     "source": "日本海新聞",
+     "published": "2026-11-30T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:45d34e64d1a2",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "2028年春入社を目指す就活生の「就職人気企業ランキング」",
+   "why": "",
+   "tags": [
+    "人・採用"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-11-30T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "f3a83e4b694c",
+     "title": "早期に動く就活生が選ぶ｢就職人気企業ランキング｣…3位は大和証券グループ､2位は住友商事､では1位は？",
+     "url": "https://toyokeizai.net/articles/-/966127?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-11-30T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:f3a83e4b694c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ドイツの賃上げと賃下げに関する編集者視点のコラム",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "日本経済新聞"
+   ],
+   "latest": "2026-11-30T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "391e94cf4324",
+     "title": "編集者の視点 ｢ドイツ､賃上げと引き換えに賃下げに道｣",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWF9uT1M5SmNETXNHU3ByVmJ0ZVRFVEl5amZhbWRfSUp4bVZRcGtJZmhUSjgtci1hTmVKanBHOHQ1ZEMxcVZVT215T2VVYUV4WWhGU1A3eHlHZjd3dElicG9Rb1YtQXVoa3QzeVhqY1hIRkFGU3JWamU0UFZDbTA?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-11-30T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-11-30:391e94cf4324",
+   "theme": ""
+  }
+ ],
+ "c_items": [
+  {
+   "t": "『VOGUE JAPAN』アワードはSixTONES、高橋文哉、戸田恵梨香ら8組が受賞 きょうからインタビュー公開【受賞者一覧】",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlc05lUWlHQVRpSExtUkkzX3lTN3d3cTJucEctYi1laEhwZ2hTMnpuR2xrNVotNVlrU3BodXZpcXZSaHl0ZHh0bUhfeUxUQXVyR0VKam5ZUnlIdw?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T01:27:11+09:00"
+  },
+  {
+   "t": "くにジョブで子ども議会を開催",
+   "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVnNuUjl4WTEwVkdoRmNRekl5c0EwUXQxUjFzRWVKTFJkOThjQ0NmSWdyRWYxVVBsSHR3REJub0V3eENGSFNjRGg4akxEcFBRQ2JwcmNidVpLaUdra3ZmbDhlUjZ4MlhTNlVCTTF4TUZmdTdpUWhxd29uNWEteHpSQnAzLS1EV2tjUmpVV1hqaWkxczdqVFZma3lWY1VzS0dXaHZqOERuTWVwVHFGcHloeVMzcnRJX2NtSXRhS1FJZ1FOczVYWjZzbHRORUYyMTMxSDFCaDZKa1gwMkxSSnpiNDdBT2l6aVZzVGJIczR3X0cyTGV3S1F4M3ZMVmh0YW52TEFoVVRyc0dMaHRtSTBacnFtc1I?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T03:49:33+09:00"
+  },
+  {
+   "t": "日出郎のプロフィール・画像・写真",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uQW5FU2Fsb0tqMDFVZFYyUUM5RUE3OXliVzNVYmNaWU5wc2V6RmstazVNeExBemM1bjk2Y2VxUktCQWxRVGgwMXZPbw?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T05:21:10+09:00"
+  },
+  {
+   "t": "「メチャかわいいですね」人気バドミントン女子2選手、雰囲気がらり…最新ショットが話題「スーツ姿よくお似合いです」「応援に行きまーす」",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDh6ZmcxQmpiWVNIS2x3cVRmSzFyTkYtZDZnODZnbWM3b3FUWnNvdVBPLTl1MEpHX0liSTFDTjdhcm5vSThseWpHbk40THE5b2podzYtRmtVR1RpSWtzV3UyYk1mYTdXT2J4RE1PaXYxQUxhWVJBY0dUYkVyc0txbk1JU2pkT3B3?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T05:47:46+09:00"
+  },
+  {
+   "t": "December 26, Osaka: Shinya Aoki and T-Hawk Team Up for a Tag Title Challenge Right Before RIZIN New Year's Eve — \"Someth",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSYnNWNUd1aFd3cXlnMzRTLUVVVzZIZjFNcGJtQ0ZqMzVoVFNYckxCSUtrTEVmQmgyaGJUZFVUQmNTTlRHdG9IZDhBc0ljNUlHbUVsVkVRTEY?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T06:00:00+09:00"
+  },
+  {
+   "t": "１２月２６日大阪 RIZIN大晦日前に青木真也 T-hawk組でタッグ挑戦 『閉ざされたドアの向こうに新しい何かが待っていて』の巻",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVVlCQm5hUTRrSmtLSU9jalpCSGMwa042aHFHQWQtOEVMWUdQbjVGUjI3X29YZkVGM2NxRDZrczN4THp3bkFaYXZhYlZOSUsx?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T06:00:00+09:00"
+  },
+  {
+   "t": "人口わずか110人の小さな村が､なぜ｢羨望の高級住宅地｣に？田園調布の隣･尾山台を歩いてわかった\"意外なルーツ\"",
+   "u": "https://toyokeizai.net/articles/-/966088?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T06:15:00+09:00"
+  },
+  {
+   "t": "中国の統計から消えた｢4700万人の失業者｣を暴き大反響も､55歳の若さで急逝…｢良心の経済学者｣高善文博士が遺したもの",
+   "u": "https://toyokeizai.net/articles/-/963554?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T06:30:00+09:00"
+  },
+  {
+   "t": "｢嵐｣社長《タレントの政治利用に異議》が｢戦争賛成者｣と批判殺到…実は反戦と縁が深い？ジャニタレの\"意外な背景\"",
+   "u": "https://toyokeizai.net/articles/-/966236?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T06:45:00+09:00"
+  },
+  {
+   "t": "《日本メディアでは珍しい天皇、皇后両陛下の「素顔写真」》チリ大統領専属カメラマンが捉えた“皇居へ向かう瞬間”や“車内から見た景色”も",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2U4UmxLVkhZVzc5VzVCdklaclRQTWsxOW5fNVJZM3JnU2lha0RjbENsdGRtSGdfRFFXcWk1cURxSExpUS1qNmpwUk80ZjZSdGljX2dwWDBzeE5DQWRMMmtNRlNBWS0wUmdHS2ZiSXlSRWMzVG92TXI4Y3ZoUG9FclhSamZXM2tfYUFoY3hGY1ZxTFU?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T07:00:00+09:00"
+  },
+  {
+   "t": "日本人が海外に出ないのは「国の危機」 エクスペディア日本法人トップの有給改革論",
+   "u": "https://www.itmedia.co.jp/business/articles/2611/29/news009.html",
+   "lane": "retail_ec",
+   "date": "2026-11-29T07:00:00+09:00"
+  },
+  {
+   "t": "｢お母さんの夢は何？｣に答えられず…｢女の子に学問はいらない｣と高1で進学を諦めた女性が46歳で大学に合格するまで",
+   "u": "https://toyokeizai.net/articles/-/966008?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T07:00:00+09:00"
+  },
+  {
+   "t": "｢高齢化した恋リア｣が次々ヒットの異例…NetflixやPrime Videoがリードする､｢日本の地上波｣が見落とした市場",
+   "u": "https://toyokeizai.net/articles/-/965994?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T07:30:00+09:00"
+  },
+  {
+   "t": "バド美女コンビが福井大会を前に恐竜ポーズで「ガオー」……スーツ姿にも「メチャかわいい」「よくお似合いです」とSNS反響",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XRVh0VEVrWHNjeU1yOERkVnhKRTBKT1ZXZlhtbzQ0QVdiRU9hYkJNeW5XUmZWbUVuVlo0UU1lbEFzQUJ6UDR1VndtaFlwZEFiRFNlbWZQUHozZktNbmZj?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T07:56:31+09:00"
+  },
+  {
+   "t": "追悼｢いのちのスープ｣辰巳芳子さん《料理研究家の枠を超えた101年》受け継ぐ\"食といのち\"への思い 阿古真理がつづる",
+   "u": "https://toyokeizai.net/articles/-/966138?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T08:00:00+09:00"
+  },
+  {
+   "t": "｢人口はうそをつかない｣､だから不動産一本やりでなく｢不動産の商社化｣で勝ち残る､新たな事業も収益の柱になる",
+   "u": "https://toyokeizai.net/articles/-/965948?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T08:00:00+09:00"
+  },
+  {
+   "t": "｢食っていけるかどうか｣で職業をランク付けする人への静かな憎悪…｢食っていける｣仕事しかない世界は楽しいか？",
+   "u": "https://toyokeizai.net/articles/-/965945?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T08:00:00+09:00"
+  },
+  {
+   "t": "\"動物のお医者さん\"になりたかったけど…｢1匹の死を無駄にしたくない｣と男性がたどり着いた､もう1つの命の救い方",
+   "u": "https://toyokeizai.net/articles/-/965663?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T08:30:00+09:00"
+  },
+  {
+   "t": "クシタニ、新レザースーツ「レフトフィールドスーツ」オーダー受注開始 36万円から 2枚目の写真・画像",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mSVA3N0M3ME5lQ2NyTWlIVGdEWU5QT1RDVzFWSGxGLTZhb1pmbVVxREpiMmJkY2QzSG5KcWRMWDU5TlNob2xWVmFKUnlaOHlQNVYyMTNwdlhnaXFWcC1KYV9pdF9GdFU0X1d6YlIxMA?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T08:30:03+09:00"
+  },
+  {
+   "t": "M!LKの王子様ショットに見惚れる！華やかなステージ衣装から気品漂うスーツ姿まで、目が離せない眼福カットを厳選",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00cmhLRkUyU29MaFZuRmN0alpGbjNOSWNBN0VrTUJveTU0dlNHV3lqckZ3Yzdzd3lKS04wU0Jmam1VNnpsYUpFSFJWUl93RmZRYlBxRjM2TDY?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T08:51:26+09:00"
+  },
+  {
+   "t": "一般の人々は、防衛展示会で「ステルス」スーツを体験することができる。",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUtDNTJ6M0NsX2NQU1RPNXhjMzB5TWtSTm5DQlk2YnhULXNYSlNWWlo5N1Q3cjVfdXZKQmM2aEpkSUtrRVF5RDFPMjh5Q2pvZm1QcnBhQ1h1eGYwOThMYmpYZTJfZ05NUzNnbHNxOWRkUjlKeVBZV1p6MnVMTjg1RndHQm90SDBYb3R1clhIeWdtaC1qbDlsZUFFWS1VZ0lMdzBR?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T08:54:31+09:00"
+  },
+  {
+   "t": "｢夫がゲームに夢中なら…｣ 喜界島へ嫁いだオタク妻が､孤独の果てに\"ドハマり\"した意外なモノ 多趣味夫婦の最適距離感",
+   "u": "https://toyokeizai.net/articles/-/966047?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T09:00:00+09:00"
+  },
+  {
+   "t": "名古屋市 減税効果検証再点検へ…１７年調査 「内容に不備の可能性」 ：地域ニュース",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUVhqSTc3blpPWk5LVll4NHZwcUtVUzhHS2Z1bThsRWNzQk5saFUzeDFwTzZ0OGFUWXBYSHNKOGZYQ0dWUmZFQmhINXE4aFUwUHU4RFNKMEd0UjYxTGoxZ3pGbU9qX1hiSnl2eHhoQVc?oc=5",
+   "lane": "economy",
+   "date": "2026-11-29T09:40:00+09:00"
+  },
+  {
+   "t": "秀長は\"正室だけを愛した\"と思いきや…ひとりだけいた《側室の存在》と2人の間の娘のその後",
+   "u": "https://toyokeizai.net/articles/-/965453?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T10:00:00+09:00"
+  },
+  {
+   "t": "【一粒万倍日】「ヴィヴィアン・ウエストウッド」最強開運日に向けたレザーグッズ発売 日本限定財布も",
+   "u": "https://www.wwdjapan.com/articles/2562712",
+   "lane": "industry",
+   "date": "2026-11-29T12:00:00+09:00"
+  },
+  {
+   "t": "【12月】すべてのお客様が対象！ポイント還元のお知らせ",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WExhcHJvWkpIbUpxOXRVYTc2VXhINWFwOXpLTGw5TkQzQ1UzXzNKNTdEU0VFNFRBUkZMZ3VyNXpKSXlLT18xeW5aeXVxMU5tSkk4SEdWbk9wQXNkREtERGxGa0xxVW9vOUFCOWhPVzVNb3M?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T12:00:00+09:00"
+  },
+  {
+   "t": "ＴＥＮＴＩＡＬ、累計５００万枚突破のＢＡＫＵＮＥにクリスマス限定商品 - https://kabu-ir.com/",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05TGxCRW9VeEhuR19UTnkyci1qNVJpd01mWmtCTnBwVERfUjVtbk85aTM1QWVSRXlULUgxQTJUSEZSaS03ekJTT3JreU1WaUVsSWNHVw?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T12:00:00+09:00"
+  },
+  {
+   "t": "パリバゲット、「Golden」のEJAEとタッグ ロックフェラーセンターを3年連続で彩る",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaWVpZZE5RTmZiOEJlWGw0eUFHZFVsc1hZV21tLWo5aXBPd0pNbjRGQkVBNGlvc28zZjl5SUNxa3lYOHdwekVZb0VRNlZoNnJZZ3lVTFBaNGlEQnM?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T12:24:55+09:00"
+  },
+  {
+   "t": "PLSTの新作ワンピ＆セットアップは1着あると便利！コーデが決まる♡きれいめアイテム5選",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obFIzam5VcDh2aWpZYjV1OTl3enhRWHNnalo3NFpfaEo0blJSYjBkUjliOWNaWFFERTJDa01PRnFKTDVidmpXODhyNW5MS1owalNTYmkwcVVocE5vOFdR?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T12:42:58+09:00"
+  },
+  {
+   "t": "近藤健介、栗原陵矢、周東佑京が「こんちゃんBASE」に集結！ パ・リーグWARトップ3の豪華共演が話題に",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NYXowS1lOUnV1SzR4X0hkeUphOGVTQlRhN2I4ZmxUTFhLRnVQNGl2bnRyZk9JUmw1dmhOQXFYZDluT1h4a2o5TEZNQVlIZ3VYUm4zc3FkYlFubEN6M2c?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T13:15:37+09:00"
+  },
+  {
+   "t": "「Tomorrowland」タイで初の大規模フェス開催。Swedish House Mafia、Martin Garrixら100組以上出演でチケットは完売。当日は配信も予定",
+   "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wYmlpcFJxLU1vT0FYR3pxc2NnVWo3Y2dhd3B1RFppT0RaeGVJeWd1X0pyM0tOLWtLb0JyU0tXYkpwTmNabzAw?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T13:25:41+09:00"
+  },
+  {
+   "t": "りんご丸 (@__ringooo02) on X",
+   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xOFlWU2NjZUgyWFNiZzJPTEh3bjVVdnB3TEtkTmhzeFgtN1Z6ZmFxWDBOMEVWcjhHc1NF?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T13:42:00+09:00"
+  },
+  {
+   "t": "「コスメキッチン アダプテーション」からアフタヌーンティーが登場 季節野菜を使った食事でせわしい季節にひとときを",
+   "u": "https://www.wwdjapan.com/articles/2563130",
+   "lane": "industry",
+   "date": "2026-11-29T14:00:00+09:00"
+  },
+  {
+   "t": "耐火スーツを着たロボット犬、試験で1,832°Fの炎に耐える",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlJCellhLUxGeW9xdFlTSGZ3Q3dLbGQyN09KQVpqX2o3Nmt6ajRIcUlLMDg2M2pQUE9ONENIZkJYSC1jMWoxRUhlMlhpaDg0djdFWDYzQ3pkUlVLcFp3VDlNYXBObWRuNzNXUkdfbm02Y3VleEdtcHBSa1hXSUdHUF8wUUxXaUpxQndtd0xuaU56N0Fpd0hz?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T14:33:00+09:00"
+  },
+  {
+   "t": "【11月29日更新】楽天モバイルキャンペーンまとめ - 14,000ポイントもらえる三木谷社長の紹介キャンペーン詳しく解説＆新規・乗り換えで人気iPhoneもお得",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkdFV2VE1DRENIOGt0ZTFDNXBYdmI3VFJ4UXpJQlRCM2NDZlZiczZoTlNDTzQ1UWJ1SkcxTjNQQW9EeC1Ic2xtTl9OOVNod01XUmRuTjR5bjRtRFI0VWlPZGpDem92RklENkE?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T14:49:04+09:00"
+  },
+  {
+   "t": "【2026年クリスマスコフレ特集】リップ：うるおいとツヤをまとう洗練カラー",
+   "u": "https://www.fashionsnap.com/article/holiday-2026-rip/",
+   "lane": "industry",
+   "date": "2026-11-29T15:00:43+09:00"
+  },
+  {
+   "t": "アライアがホリデーコレクション発表、ハート型「ル クール」の巾着やシューズが登場",
+   "u": "https://www.fashionsnap.com/article/2026-11-29/alaia-holiday-2026/",
+   "lane": "industry",
+   "date": "2026-11-29T15:00:44+09:00"
+  },
+  {
+   "t": "Travis Japan松田元太のソファから頭が落ちた衝撃の寝姿！スーツ姿でぬいぐるみに囲まれぐっすり眠る様子に「頭に血が上りそう笑」「どんな寝方!?」「それでもカッコいい」",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QT0FkdmJULXpkc2VOa1FvNl9ZRGxfancxc2Q4ajRzRUthR0hxTGVjT3JxajBBc2xhY2wxRUxFMW45WEktcGZaRTI5NnZxV05heEtvUV92Z00?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T15:31:33+09:00"
+  },
+  {
+   "t": "クォン・サンウ夫妻の17歳長男ルッキ、頼もしいスーツ姿に「いつの間にこんなに」",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnlfUmdVUGlWUWFxa0VqV25XUGQzSEZER245bUV4cjFMTHRIV3Q2cklmZGJBOWNNMWg5bUlFc2F2X0JKMndlNmNxTTZhODBQNGxSUmUtczBfemxNaXYxM2VBNUxVb2Z3TnlzdHV4LWwydFBxVE1VRkFYMFRlRWJORHJGMVJQd1U?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T15:57:00+09:00"
+  },
+  {
+   "t": "長嶋茂雄―松井秀喜―織田翔希､国民的スターの系譜がつながる｢メークドラマ｣なるか？",
+   "u": "https://toyokeizai.net/articles/-/965940?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-29T16:00:00+09:00"
+  },
+  {
+   "t": "天翔天音：藤岡弘、の次女 “超ミニ”キャミワンピで魅了 「全てが美しすぎ」と話題に",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3QzBrVENnZmFkTUowWnZzbEYxUmZCbWNORWxVdV9xeVZLdkJPdGFSUzY2Uy1IT1lqNEZUQm52NVBuVmhNTnlhSnlOeDhONF9FWExmRVotUkcwM0cwWktSUnA2NWdqVHQzX2I4?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T16:55:00+09:00"
+  },
+  {
+   "t": "不正アクセスによる個人情報流出問題が相次ぐ現状を是正するために「AI生成した6億件の架空の個人情報を流出」させる策を発動させた人物が現る…試み自体は面白い",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xOGhFeGYxVzAySUp5Y1IzdEppNl9BXzZyVGdXbzdfclRzc1NPeFBOSE9PcXdaVjQtYUV2eEpybHBHUzBDNWc?oc=5",
+   "lane": "it_sec",
+   "date": "2026-11-29T17:52:52+09:00"
+  },
+  {
+   "t": "ＪＦＡユニクロサッカーキッズｉｎ奈良 (奈良テレビ放送)",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUThSeWlJN0JUSWlSbTljWkR1cjZYaFJGcTZ5VWozbDBHX0Z5a2RLOWcxVzdQQkxZZ2xJMFQyOTdxRE5rbXRLbkR6eUREalMwYm4wSjdLaUJ6ZnE3ZFNBdW1vY2lza1d2dkRrSlNEdmhrUlpaUmY1SXBIRE1nbTluR0JwTmV3OXhxN29oRzZn?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T18:54:00+09:00"
+  },
+  {
+   "t": "ユニクロ日本ジュニアゴルフカップ2026 8地区対抗戦の出場選手・成績",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDVySXFYNEw2VmhkSXJNaTdIWjJKT2ZWa1ZPM202dzRQQ3RWWXV2OHJjVThiRFdqUnZqZnR6eHRYSVdrRVR0bktna3lsb1p1Q05GN2RzeFhxOE9NLVQ1QWVVRnJZaUVXTEhjNE5HYWV4UmlRS3Z5eEIydUVGT09yRA?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T19:11:20+09:00"
+  },
+  {
+   "t": "デジタル変革フェア - グリーン消費とハノイ眠れない夜2026：夜が更けるにつれて割引率が上がり、多くの商品が最大100％オフになります。",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3kzbm5tcmtRM3RSbkZwSTQ4U3hISHpSVklKV1d4UmlIRGI3dEJvckZEcFBRdGxMa1ZsdUxEenRlV3BkZ2dSRjJYem56SlZNanI4Wks3WkZWaWFXUE16MTJPVk9PZVROalZJWEg0aWdrdGxMQ1EyVS1faGdFSkpULVBXeUlDRk9Za3R3YVVpT1VEUUVZRUZFN3k4VXB0UGhoQUN2SEJGRnZ6eFhtOGJPRlJzZU96OC13ZGdTajRCNy1xNENXdXZmOC1rMUEtYkpkbUI0ZmVDUVlGN1Awbndj?oc=5",
+   "lane": "retail_ec",
+   "date": "2026-11-29T19:12:07+09:00"
+  },
+  {
+   "t": "食品の消費税減税で、どの出費が減ると助かりますか？(みんなの意見)へのコメント",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWURfT21BUHVjY000QUh6amRmaEdkVDlHNVVYVlRaaWpuamtLS25RdXF5WVRxM3hBT3BUZDNZRVM4Q2xkSmZjRU94cUtiTU9mWHJGOGVZRDZPQnYza1B3ekhqVmJweE11S2VnRHVoNG41V0ZNeUFQY0twV3F6RzdPTWpyYWtRQ2xqVTlGNQ?oc=5",
+   "lane": "economy",
+   "date": "2026-11-29T19:25:40+09:00"
+  },
+  {
+   "t": "21年ぶり再結成のFin.K.Lに何が？「めちゃくちゃ」発言の理由",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHhkRm5IXzNwbC1UQndzNk1EYWtvM3VOZnliRHZuQXY0cS13NUM0NlYxVXZWUDRCQnR4SVR4NWVqQzlzT2RNaGFmRnpTYnhSVlJYUDJOUVo2N0xsQ1pZZi1RQ2hySlRLanNEZ0dnLWtoVFJMZndPakQ5UjNYMUhxRDdBZVVEWnc?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T19:48:00+09:00"
+  },
+  {
+   "t": "「賃上げ定着に全力」 日西会長退任、後任に南部谷氏 連合胆振地協が総会",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEQnd2YzNpYUVKeVJoUm9qS1cxNjg0dzFrVDJ0VGN6NDZpUF9WMUhLU1JPbHpBS3pWVjRsNERfSmFsVjhaelBuVWI0SQ?oc=5",
+   "lane": "economy",
+   "date": "2026-11-29T20:00:00+09:00"
+  },
+  {
+   "t": "映画VIVANT・新庄のスーツ姿ビジュアルにファン興奮＆ツッコミ 「足長ッ」「9頭身？」「死んだ扱いなのに」「堂々とし過ぎｗ」",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFdFUEJlU05rb2RHUzJYaHlvMzNqTDB1QUhULU5lakhtNV9TYUt1MHRWR0hnS0dhZmE2WXlPVlhhX2pOb21jamYyY1kweVhTdk9DVGw5cWgxUWE1dV83Y0VaTjkxTTMtTEcxNk12dlJEeGc4Ul81aFpwM1R6Z1BLcjgxVnpuTzZPUGtBdTR3?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T20:10:00+09:00"
+  },
+  {
+   "t": "＜画像1 / 20＞そっくり!? 上戸彩と剛力彩芽が揃って記者会見に出席",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRHFmd2l6aVdfVlVIcnRtWXg1WmdTRVZPdWpMRFVsUE43YzN2eHlZLW1oU0YxbHlOc0dWXy1GNXNOV1lBaEpMeEIzMExaQlVIejhYTy01em9BMkhPQ0dwR295SHFQaHZT?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T20:32:42+09:00"
+  },
+  {
+   "t": "安斉星来＞カルバン・クラインのセットアップで美スタイル際立つ着こなし ウエットなヘアでクールに (毎日キレイ)",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2dnampXMDhyXzJWUlBCLVBHT0p2LXdrVTNPaXlCQUhMYzNKWlM4NTFWLW05OTFtMHlhR2lObXRaSFlralI1MU02R3d2b1RMc21tRFNvampzR29sSEtIOGJMTmJjdG1ZZngyZUN1Z0k5MGVzLUJmamdSeERLWUlnbE8yYk50TWoxc29wekp3?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T21:29:09+09:00"
+  },
+  {
+   "t": "AIタスク管理・プロジェクト管理ツール「スーツアップ」、中小企業診断士事務所応援キャンペーン - www.tv-tokyo.co.jp",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5La0xsMWpFSnBWa1NOazhkc2UySERWU3dzNmlULWgySVZYbEw3R0F3ZTZhOUttcGwyb09VUGtiTldBQjVpbGdBd2VwRml0ZkxaVGRDa2x3b3hCYXhMTWk5eVk5eUpuZlpvcUJfUXVn?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T21:35:36+09:00"
+  },
+  {
+   "t": "「FTISLAND」イ・ホンギ、ホワイトスーツから吹き出すカリスマ…「幸せいっぱいだった」 - K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3cV9wMDdHYzh0aW1qWDE1WTVaODZ2eHYxbVA3MGhDMlUtV1ItNVNZa2FpVy1UMXc0eWNJMktpQXBmRnBlb2dwTnhOVQ?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T22:13:39+09:00"
+  },
+  {
+   "t": "「ミュウミュウ」に抜擢された新星モデルNonoka 福岡から世界へ、負けず嫌いが切り開いた道",
+   "u": "https://www.wwdjapan.com/articles/2558137",
+   "lane": "industry",
+   "date": "2026-11-29T22:20:00+09:00"
+  },
+  {
+   "t": "「第10回ユニクロ日本ジュニアゴルフカップ / 8地区対抗戦」オープニングセレモーを開催",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91Y2s3eDlULTJmRTdkVHVxUjVEX0xaME16MzBLZlJ0QjNnak9XdERFai0yNy16OTNCYmEwYk9ZVHctd1hOcG5xcnpCaXdLQUEtVTFiU2RBQ25weE44V0FtTQ?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T22:47:06+09:00"
+  },
+  {
+   "t": "「FTISLAND」、オールホワイトスーツで凛々しいオーラ…ソルウコンサート終了 - K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fcE1leXU4NHlqendzM1ZwSmU3dEZZNzRPUnBSYWs1SWlGSUNKenBITVVpcHNWbnBtZzJSc3FFTWpaeWptTnFoYzk3Yw?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T23:13:21+09:00"
+  },
+  {
+   "t": "にとう泰明・新宿区【物価高対策】電気・ガス料金支援へ東電の特別措置認可｜12月から負担軽減",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WT0ZjTWc4RThzOElxbnl4RUkxeXVlWGhlQjloZmk2YTMxaWRELUE1NTVzQl9kVWVzMVZDVl9maXdiejNLbENvRUh2Rk5yck9obGF4VHB3ZVpDdEZ3dFJv?oc=5",
+   "lane": "economy",
+   "date": "2026-11-29T23:48:14+09:00"
+  },
+  {
+   "t": "「FTISLAND」、オールホワイトスーツで凛々しいオーラ…ソルウコンサート終了",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNjJSb2VHZXRsZFhnYmdBRFN0UGZMSEV0YlB0dzZDdTZDQTV6NTBCeVdrNENibFdCd2dOMGhBSjBYNVlHcVhoQ01kenpZQVBBaTJId2pKUEVpZw?oc=5",
+   "lane": "industry",
+   "date": "2026-11-29T23:50:00+09:00"
+  },
+  {
+   "t": "「YSL」から新ティントリップ全7色が登場 透け感カラーと潤いを両立した“みずもちティント”",
+   "u": "https://www.wwdjapan.com/articles/2563195",
+   "lane": "industry",
+   "date": "2026-11-30T00:00:00+09:00"
+  },
+  {
+   "t": "【2027年春コスメ】「YSL」が2027年春コレクションを発売 くすみピンクで春の表情を彩る",
+   "u": "https://www.wwdjapan.com/articles/2563379",
+   "lane": "industry",
+   "date": "2026-11-30T00:00:00+09:00"
+  },
+  {
+   "t": "伊織もえ＞「社長と酒と星」コラボ 玲奈社長コスプレ スーツを脱ぐと（MANTANWEB）",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJVlVTSDMxeFFLVS1wejlqbFR4X3dRUGxIQ1NhZkZMYVhZYU9GQ3BtVGZfOUt0NTNvNWQxRWdXZEtDQlJjbmx2WHB1bmZkclVESnhfd3hfYTdhZXhmYmY4V29zRVZIZHRjWDRPRk9yYjRaaE1uQWMxdUM5ZFYyUms?oc=5",
+   "lane": "industry",
+   "date": "2026-11-30T00:14:39+09:00"
+  },
+  {
+   "t": "SUVや軽自動車､ミニバン､商用バンの屋根の上にテントが出現《ポップアップルーフ採用》最新キャンピングカー事情",
+   "u": "https://toyokeizai.net/articles/-/965789?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-11-30T05:15:00+09:00"
+  }
+ ],
+ "items": [
+  {
+   "id": "c5266a3d54b7",
+   "title": "消費税減税法案 会期末まで2週間切る 論戦や与野党協議活発に",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BWC1yeW9MMDBkbndsOVgwVEpweWZTakFZdFdsdURER1pROUdEbXVja0k3SVFwTkhGWXVfa3phU19rWUxEU0VfMWRhMkZISHhmbnVvU1dXaDc4WE9OcDA0?oc=5"
+  },
+  {
+   "id": "dc8425a6dbb5",
+   "title": "タンスのゲン、ShopifyのAIでEC運営を効率化 データ集計5分に短縮",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hLXZhb3RYN3l4NlFEWm9sZkdBdXczTVZ5dHFqaEtHTllDN3daTjY2anllS2V6RWE5SFc5b2VpZExoQ1k4Q1ZHVTdUZE1aN25KaDAycUVNcmZqNjgwZnltWGJrdGl0M0ZtemtnaQ?oc=5"
+  },
+  {
+   "id": "45d34e64d1a2",
+   "title": "日中関係、防衛力強化や消費税減税を巡る議論に懸念 石破氏 在職４０周年政治資金パーティー",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UTzg0S3JyVmM0YmFrM3lfU3dCYXc4dllWUEhQdjZzemxJa2ZydHZ0VXpLM0ZrSWF6Vm9BcHFibTBtcC0tYm1qTE42SFBzNG95?oc=5"
+  },
+  {
+   "id": "53ec041145d6",
+   "title": "購入決定時間を41％短縮 楽天とShopifyが語るAI時代のEC戦略",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JT2l3UHE5M3g0ZFVtN2RUTzRzWlZpWUNMVTdiWE85azczV1E0MlFEMlZwZU9rMDdYZXdSSVpyMHRCbTFPTGk5bFEycm5Oc3c0ZFFqbmpOSVpkUlE3RU9kR3M3ZHo1QQ?oc=5"
+  },
+  {
+   "id": "66050cfa0b82",
+   "title": "平塚市議選 檜山氏が出馬意向 地方税の減税など訴え〈平塚市・大磯町・二宮町・中井町〉",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNE5Jc2pkeEhJcDV3TjdTeVNOVmVteHc2Z2NGdko1TXJsVnhMelE4QlVYUWRfQjhNY2U5NTg3RG0zNlVPWWd1WllzbWlIXzFVOUlBODh2YkpkWVRscHU5VVlyeG1mSXhEd01aUHdIcFNNQTJZSGt2V204b1d0THlYOdIBgAFBVV95cUxQNE5Jc2pkeEhJcDV3TjdTeVNOVmVteHc2Z2NGdko1TXJsVnhMelE4QlVYUWRfQjhNY2U5NTg3RG0zNlVPWWd1WllzbWlIXzFVOUlBODh2YkpkWVRscHU5VVlyeG1mSXhEd01aUHdIcFNNQTJZSGt2V204b1d0THlYOQ?oc=5"
+  },
+  {
+   "id": "65137faa13a4",
+   "title": "食料品の消費税減税、賛成57%反対37% 日経世論調査",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kS3pxcUdOdVI5eGx0Qmt2cXZTT2xxT2Y5VHhaZTJKT2NaaUQzNkNZU3FZanV4TFNsS3M4QVFldXp5Rk1LSURuMHJsX0FWR20xYWpvUHJjUUF0ci1PWjRHbG5LcTg2a2VOM2RYbw?oc=5"
+  },
+  {
+   "id": "da935fcb2900",
+   "title": "消費税減税、影で住民税増税、だけじゃない、胡麻化されてはいけない【税金の取り方】【使い方】",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XU0k5R1JrQW9uYTVCMExBTXk3N0NWVnBwd1ZlQm1PVEVnVGFVRHNfQ05QX2ttT01KQldxYzZNb2g2MXB3V3A1QWRFbUdxbWlQWFozNzNjQzlCbjJBcXc?oc=5"
+  },
+  {
+   "id": "9bec0075fbde",
+   "title": "最低賃金の引き上げは苦境にある米国人に打撃となる可能性 - 専門家が警告",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFhaX1hITE91ZGdaV3RlYmNvQW9YZS1qdHRkaHFQSVFDUnRnc1Y3dmZrSlpDSTU4UGZINVFmalZCOWF5eUVnbW1pRnhsX3F6UEl5SHY0akFrc0NLVFhJM2pLUGZNQ1diTE9UNTVSWDRNNWd3Ni12UkY0N2RaMmtLQXJhandiMmtXWmxPTnFiWHJOMkNxN1lGMlhqS1lzX3c?oc=5"
+  },
+  {
+   "id": "79403e6da77f",
+   "title": "食品の消費税減税で、どの出費が減ると助かりますか？(みんなの意見)へのコメント",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWURfT21BUHVjY000QUh6amRmaEdkVDlHNVVYVlRaaWpuamtLS25RdXF5WVRxM3hBT3BUZDNZRVM4Q2xkSmZjRU94cUtiTU9mWHJGOGVZRDZPQnYza1B3ekhqVmJweE11S2VnRHVoNG41V0ZNeUFQY0twV3F6RzdPTWpyYWtRQ2xqVTlGNQ?oc=5"
+  },
+  {
+   "id": "43323972d42b",
+   "title": "Shopify Gets “Half of Every New Incremental Dollar” in E-Commerce, Says Its President. A Warning for Amazon",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRExtNXhFOE00bExzdWZSUGh5QlREdHdrc1k3dnM0OHdGSEozdmhHUFZSbmptUkFmYkpfYkhrR05SNWdqbmRqY2xvWk16NUxteHFadERNZEF1ZUxIeGZhcVkxakMtQzdweGpZRXM0Mkh3eXU0MzY5d1JSN0xZNXZwVFJmMFpKN2w0NFlRb00wWFBJVDhWQVRVMXlBVHNsM3h0VWJkQUk2YTdiSi03WjBja1RsZHVvVEtsSlVaQ2I0aVBmaVRNZjJRREszbm1tZw?oc=5"
+  },
+  {
+   "id": "9421995ffa70",
+   "title": "与野党 消費減税法案巡り攻防激化",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fbHFCSE9IUkNKLU4yQlg4dU9KVkV4aVkxb2Jpd3hFT0lJZEVqNlVTRHZ5Z2g3OTdFWU9DMDRzb3ZLd2pJOG91c2xGckYwRWot?oc=5"
+  },
+  {
+   "id": "903b2c329743",
+   "title": "消費税減税を問う～財務金融委員会での質疑",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fR3pLR2dVbmpfd3lmT1NaU3p6NnZzblBhQm9zWWFtUTE1ZlB4MU1KcWVNekNENV80R0pZSFA1UGpMRkE3RXdFVUUxUFh3UG5jYUlRc1k3MDlobWRmaThj?oc=5"
+  },
+  {
+   "id": "e48143b405b2",
+   "title": "消費税減税と価格を巡る主な発言 - 【消費減税】政府、値下がり明言できず 首相のけん制、業界身構え - 写真・画像(2/3)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2X29Bek0xMWgyUTJKVVBtOUlpdzdpSXZ0ZC1uOGsxeTBiTzBvT2lRUXhDY0czdVI1ZVJGaEZPVlVsYWc5NkI2bnBCaFlTd1pzX185TFBnSQ?oc=5"
+  },
+  {
+   "id": "45d7eaffc9fb",
+   "title": "消費税減税関連法案 与党 成立へ協力を 野党 負担増など懸念",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V1hoTHNjQnJZWHZvRHVJLXg3TFhnLWctb1BQTDR4Tl9FMUdOUE9yTGRNN3FTZmdaWjRtNmVkYm1xbzF4ckU3OWhfNF9xeF91ekExNlJyTXVCb0NzOHNz?oc=5"
+  },
+  {
+   "id": "7c1b7cf7b475",
+   "title": "消費税減税法案の攻防は最終盤、野党はあすの参院審議再開は拒否…与党内で会期延長論広がる (読売新聞オンライン)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2VMb05vUkZuZWV1V3RBX2Y5MHRHQ2VJR2pOQTdxSkhFRVFNQVp4RHhzM3gtSWtUamduYkNaRUZldjRIdUJoWlpHUGtjdnlSemdQZlJTaFlrdnJkQ002Y0NUbnk5Y3VKeXdqLTlsaDY5bWVERWRDa2RXYWJtNjVkSXdiR1F6eGJCRk10amR3?oc=5"
+  },
+  {
+   "id": "279b45659397",
+   "title": "家具のオカムラが電子棚札参入 食品減税の値札切り替え負担を軽減",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZmZkZ3M5TnpfOWs4SE8wQW5OLWdPdnhUQVhMdDZzNEpTdS1sejNVNDZoaDNrcGQ0bURJZHFPVGRiZFcwbi0zVUhOOFAxY1lmV2dUVjRwTE1OS3ZKTlNUQzY3MDhsaGVGQzNQNQ?oc=5"
+  },
+  {
+   "id": "6173d50e8c72",
+   "title": "年内の対処 首相に難題 消費減税 衆院削減",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTnNkZjhCV25ybUVkV3hYUFFMdjBqeUhqVHJ3ZUdLWFpaN2tZOGZuZ2hjNjNxcUF1dWlReXo4d3JlMnk2Z1p1SnVTa0pMRnM?oc=5"
+  },
+  {
+   "id": "bf85bc7a86c0",
+   "title": "【消費減税】政府、値下がり明言できず 首相のけん制、業界身構え（共同通信）",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZRXJnV3dCWGFXbXBXVnBBOEk2MmNZNEk1UGRxZVJRNUNqT25lQkZicFUzYVBMcjV1RXpmTGsxZElMVm45RGl1d0hhdzgyN0k?oc=5"
+  },
+  {
+   "id": "3c677e741f1f",
+   "title": "(きょうの出席番組=29日)消費税減税法案巡り伊佐氏が見解 NHK「日曜討論」(午前9時～10時) 2026.11.29付",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zb1RQcGJsUVZ5RTNXeTVkd29oamxWS2NGaUROYUxGTDVycFN2Um45eDdvRmlTeDRfOTBtcXhtYXpyci1Qcl8wMUdnaGFmczlIeEk0ZkMzNUEwV0FyaHVIUUxJM1M4MWRnNjEwMk9B?oc=5"
+  },
+  {
+   "id": "7c6f36a9ac55",
+   "title": "シニアのスポットワーク急増、最低賃金水準でも充実感を語る働き方を考えてみる｜BRIDGE VIEW ロケットスター荻原猛",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZaTlTZWFER2NaamFJNUZvblJ6R0QyVl9oRGE0N08tVkhSUW1BS1VWeE5RNFd5ZXhYRTFYcE5hOGR6eHpHM0w1TWVLVlF3QmtKVXVGVkczUEMtUFE?oc=5"
+  },
+  {
+   "id": "8d8a12c486c7",
+   "title": "名古屋市 減税効果検証再点検へ…１７年調査 「内容に不備の可能性」 ：地域ニュース",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUVhqSTc3blpPWk5LVll4NHZwcUtVUzhHS2Z1bThsRWNzQk5saFUzeDFwTzZ0OGFUWXBYSHNKOGZYQ0dWUmZFQmhINXE4aFUwUHU4RFNKMEd0UjYxTGoxZ3pGbU9qX1hiSnl2eHhoQVc?oc=5"
+  },
+  {
+   "id": "8b7140cdc158",
+   "title": "消費税減税と物価高に揺れる外食産業 値下げや新たな戦略など… “生き残り策”が本格化 【フカよみ】 (STVニュース北海道)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDNLVVdsRmt6c3VGSXBMM3pvQmkxOEpxRzRhNUtsc0IxbWl4LUVCZHJvTTZFUTV4MEpWRnZaa0JiYUhFYUJkelRBb2N0T3YtZW9PaXZoVUtmSFYtN3k1NnRfQXFOa1dWZTZPb3RNOW16TmVkcXBUSGc5UFhIRHJLMnBaY1NNZXIwWGQzZVp3?oc=5"
+  },
+  {
+   "id": "4872cc0577f1",
+   "title": "減税・定数減、首相に難題 年内対処、野党の協力必須",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0aVNmN1RDaFh5LUJLdS1vN2dCWnFjcmRkSG9hYWZDMHpoQUdyX1VEalh4RFJsWGhqOHhzZXJKc09XRHZHdy12RFZ5MEJFak5ETnNpazlxdU4tRHc?oc=5"
+  },
+  {
+   "id": "036da22c4b43",
+   "title": "11月29日 “いい肉の日”「焼肉店」の倒産が高止まり ～食材高騰と大手参入、消費減税も立ちはだかる～（東京商工リサーチ）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZk5mNzRidkc1VXlLSnh1dXdKSXpydzNLZjZxSVlIT0t0M2RRWHlvTjNwZ0dkVmZuc2JEZzdMWXByWWZNTndGNUpoTmdfTWhBN004eVVrZmhFMkZJV0lrUkdDbVk3SENPVFZNVjNvSl9TNU1iMV93QkJGbmtLems?oc=5"
+  },
+  {
+   "id": "cde06ac798e2",
+   "title": "消費税減税と価格を巡る主な発言 - 消費減税へ官民手探り「もはや社会実験」 値下がり明言できない首相、食品業界は恨み節も - 写真・画像(2/2)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NcEdaQ0VvWjgzSlVTSThXRUVxc1JlTmdSWVk3S3ZPZ1ZZY3V3eklGdllkN05lNnNxanFYVEZPZGZuNzdoY3hxOU02SHJkSFZzNzgzNEtpRQ?oc=5"
+  },
+  {
+   "id": "d6f47f7b4eb9",
+   "title": "高市首相が更迭断行、“参院のドン”石井準一は減税法案に造反するのか「石井氏に従う議員が10人ほどいる」《官邸は警戒ムード、新幹事長は戦々恐々》（文春オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUlZvdEdfamdfWWRZUEg4dWYtRjRKRnNoalRiNzNQWTIyUk9jZlZEZzE5VU1kcHJXcFFHSVNud0UxdUo3VXdxa0Nld21KX20wemF3dWhjTmNfNVRFRHdQRjIxRlZSVXJpek5yUm5RdlktNG85N2tEZnNWTEhDSzg?oc=5"
+  },
+  {
+   "id": "0353e3553f2c",
+   "title": "主な値上げ - 消費減税前に駆け込み？食品値上げ相次ぐ 減税効果相殺の10％超の上昇率も 1～3月、人件費など高騰で - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VMUhpTURtSFBvZmswYUp2NnR5MEtyVzFQTFd2dnNHYk1rQW95bmxqblNaeUJiMU5RT3p5UzFIM19CeVVHc2VEMzlJVGdpNE5rMWQ3ejRROA?oc=5"
+  },
+  {
+   "id": "d075ce3d3bb7",
+   "title": "もはや「驚くほど軽い」では売れなくなる…博報堂×Shopifyに見る「AIに選ばれる商品」",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkdjh0M29Tb0tvQkRXNGIwOUZHTFBHaURxNHBPWUhpd1ZvYTl3bC02V2RoaGtPMzBGRjRVeDBjVUpDOE41OGItN0ZDY3Y1RDdVT0JkZmQxd2x2MlE?oc=5"
+  },
+  {
+   "id": "cf2bcab6afe4",
+   "title": "食品値上げ 1～3月相次ぐ 減税効果相殺の10％超も",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41Y1lWUDBfNEg3YUNBTlEyOWVaMUV6T1d1V3NFME1wcVNvUjV3dmVoLXBkdTQ1VVlsRVNDNmNJT2x1UXBXNFp1YzBjdU1pRGlheHdLLWtPaU8zd3BuWU1CRFJfU25TZ2FWNTl5bHZPVXhadVh4bFBrTA?oc=5"
+  },
+  {
+   "id": "9e7e7fb09322",
+   "title": "食品値上げ１～３月続出 「消費税１％」前に 減税効果相殺の１０％超上昇も｜経済｜全国のニュース",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZckJzNnNNbWpiRF9jZEgydVFLWGxNa1pZampBNmt6aS1XS1Q1eW8yU2diaDR2dXB5VTdlQ2NyZjFlRC1nODRqR2c0V1hFRXFvQTZOb1ZjZw?oc=5"
+  },
+  {
+   "id": "e51b167bcec5",
+   "title": "消費税減税法案 攻防 終盤国会 与党 会期延長論広がる 野党 関氏へ追及緩めず",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95aC1mcGpNU1BNUmxOVDlVQWM2a0J2OGlxazI3RDJhUktCWHM3bnlPdEwtcWNxMTBPZ2NTTHg2M3gzTG9HZWdBLWJvTDVmX21WbFE4RUFuc3VCeUZnWTRqMHlpWQ?oc=5"
+  },
+  {
+   "id": "db85c5370d26",
+   "title": "食品、駆け込み値上げ 減税前の１～３月相次ぐ",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBN25MbFg1dlB3dkFSVG1SZnhxNVV5cW5fbll4c09HcmJiamZoVjFyVXkzOXVFM3hhVkFUdHhucUZsR0E1d00teTdQSXctTjJnMjdKbmVqSWlfdXY3MTBSTDlR?oc=5"
+  },
+  {
+   "id": "34c352c56315",
+   "title": "減税・定数減、首相に難題 年内成立へ国会延長論",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXpTbWpmZVNiUWptQ2pCM1Q5Q0ZMOVRTZUZ5QWVSN1FDVnY1VFRCd3dYQzVDOFFfLThwcGZ3dVZXQjY0WFVZOHM4eHlDcC0yVUdPNzFBRENjbmtQQ2IzcUhoZEd2Z1huWmdmVjhHQmtkaVFsaDZGWDN6SGRpcGdJbTA2WVRkelFP?oc=5"
+  },
+  {
+   "id": "e49ca309c3e4",
+   "title": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5"
+  },
+  {
+   "id": "e191f7bd36dc",
+   "title": "にとう泰明・新宿区【物価高対策】電気・ガス料金支援へ東電の特別措置認可｜12月から負担軽減",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WT0ZjTWc4RThzOElxbnl4RUkxeXVlWGhlQjloZmk2YTMxaWRELUE1NTVzQl9kVWVzMVZDVl9maXdiejNLbENvRUh2Rk5yck9obGF4VHB3ZVpDdEZ3dFJv?oc=5"
+  },
+  {
+   "id": "dfc679cc9fe9",
+   "title": "Francfrancの会員情報が最大約「598万件」流出の可能性、氏名や生年月日など。クレジットカード情報とパスワードの流出は確認されず",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52WmxOaTBBekNLWFVrd1VzcXdNUmFoQjhSemM1MS11aTlpWTI0OXUwQlJQX1ZoZnFRRHRnVk9hSTVvbk9tcENUUEY1WHc?oc=5"
+  },
+  {
+   "id": "25019d81b4ee",
+   "title": "日銀利上げで預金金利上昇 大手やネット銀で引き上げ | スマートニュース",
+   "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNWmtKQzdsU1NvdXR6VHRhWDVqY21ZUWVXX3hGVmdHOEhuQTZJYmtTTWs4SWczR203RTlxRk1MY3RDb2Q1M2NkZElDYTNkTTBqTDhzekotRWt6YXhYUnRiNGxrTURZeVBOV3B6NDlxZk5OYlBPa2did2NjSmZ4SnNGSEhSQnRmMlRyZ3pFUHY0V3BVYzc0UTZialE5bE1FUVR2ZGRKVlQxSTFIdlZNTktuUDNpRV9mYWpmSTc2cnZqWTBqM2ZBb09CSlJPVTFSSDhEV3gxbElmY05WdlV6UzhwUlNWbGdKMkpsaF9xaldRWFlDcEF1a1JoU3Y5RlNSeFI5QWFCLXRtMGhIU1pLWVk2MUprSDJqR3U2UmhUdXcyV0E1UDRCaVJ5Z3BMNThULWg1SDlfcTVWNTNIcDd2WndYSTVva29faHVoc3RtOGxuYTdONnNPMDVpVU1IbEpGaE95UUw3OUZmVzRiMDhxWGpYaVB1T21LRE9QX1ZRNDFVYlNxZHNpRWtKX2t3OTFLdC1PUk0xQmtLaw?oc=5"
+  },
+  {
+   "id": "6d094f5c90f2",
+   "title": "「こういうことがおきると、二度とできなくなってしまう」――カンフェティ不正アクセスで会員情報漏洩",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1UTGF4cEktbWRWVzg4V3A1NkVkeUxKRndYSEdPUEJxZjdFVHBGaS1sTTBIWWVHOE1jSXF1UVQ1MDFJeGM?oc=5"
+  },
+  {
+   "id": "0fdc87e6de34",
+   "title": "１２１万人分情報漏えいか",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtaDU5dEMyRDZHYWZjeHB1d2NETnlHSmNvVk1UQ2NlcVFBV0FNUXRwemhZUnNYcnd6ZHJUdW9mRnJ3YWRzWFI5MXpxSUZCUXBkUmZ3MHpmb3dkVUE?oc=5"
+  },
+  {
+   "id": "ff1784335f7c",
+   "title": "＜画像3 / 18＞佐々木希＆武井咲が超強力タッグ！ 洋服の青山が新CMを発表",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42ZjRMUHowZ2dxVXFjZjN6d2RtWTVBbjE1eF9vM2VRSXJmMGRibjdKYklFODlRcmM2YXByRG5RREdxSGItQ1Ezd2dBSXRqd1lpMVF2QmIyam9aYmpZUTMydUhZaTYzMkxD?oc=5"
+  },
+  {
+   "id": "3d6e411f99b7",
+   "title": "＜画像10 / 20＞【写真特集】乃木坂46“イケメン男装姿”in「はるやま」新CM",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTklRUkEtYlJIMENtZmhyQ1poeUwtWHN3azd2dWxxX0ZDQUdWVG1rUzNONXctNk15VTVnUVNWaF9vOUxnUE14Q0VoTl9PVTRPcUp5aGNKY0xIOHVYNXpSUkF3Zl8wem9pc1E?oc=5"
+  },
+  {
+   "id": "f4e66544dbd7",
+   "title": "不正アクセスによる個人情報流出問題が相次ぐ現状を是正するために「AI生成した6億件の架空の個人情報を流出」させる策を発動させた人物が現る…試み自体は面白い",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xOGhFeGYxVzAySUp5Y1IzdEppNl9BXzZyVGdXbzdfclRzc1NPeFBOSE9PcXdaVjQtYUV2eEpybHBHUzBDNWc?oc=5"
+  },
+  {
+   "id": "3d1f315cbc56",
+   "title": "韓国CJオリーブヤング、790人の個人情報が流出…業務システムに不正アクセス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QY0k2LXhDeFVSUjFseFJoZGZIZEthdnJHUF9KYi1qcUs1Q3NCRTNWNnpIZ3Azbmt0MGZtUmxfVExjdk8ycTJqOE1yM1Fxd2ZYUFdXb9IBVEFVX3lxTE9QY0k2LXhDeFVSUjFseFJoZGZIZEthdnJHUF9KYi1qcUs1Q3NCRTNWNnpIZ3Azbmt0MGZtUmxfVExjdk8ycTJqOE1yM1Fxd2ZYUFdXbw?oc=5"
+  },
+  {
+   "id": "32d3e1fdd449",
+   "title": "『洋服の青山』最上級ブランド「HILTON（ヒルトン）」から伊・ゼニア社の銘品「ELECTA」を採用した本格ハンドメイドスーツが登場",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xTkxOcDNKekxIemJCYnY5NmQzR2hmOVUyUUhZZlFPM191aENWX3M2RnZqa1J5elgzMzBBQ2x4MWVFYndXa1lnNmVSeGhMSllxNHc?oc=5"
+  },
+  {
+   "id": "dfbc8e7f933d",
+   "title": "フェリシモ、顧客情報167万件漏洩の恐れ 不正アクセスで",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PclgwQ09GcWxFa1h1ZTNrR1ZPeWg2YzExbWZiLUMtcW5yRTluaW9sS2tUVkJYTE1EU214ZGx0Qi1rSFd3ZUdYUENpck1FQWY4Z1p6cEdxem5RNlhBU3F0YUFZMm5kd3FIVjRpTg?oc=5"
+  },
+  {
+   "id": "a2cc3911ef0c",
+   "title": "福岡県警職員の情報流出か １万人超、不正アクセス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMmFyS19VZG55RmpkRzlBb2VhRWZqUmxCeVh5V3BYUXFfMEd0RDZWa2I5OWRQbnlfc0wzeFk4S3VyeHhsaFRtZzZtTVhTZlFFRC1TeTBQTXE5dS1CWXdQSVhxOA?oc=5"
+  },
+  {
+   "id": "8a066f9e886a",
+   "title": "電子チケット販売 利用者情報流出か 北九州市・平尾台のコンサート",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PMHB2NThkUXAwQ2tDRUQ5OTFmVjJxbW1qTUhtNS05aXBRd2prUEdJeFB4YnYyUGxSajJkM3gwRmhyeDdtc2pVamhVM3M4cHJ2V2hDSjlGWHgyY0J3OEpteVlKN05MU1AtVW9PYWtR?oc=5"
+  },
+  {
+   "id": "64c9d883c782",
+   "title": "日銀会合は12月17〜18日、前回の利上げで三菱UFJ銀行の普通預金は年0.50％に。1000万円なら利息は年3万9843円",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45SXdPQTQ1WXp2cXh1N0NxU2tMQktXSUJYaDA3YWpQNXVYZk5iSkxEUkpPU0VwUjkxX21Dd0ZMMFItcmlrVFFUSmZXajFvYnItV3VJYzFBeFl0Smpjbm92a2RObllvQW9vMHBXakV6ZkVReVg2emlCVk1Vc0FFcEU?oc=5"
+  },
+  {
+   "id": "b3b913560baa",
+   "title": "韓国銀行が政策金利3.25%に引き上げ後、初の物価指標…半導体の業績給与に起因する物価圧力が試金石に",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsZ2JnYlBlSDJNSm05cC10TlFybVB1dGhQNlFjQlBkVzZ3VUhmZFZ6SHFfb3o5NzRqYS1md0QtYTlTMWktR18tNlFId3ZvYlhsWlpMbXFnNTV6S0hlVGtoUXBsNWVIQjA0LUtEWjNYRDl6cWZO?oc=5"
+  },
+  {
+   "id": "73c06e15b7ae",
+   "title": "仏４万人デモ、７週末連続 物価高対策、女性暴力反対 | 全国のニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXdXZCa3hLeXhRNDdPbVVVY21jR056azMyOTRUMnNHOXBWOWZ6eGNQaHNXQlJoNFdWZVZEaVgyS1Jwb3VBaWkzb2dUd1dLc2ZHWjg2VXVZUmNTWF9oWnc?oc=5"
+  },
+  {
+   "id": "cd40abe3b702",
+   "title": "大手カーシェアサービスで660万件の個人情報流出 免許証情報の悪用が心配です もし銀行口座やカードを作られたら…【弁護士が解説】",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11dnNiQlRVRVl6bHI5UUFpalJ6VHFFRlVXdEdudW91TDQzS3BsS3pnei1MUGFDbnpOTzZ4bUQydVgzbXpqX3RPWVVHbWRZc21TLWVHRm8wT3ZYaS10XzJ5V0J3WTNhWFVCeXFIYlJJYmpNemNJUmY4Wg?oc=5"
+  },
+  {
+   "id": "a5a12fb2f453",
+   "title": "December 26, Osaka: Shinya Aoki and T-Hawk Team Up for a Tag Title Challenge Right Before RIZIN New Year's Eve — \"Something New Awaits Behind the Closed Door\" Edition",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSYnNWNUd1aFd3cXlnMzRTLUVVVzZIZjFNcGJtQ0ZqMzVoVFNYckxCSUtrTEVmQmgyaGJUZFVUQmNTTlRHdG9IZDhBc0ljNUlHbUVsVkVRTEY?oc=5"
+  },
+  {
+   "id": "854300615457",
+   "title": "「Google Chrome 158」に初のセキュリティアップデート 深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZy14VHl6UWhvV19fT3llaGpEUHpndmNVZEZJUjZ1NzNjQVRvel85dzlhUDV6QTZ0dTE0YnF1MmdtaGF5Z2t5MGk3SFFnM3FLdEdjYTRuMmtIUGp0dmVMdzlDMlVmYkdsMFRpZlJvSdIBaEFVX3lxTE9kXzlHeEYtdWc3R3BUUHh3UW5TUkNUNXZqQWJpckp4MjBJMTFuSTdwSkV6N2ItLVZLV1FCODZxSzNnOGNuS1M4c2dlenBLSmQtdHJfUlVIcm5Pb0ppOEhFNlVLdG9iNV9p?oc=5"
+  },
+  {
+   "id": "3993fdc49189",
+   "title": "【ユニクロコラボの新作】キターーーーッ！ バズる前に狙いたい『注目アイテム』",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFRUWUtfSEtNaU9ZQmdyUWw1RG5hdDNzYWNRa1QtLVFrMEloSGVFZ1lJa0JNV3ZfbG9lT0tXSURjQml6eXlDam8wNzJJQlNLVkJTM1NfRTBveEM5cWRYdnJnUndHSGxpLXB5cXM3d0FxLWdHY3luc1pmbEF3aG9JQWE0amRIdVcxQUJmSHJQbHYtaHZHeVdUZ29GdU8yNTFZUGE1NF9wTdIBpwFBVV95cUxPWFRUWUtfSEtNaU9ZQmdyUWw1RG5hdDNzYWNRa1QtLVFrMEloSGVFZ1lJa0JNV3ZfbG9lT0tXSURjQml6eXlDam8wNzJJQlNLVkJTM1NfRTBveEM5cWRYdnJnUndHSGxpLXB5cXM3d0FxLWdHY3luc1pmbEF3aG9JQWE0amRIdVcxQUJmSHJQbHYtaHZHeVdUZ29GdU8yNTFZUGE1NF9wTQ?oc=5"
+  },
+  {
+   "id": "9591870cf585",
+   "title": "「スーツアップ2026年地方応援キャンペーン」第18弾（中国、四国）のお知らせ",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TS1RST0liaU1nN0lCR1BMeVZteGQxcWdZaHJLUVFZTE5ETS1QVkN6TGFJNmprUWJpc1pYSW53QjlpdEZMSFlCbVhjeDZJaFpCTU5FQ0hESloteFp5UkozWl9sS3NTTVFGdEE?oc=5"
+  },
+  {
+   "id": "0a28c04f45ee",
+   "title": "中国・四国の社員数100名未満企業向け、スーツアップが20％割引",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KcXBtTkRjOXZsUExPNVlVanVSRjhlTF9wREVNSDBLVG5jdXJOZlV4ZnVjbzM0aUVVaUMzRTRoU1V4RzQ2ZHpV?oc=5"
+  },
+  {
+   "id": "af5ff77f8ba2",
+   "title": "「サンリオキャラクターズ」新作ユニクロUTコレクション第1弾がいよいよ発売！デコレーションシール風デザインのキッズ向けシャツ全3種",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5maTJXMW5odWZzNW9seFJKNXRlV1B4cmtRTU5aS2pqZzlkeGR2ZzdCRTMwaGxNQzgyNTQxQUpPNWJnQTRNQjVzQW9fV0pQR2MyNHhVbUxNZ2d1b2NoSGlCcFJXU3h5cUdGVHdDMkJR?oc=5"
+  },
+  {
+   "id": "fb6dd416235c",
+   "title": "伊織もえ＞「社長と酒と星」コラボ 玲奈社長コスプレ スーツを脱ぐと（MANTANWEB）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJVlVTSDMxeFFLVS1wejlqbFR4X3dRUGxIQ1NhZkZMYVhZYU9GQ3BtVGZfOUt0NTNvNWQxRWdXZEtDQlJjbmx2WHB1bmZkclVESnhfd3hfYTdhZXhmYmY4V29zRVZIZHRjWDRPRk9yYjRaaE1uQWMxdUM5ZFYyUms?oc=5"
+  },
+  {
+   "id": "2422a129e06d",
+   "title": "「FTISLAND」、オールホワイトスーツで凛々しいオーラ…ソルウコンサート終了",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNjJSb2VHZXRsZFhnYmdBRFN0UGZMSEV0YlB0dzZDdTZDQTV6NTBCeVdrNENibFdCd2dOMGhBSjBYNVlHcVhoQ01kenpZQVBBaTJId2pKUEVpZw?oc=5"
+  },
+  {
+   "id": "c445cfe54619",
+   "title": "「FTISLAND」、オールホワイトスーツで凛々しいオーラ…ソルウコンサート終了 - K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fcE1leXU4NHlqendzM1ZwSmU3dEZZNzRPUnBSYWs1SWlGSUNKenBITVVpcHNWbnBtZzJSc3FFTWpaeWptTnFoYzk3Yw?oc=5"
+  },
+  {
+   "id": "5bd478cac5cf",
+   "title": "「第10回ユニクロ日本ジュニアゴルフカップ / 8地区対抗戦」オープニングセレモーを開催",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91Y2s3eDlULTJmRTdkVHVxUjVEX0xaME16MzBLZlJ0QjNnak9XdERFai0yNy16OTNCYmEwYk9ZVHctd1hOcG5xcnpCaXdLQUEtVTFiU2RBQ25weE44V0FtTQ?oc=5"
+  },
+  {
+   "id": "ce512d86dde9",
+   "title": "「アイロンは不要！」ユニクロの“レーヨンブラウス”が好評！今なら3990円→2990円「リピ買いのチャンス」（LIMO）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kTGs2TGVUcURDNExid09PclRXVF9yVzIzRHVUTFhSLV95dDAwWTR2a042ckV6MkNzQUtMbEtqSTQxQmJfNDdhcS1wYUczSTV3OEhGbTBXd0Rlanc2TG84R2VqR0hNR0FGeUFpYU1BLUhQWEx4ZnI0NmtKRE5haU0?oc=5"
+  },
+  {
+   "id": "31d97d10051e",
+   "title": "ユニクロに急いで！人気の「シワになりにくいレーヨンブラウス」が期間限定で値下げに！3990円→2990円！12月3日まで",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lQ2x3WWF3Z2tuVmtCR2FTWmNpamFtdTZsX1luZU1faUVXYmZGVzExemhBbGE3WHJoRkVBb3JFX2FRZmItZUN2OEZmUjQ?oc=5"
+  },
+  {
+   "id": "6f4781f94080",
+   "title": "「FTISLAND」イ・ホンギ、ホワイトスーツから吹き出すカリスマ…「幸せいっぱいだった」 - K-POP、韓国エンタメニュース、取材レポートならコレポ！",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3cV9wMDdHYzh0aW1qWDE1WTVaODZ2eHYxbVA3MGhDMlUtV1ItNVNZa2FpVy1UMXc0eWNJMktpQXBmRnBlb2dwTnhOVQ?oc=5"
+  },
+  {
+   "id": "4c3523ae3a41",
+   "title": "「冬はこのコート以外は着ません」 ユニクロの“ロングダウンコート”が大好評 「まるで布団の中にいるような暖かさ」「－6度の朝でも重宝しました」（1/2） | ウェア ねとらぼリサーチ",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwaUV3UXp0SWRLMGljblEzWDFIWWg5VGpEU19RZ0YwU0hSY0w3R0E2T3N4dzI4Sm85OElUbXZaT1BEWXVOWXRvekZLM3JRLVJXVktHMG15SWdJSXJoWjMyTHR2Y9IBaEFVX3lxTE1jRnpndHJvd3JGNDdKeHZNRHdQOVMtcjFxWWRwN0ZFLUhNaXJiU0lHSlZVOERYQWpkM01fbVVMcGdkRXl4WmNhNUNvc2V0U2FBZUNKZXp4NVp2ajNndmlUM1lQRDFFWXBt?oc=5"
+  },
+  {
+   "id": "868ec5cd1e3c",
+   "title": "AIタスク管理・プロジェクト管理ツール「スーツアップ」、中小企業診断士事務所応援キャンペーン - www.tv-tokyo.co.jp",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5La0xsMWpFSnBWa1NOazhkc2UySERWU3dzNmlULWgySVZYbEw3R0F3ZTZhOUttcGwyb09VUGtiTldBQjVpbGdBd2VwRml0ZkxaVGRDa2x3b3hCYXhMTWk5eVk5eUpuZlpvcUJfUXVn?oc=5"
+  },
+  {
+   "id": "9d468f1f82b1",
+   "title": "「好きすぎて、めちゃくちゃ着回してる」【ユニクロの万能ブラウンデニム】が何にでも合う！",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1hydlEwNVRWVnV1QVJwU1YzWjJ2SHgxY2hGcWVtcUJxcEQyMkJZY1BpODI1M3BBQ1FabmR3d3djbi1FWDBWRlBxd3c4eHZ3SDk2SElHVkdsWWw0M2EwaEFuTjFYa3N1QkdmY1luRmg2dVdRTlBRNXlsSHg4MElpLW1Cc2hZZ3NWdFVheEotSGFzU2tzTzlEMTRKaU9PTDI4clhUSjVxRjc5TTh2ZHppV0kxOFVHV20tT0HSAboBQVVfeXFMTmNYcnZRMDVUVlZ1dUFScFNWM1oydkh4MWNoRnFlbXFCcXBEMjJCWWNQaTgyNTNwQUNRWm5kd3d3Y24tRVgwVkZQcXd3OHh2d0g5NkhJR1ZHbFlsNDNhMGhBbk4xWGtzdUJHZmNZbkZoNnVXUU5QUTV5bEh4ODBJaS1tQnNoWWdzVnRVYXhKLUhhc1Nrc085RDE0SmlPT0wyOHJYVEo1cUY3OU04dmR6aVdJMThVR1dtLU9B?oc=5"
+  },
+  {
+   "id": "f328926e5ed1",
+   "title": "「モス公式オンラインショップ ～Life with MOS～」4周年オリジナルアパレルの企画から受注生産・配送まで一気通貫でサービス提供",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zRkI0RGl5SEV4LVJWRk9BRG5aQjVfNmZyMDR2ZHZBdHBFUEtUa19sdEVvNnVhbW9HX0RWRUMzVVJKNThDVXZnWkVGNkY2WVQwWFE?oc=5"
+  },
+  {
+   "id": "27851b16001a",
+   "title": "映画VIVANT・新庄のスーツ姿ビジュアルにファン興奮＆ツッコミ 「足長ッ」「9頭身？」「死んだ扱いなのに」「堂々とし過ぎｗ」",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFdFUEJlU05rb2RHUzJYaHlvMzNqTDB1QUhULU5lakhtNV9TYUt1MHRWR0hnS0dhZmE2WXlPVlhhX2pOb21jamYyY1kweVhTdk9DVGw5cWgxUWE1dV83Y0VaTjkxTTMtTEcxNk12dlJEeGc4Ul81aFpwM1R6Z1BLcjgxVnpuTzZPUGtBdTR3?oc=5"
+  },
+  {
+   "id": "7352bd47f045",
+   "title": "ユニクロ日本ジュニアゴルフカップ2026 8地区対抗戦の出場選手・成績",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDVySXFYNEw2VmhkSXJNaTdIWjJKT2ZWa1ZPM202dzRQQ3RWWXV2OHJjVThiRFdqUnZqZnR6eHRYSVdrRVR0bktna3lsb1p1Q05GN2RzeFhxOE9NLVQ1QWVVRnJZaUVXTEhjNE5HYWV4UmlRS3Z5eEIydUVGT09yRA?oc=5"
+  },
+  {
+   "id": "606f90b621e3",
+   "title": "ビームスの新ブランド「マアイ」と「ガジェス」が合同ポップアップを開催 ホリデー限定リングも販売",
+   "url": "https://www.wwdjapan.com/articles/2563707"
+  },
+  {
+   "id": "39516216d4c4",
+   "title": "買い物も「検索から会話へ」 米年末商戦、AI経由の購買率は通常の約2倍に",
+   "url": "https://www.fashionsnap.com/article/2026-11-29/ai-shopping-agents/"
+  },
+  {
+   "id": "b7314e8e5480",
+   "title": "ＪＦＡユニクロサッカーキッズｉｎ奈良 (奈良テレビ放送)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUThSeWlJN0JUSWlSbTljWkR1cjZYaFJGcTZ5VWozbDBHX0Z5a2RLOWcxVzdQQkxZZ2xJMFQyOTdxRE5rbXRLbkR6eUREalMwYm4wSjdLaUJ6ZnE3ZFNBdW1vY2lza1d2dkRrSlNEdmhrUlpaUmY1SXBIRE1nbTluR0JwTmV3OXhxN29oRzZn?oc=5"
+  },
+  {
+   "id": "365e9aeac56a",
+   "title": "世界最高峰のレース技術を凝縮！ クシタニから新作レザースーツ「K-0088XX レフトフィールドスーツ」が登場、カラーオーダー受注もスタート（モーサイ） | 自動車情報・ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUdnMmhnQndkNG5tcTJxdmZRYmZZTmZGLTFMOEhHX09zZk1qTFJtMmNGbUJ1RVhtTnlyUWdRVFR5Vnd2emtpOWxjUUl4emNYTnNNUEh6MHlWbC1kVTJFem1uWDZDVEM5RmRJVHU2bVI2djhkMEJwaUo1N0xpbmg2MVZDdjVHRkVM?oc=5"
+  },
+  {
+   "id": "04a92f944115",
+   "title": "「スーツにも合うし暖かく軽い」SHIPS anyの“中綿マウンテンパーカー”が好評「高級感がある」「ロゴがないのもよい」",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QbEotUXlMbUlDRU50d244R0owc0t1TzFDSHV6dFhlNlZFWVpUUkluOEh6SGk0QmdqWFIxYVdMZFg4TFBiNjdkT2JTMzJINnZIVVg4QXJsWWdjM2luaGN2OWR4TzJVOThUd25WUHI0V0psNm9kenZQenFtWXNuOVU?oc=5"
+  },
+  {
+   "id": "a52528113104",
+   "title": "ユニクロ〈ピーナッツ〉UT2柄とUVカットキャップは各1990円。同じポーズで座るチャーリー・ブラウンとライナスや、雪に恋するウッドストック（LIMO）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VRjVLalA3SHZYeWJoUkRhcHc3aVZkLXI2NEdZb0hTSVJCXzVlNHVWV2Frc3N0TWFxZV9kSTB0bjdQS0U0UUZxVW9rQzVIcGVJSEZVQ0RCMlBsTU5Ya3hNS2NjOGZKUTFJWnp1MTdtb1g4YVNjSk1KRi1CZ2RHM2M?oc=5"
+  },
+  {
+   "id": "5faeed6eeee9",
+   "title": "「石畳も楽々」 ユニクロの“レースアップシューズ”が好評 「足が疲れなくて良い」「コスパ最強の1足」（1/2） | ファッション ねとらぼリサーチ",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yTkc2SUhJaVZ6RjRmeUxrWFlNanlRZ0s0YnU5WmNpVmNXSXhyWUdVdFQ1aFVrOGxteU9LaFJ6LWItd0p5d3Fld2IyZGdYVXlLVTR1TWQxaUVKeWp1ek4yQlB2VdIBaEFVX3lxTE1veFlaWl9PQTJweHk2aVQ1VXFiY2FZU2M0SzFTMWhzcC1ZWjJ1by1VdjN0YjFxX2V6UXprSzBQX0FVSG9wb0dPcDZrWDN2MUhvZ3VMbDY4dzNzeWkzTTNYeEw1SER0QmlE?oc=5"
+  },
+  {
+   "id": "506681265880",
+   "title": "「2本目買いました」ユニクロの“暖パン”が好評「スタイル抜群に見える」「ゴルフでヘビロテしてます」 (Fav-Log by ITmedia)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzJZa0J6eERoVDh2bVR5eU5yd2pJU09YRG9tMXBqZjJCSEFIZmVXTkhraUZka3k3TGN4Z2FUODR3a05HbnVzLXRSMVJ0STVEc1YtelNQYm5xOGVVZkFrVm1DWEVQNzhkOXl3SFNqc2l2WWEtbGdGUmV1UDlaNVNLZjFvZjYwd2dEMm9wQ1Zn?oc=5"
+  },
+  {
+   "id": "c9fd031f9fa5",
+   "title": "「ユニクロの本革ベルトが画期的」“ベルト難民”だった筆者が買ってよかった「高見えベルト」3選（Fav-Log by ITmedia）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2M2RJNE5Ga0ttcXN4N1NoY2cxWDhGWkItalhZdlJJYkZ3RjVCaVhORjZoTTg0VWRVdHZvUmxyNjFqeXVqQVJub0tKR2w2eWkySFhobUxaRVhGM3NYQm5KOUI0cThzX21HOW9lSzc4eGcyM1VLemZMb1BqbFNZam8?oc=5"
+  },
+  {
+   "id": "a0394e5b457c",
+   "title": "クォン・サンウ夫妻の17歳長男ルッキ、頼もしいスーツ姿に「いつの間にこんなに」",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnlfUmdVUGlWUWFxa0VqV25XUGQzSEZER245bUV4cjFMTHRIV3Q2cklmZGJBOWNNMWg5bUlFc2F2X0JKMndlNmNxTTZhODBQNGxSUmUtczBfemxNaXYxM2VBNUxVb2Z3TnlzdHV4LWwydFBxVE1VRkFYMFRlRWJORHJGMVJQd1U?oc=5"
+  },
+  {
+   "id": "9da6951694b0",
+   "title": "Travis Japan松田元太のソファから頭が落ちた衝撃の寝姿！スーツ姿でぬいぐるみに囲まれぐっすり眠る様子に「頭に血が上りそう笑」「どんな寝方!?」「それでもカッコいい」",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QT0FkdmJULXpkc2VOa1FvNl9ZRGxfancxc2Q4ajRzRUthR0hxTGVjT3JxajBBc2xhY2wxRUxFMW45WEktcGZaRTI5NnZxV05heEtvUV92Z00?oc=5"
+  },
+  {
+   "id": "3042e8ff8cb7",
+   "title": "「ダウンよりも暖かい」「3着目です」 ユニクロの“軽量アウター”に絶賛の声 「飛行機でも荷物にならないので移動が楽」「軽くて暖かくて最高」「お洒落なデザインがとても良い」 (ねとらぼ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzBoX2x6QTBTWXZYZDJIeWdEbl9MRE9KbnNBY180b1dOSy1XRHYzdFNYa0g4SVJUWWtiTEtMS05pODVVaG9fVVJScDBmUmRsdFluUUotNkNHV3cwWlZxVWtWSXhyV1dOV19UczZvTzhOSVFUR213eF9LZ1JPa3FWYzJrLUlEWllqUlJ3MHV3?oc=5"
+  },
+  {
+   "id": "91dcdc0838fa",
+   "title": "耐火スーツを着たロボット犬、試験で1,832°Fの炎に耐える",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlJCellhLUxGeW9xdFlTSGZ3Q3dLbGQyN09KQVpqX2o3Nmt6ajRIcUlLMDg2M2pQUE9ONENIZkJYSC1jMWoxRUhlMlhpaDg0djdFWDYzQ3pkUlVLcFp3VDlNYXBObWRuNzNXUkdfbm02Y3VleEdtcHBSa1hXSUdHUF8wUUxXaUpxQndtd0xuaU56N0Fpd0hz?oc=5"
+  },
+  {
+   "id": "d3e529efb0ba",
+   "title": "しまむらで日産「180SX」「silvia」グッズが12月2日15時よりオンライン販売！車種をシンプルにデザインしたアパレルやバッグ、キーケースも",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SVNST200Rk82V0xwamVOVWkyRWZPVlBORW5qNGdkZnJIZDVXWHllTkZkWW1nYTlpOElXNTRWWE9LLXpHdTVsVTQ5cXd4Wkw0bGhXVUU2VENlZGpjR1poRHNEWGZ1WjBXR2c?oc=5"
+  },
+  {
+   "id": "22c4e0496d9b",
+   "title": "【あったかインナー】ユニクロ「極暖ヒートテック」とGUの1290円「12分袖リブT」を比較してみた。暖かさやコーデの合わせ方は？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ya0swNExWQVZTNEdhR0FlcmRUWmtyQWZFSW5xWW0xRWhCZGljMVRrUnItLV9WQmhncUFLblJQN2czcGRoM1pJaE9uTGU5WnM0cDFiS2EwTTZhWDFRM1RBcmpzRDJ0YmZtS3JSSDVmYV9fTU1QMnZUdzFhaG1STTg?oc=5"
+  },
+  {
+   "id": "87c4dffeaddb",
+   "title": "Levi's® x FTC 40TH ANNIVERSARY COLLECTION",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yQnktb1dpZEJzZW1fcGhVM3ZmZ0VjQzlVUzhpd1ZKRnZYSDhwekIyT2c5SWpRR1dCT08zeEQ4aE9wbU52OG0yWWhNOXFjeUNSaVI5WENkdVVHd0Y0bXg1dVd5OHFXRmtIRkE?oc=5"
+  },
+  {
+   "id": "4d07d91a6b0b",
+   "title": "しまむらの「ポケモン」福袋/ハッピーバッグに備えて！メンズルームウェアセット、キッズのアパレル4点セットなど用意",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZ1gxWjlKYWtXSXJKZ2otZDhIMG1mWndpMjNQT091WDFEcGgzYW9mQlJvejR2SVdneVJHUlh0dGpvMkJpYjV3TDRwUGE1OFZTRUNUck9DVFJzZ2lzNzBuVl83d0l4NW9lOFE?oc=5"
+  },
+  {
+   "id": "832046d4436c",
+   "title": "「ポール・スミス」が紅茶の店を開く理由 仕掛け人・山本宇一氏に聞く",
+   "url": "https://www.wwdjapan.com/articles/2563757"
+  },
+  {
+   "id": "248169eb2221",
+   "title": "【ユニクロの防寒アイテム】ヒートテック靴下やアームウォーマなど隠れ名品 (＠BAILA)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2VuOXlXSW1mUWhsRXhLYjJZQUt3eENXTFBIdEN0a2Fwc0MyOHZJMUtud2ZBc2tFMnQwdkRZTGhBblowRnZOTU1JOUdubVVGd0dkRExrZkdVUm03cnA0cGdXZEV3Z3pRS2Fsem1ZVkhWQnZQenJ1Uml1RUM5S0xPY1RTa1B6MVlQRFluTUFR?oc=5"
+  },
+  {
+   "id": "303b49488240",
+   "title": "ユニクロ、無印、タビオ…スタイリストの「愛用タイツ」この冬はきたい頼れる１枚とは？ - mi-mollet（ミモレ）",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iYmhrOUNVem8zZV9ub05tZnN3a1lzSXdOUXRja3Q0MlYyRFIxUFdPaDFxTGtyMTZJSkRkRlJnVXlsTXUxVkFYZ0c3SkI0YWM?oc=5"
+  },
+  {
+   "id": "12e2293e0fc9",
+   "title": "「色違いで3着購入して満足」ユニクロのスウェットが好評「着た時の形が良すぎ」「重ね着したらかわいい」（Fav-Log by ITmedia）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jTjBDemJhZW56VGhxaVM2X1RLUUtYZlRoeFJMdm14OWg2cGtzTGVCajRWS3B0eTE2MDZYMVZKLUVRQXdpelZmVjFJSUpsWlFkOGxuemo4WG9DVnoyZDdvR1hOSVZ0YzRlRkgxZEl2Q3ZfYTBNNWZxb05acE8zems?oc=5"
+  },
+  {
+   "id": "ea1fc93decff",
+   "title": "「薄いのにしっかり暖かい！」アラフォーの【ユニクロマニア】が今年も頼る『冬の一軍アイテム』",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbi1OSzJKcXZxWXQ4RE94X09oOGRDTG5vdkV0cEc5MWNTVWN2SlNBZ1ptM3dRaWc0TktxN3NGN1U3VjBRY0NFMlhTMTR2UExWUEhnclowaHQzdkhPWk9fb0JKVjU0c2RCUXZHdXZFUU9uZUFuZGpzWHBid0VwckVLUEpMallkcmJKYnlRdFdTWW5GWDVMOWZGMUNjYVpQak42VjF2VUw4b9IBpwFBVV95cUxPbi1OSzJKcXZxWXQ4RE94X09oOGRDTG5vdkV0cEc5MWNTVWN2SlNBZ1ptM3dRaWc0TktxN3NGN1U3VjBRY0NFMlhTMTR2UExWUEhnclowaHQzdkhPWk9fb0JKVjU0c2RCUXZHdXZFUU9uZUFuZGpzWHBid0VwckVLUEpMallkcmJKYnlRdFdTWW5GWDVMOWZGMUNjYVpQak42VjF2VUw4bw?oc=5"
+  },
+  {
+   "id": "685440a941aa",
+   "title": "ユニクロUの“黄ばんだ白T”→歯ブラシでこすったら…… 「本当に綺麗になりました」「この方法ガチで良い」 (ねとらぼ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDYwX3dBMWdhQTVRY0s2OTRwdVZHV1pPaVRMeWtWXzRhWDVPeTRJblRtc1NHZnI0WnhISzdoR0x2eGpyN1VhblZXSU1RVlA1cXlFNXZoRTBBNlcwVHZFNWRFLVluS2JESHRfYkFUeXRHTmJVV3NNS1owcld4MEpjSlk0SzRKdlNsMDNnbEpn?oc=5"
+  },
+  {
+   "id": "38bde619fa21",
+   "title": "普段着パワースーツ考案 ロボットアイデア甲子園県代表 湯浅さん（総社南高） 必要な時だけ補助、健康維持や介護予防",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PLTRKc3IzMk1HaVBsU1NTN1VqR0NVSU5FQlk2Q0RJNDBzVjY5UzNyTlZFcFpJNnhZem5tUUdLQzNrb3pVRElxaUY1S2V6RTlHSlFuZ3ZfbHR1dnNJWVF5QTRLUzUtekU?oc=5"
+  },
+  {
+   "id": "c09fd8a7b610",
+   "title": "CJ大韓通運、仁川の海上EC物流拠点でアジア配送拡大へ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRU51UW83MUtuak9WSnhfWGxOT0JWTVdJLXdjNjFvRVBGUklRaC1jWjNac2RJNDBDU1VnSEJ5WF9za2VQMFdDZzM5cWxsS1lsZU9XM09kdEk5RmpNcHJTaXBUbWVHRlJMeUJnSk9jSk9sSi1qeDR1cDZycnBybjlTeHJ30gGWAUFVX3lxTE94MWZRZEtfdTk0WF9MTUZVOGd4bjE2ZDA2WTRKZ0piQnpYdUhaX1o3aDgzZmpMcjVVN2Fyd1RENktpeGZRTHJQZTVsMVo2SENqZWx4ZkZjaGpMWTJ6VXA2R0V0bEdTVzB2bTdXRmR4RnpUTDMwN1ZhY0k5dl9kOWwzZUR4cWtaVkFfU1lsTEpmbkYyY252dw?oc=5"
+  },
+  {
+   "id": "93da322c35b7",
+   "title": "「ダウンと迷ったけど洗えるので購入」 ユニクロの“リュックに収まる中綿ジャケット”が5990円→4990円に！ 「スーツの上からでも綺麗に羽織れて軽くて暖かい」「薄いが一枚あるだけで全然違う」（ねとらぼ）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlLVRWb19yc0FQeTg1NW1RT0hLbml6MDYzamtudm5yaDhWWHF0ZHllZmV3TEpTZ2dTYW9KbHh5VkMtc0c1cXV4Vk5Geml3U3B2NmxkMG5OZURCbWlhbGpQMnNqVFR6dHl1MkNOSkdVZ2pUelNodGZESmp4b0gya00?oc=5"
+  },
+  {
+   "id": "fee9cbf7c9bb",
+   "title": "ブリーザーが呼吸を整えるインナー開発 “プレカバリーウェア”で市場創出",
+   "url": "https://www.fashionsnap.com/article/2026-11-29/breather-dodai-precovery/"
+  },
+  {
+   "id": "668f3c90da5f",
+   "title": "一般の人々は、防衛展示会で「ステルス」スーツを体験することができる。",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUtDNTJ6M0NsX2NQU1RPNXhjMzB5TWtSTm5DQlk2YnhULXNYSlNWWlo5N1Q3cjVfdXZKQmM2aEpkSUtrRVF5RDFPMjh5Q2pvZm1QcnBhQ1h1eGYwOThMYmpYZTJfZ05NUzNnbHNxOWRkUjlKeVBZV1p6MnVMTjg1RndHQm90SDBYb3R1clhIeWdtaC1qbDlsZUFFWS1VZ0lMdzBR?oc=5"
+  },
+  {
+   "id": "71fc451a5ff8",
+   "title": "M!LKの王子様ショットに見惚れる！華やかなステージ衣装から気品漂うスーツ姿まで、目が離せない眼福カットを厳選",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00cmhLRkUyU29MaFZuRmN0alpGbjNOSWNBN0VrTUJveTU0dlNHV3lqckZ3Yzdzd3lKS04wU0Jmam1VNnpsYUpFSFJWUl93RmZRYlBxRjM2TDY?oc=5"
+  },
+  {
+   "id": "c4f724cac7b6",
+   "title": "「暖かさも最高」【値下げ】ユニクロのふんわりフリースが高評価「デザインが素敵で一目ぼれ」「軽いので気軽に羽織れる」",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTllpTkE3TkozVHFPMVlpOXN2Y3RkQ3hTcVpuOV9GQkdET3U4SmtianN6MzBocmtsTUdoVnVkdjhRZWdaM2owbHdKdThJMC13d2R0X19idFN0S2Nvd3lCRWpzX0R0cnlfcEhsQ2xiOHhLeE1kVHNsSVhGbFVUQ19CT3U4T3VKdHNRdEFMQjJn?oc=5"
+  },
+  {
+   "id": "87b934e3b252",
+   "title": "「2着買って2着買い足しました」 ユニクロの“フリース”がSNSでバズり中！ 「暖かいのに着ぶくれせずゴワゴワもしない」「日中5度位はアウターなしでいけます」 (ねとらぼ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMkdOTGlVcWgwbWNiOUtYNVN5cFc1TXFaMXB5XzkwaWJ5UVRiQV9QQ1ViNDBnZWIwSWZIeWs1YTFjNmVjWVlZRmhKelZIZnhEYkhzNWhSOXdoc1ZlRDFaQUYtVklQaFhrcjlMVXdveHdTSUVIdnZCaldOUEZTd0lBVVlIdE85ZllINzNCOFl3?oc=5"
+  },
+  {
+   "id": "2e00d1792722",
+   "title": "クシタニ、新レザースーツ「レフトフィールドスーツ」オーダー受注開始 36万円から 2枚目の写真・画像",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mSVA3N0M3ME5lQ2NyTWlIVGdEWU5QT1RDVzFWSGxGLTZhb1pmbVVxREpiMmJkY2QzSG5KcWRMWDU5TlNob2xWVmFKUnlaOHlQNVYyMTNwdlhnaXFWcC1KYV9pdF9GdFU0X1d6YlIxMA?oc=5"
+  },
+  {
+   "id": "eb8a4c12662f",
+   "title": "【ユニクロの新作ダウン】750フィルパワーなのに約400g！驚きの軽さを誇る本格派／ライトダウンボリュームジャケット - MEN'S NON-NO WEB",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uNzVBWlhOTDhhd1Jmdk5Da3ZaOGVZOEJySnNJTjVMamRLU0ZrOE5lZmcwRF95N2NOMzhQOXRxN2hfeUpHVk8yVmZLcGFBdzZrTGloZnV0c3EwR2x4UHBDaA?oc=5"
+  },
+  {
+   "id": "ea190321b2ae",
+   "title": "バド美女コンビが福井大会を前に恐竜ポーズで「ガオー」……スーツ姿にも「メチャかわいい」「よくお似合いです」とSNS反響",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XRVh0VEVrWHNjeU1yOERkVnhKRTBKT1ZXZlhtbzQ0QVdiRU9hYkJNeW5XUmZWbUVuVlo0UU1lbEFzQUJ6UDR1VndtaFlwZEFiRFNlbWZQUHozZktNbmZj?oc=5"
+  },
+  {
+   "id": "2ed20249a9e4",
+   "title": "【ユニクロ】47都道府県ごとデザインに「これは欲しい（ハート）」…の声！ ご当地キティで自分グッズ（LASISA）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKTDE2bURBVW9nQ0o0N1J5RTRkS0FuRUltM2NOQnBwUXhDbWFlVWNfYkpwdnV4dllld2E5dVd4RVRESXlWbUFKR3I4blowZE1NOEM1enh5aUg2cWx2T2p3RlRWbkw1UFdXcGRXV1NZMlhiYkxXNUQtTDZUTWJ6Yjg?oc=5"
+  },
+  {
+   "id": "67788e004d00",
+   "title": "「メチャかわいいですね」人気バドミントン女子2選手、雰囲気がらり…最新ショットが話題「スーツ姿よくお似合いです」「応援に行きまーす」",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDh6ZmcxQmpiWVNIS2x3cVRmSzFyTkYtZDZnODZnbWM3b3FUWnNvdVBPLTl1MEpHX0liSTFDTjdhcm5vSThseWpHbk40THE5b2podzYtRmtVR1RpSWtzV3UyYk1mYTdXT2J4RE1PaXYxQUxhWVJBY0dUYkVyc0txbk1JU2pkT3B3?oc=5"
+  },
+  {
+   "id": "bbe87af982f6",
+   "title": "SUVや軽自動車､ミニバン､商用バンの屋根の上にテントが出現《ポップアップルーフ採用》最新キャンピングカー事情",
+   "url": "https://toyokeizai.net/articles/-/965789?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "f3a83e4b694c",
+   "title": "早期に動く就活生が選ぶ｢就職人気企業ランキング｣…3位は大和証券グループ､2位は住友商事､では1位は？",
+   "url": "https://toyokeizai.net/articles/-/966127?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "391e94cf4324",
+   "title": "編集者の視点 ｢ドイツ､賃上げと引き換えに賃下げに道｣",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWF9uT1M5SmNETXNHU3ByVmJ0ZVRFVEl5amZhbWRfSUp4bVZRcGtJZmhUSjgtci1hTmVKanBHOHQ1ZEMxcVZVT215T2VVYUV4WWhGU1A3eHlHZjd3dElicG9Rb1YtQXVoa3QzeVhqY1hIRkFGU3JWamU0UFZDbTA?oc=5"
+  },
+  {
+   "id": "cea7f5b79e9f",
+   "title": "国際鉄道見本市に｢単独出展｣､ある老舗商社の思惑 新幹線や海外向け車両に供給､｢鉄道産業の黒子｣",
+   "url": "https://toyokeizai.net/articles/-/966083?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "049c73c7bd66",
+   "title": "中小企業庁、“稼ぐ力型”の賃上げを 特設サイトで制度活用例",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlanM5NWpRc3l4UEg3QXQ3YkJlQ0dMNHN1VGhzNFJ1Z2NKc01uZGM0N01kZHJWdjJtYkFlUGg1RHB3WnJvZjlKakxXc1ZRc1duLVpQSUlMUmtieU10NTlSZG00WnlKYmZU?oc=5"
+  },
+  {
+   "id": "e06a5ea68873",
+   "title": "「YSL」から新ティントリップ全7色が登場 透け感カラーと潤いを両立した“みずもちティント”",
+   "url": "https://www.wwdjapan.com/articles/2563195"
+  },
+  {
+   "id": "a8f9ac42d542",
+   "title": "【2027年春コスメ】「YSL」が2027年春コレクションを発売 くすみピンクで春の表情を彩る",
+   "url": "https://www.wwdjapan.com/articles/2563379"
+  },
+  {
+   "id": "4dbd4a4768ce",
+   "title": "え、これ【しまむら】！？って驚かれそう！ 気負わず着たい『大人カジュアル服』",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTExejFJZC1KbXVQN0hlVG5zMkNqY21HUW9RNDk0ZFZ5WjlEVE54Y09HNmgwdVp3ZlV1TjlqRDdzS2NmUnFBUGRSTkdCYlRUbE1Pc3F2bjRWS2lfdjdvVVJ1c3lVQzdtTHpSRzJ4dGZWelVHVGZKaTFnclZFQTJwQ0xIMngtbzNKc1hZSGljbjZlb0VDNXNHaFhubGhRZTNHYlA5WVNlamsyN3PSAacBQVVfeXFMT0Vyc0lVMnY5eFlPd1Bfam11eWRnLVVDbkY2ckJEbkZGVHEwNG9uWHRuc04zd1FraXNHcnNWRnZJMVBKQ0phVF9pRDF2QXZ3dDBobGtzcmE2dTZ0Vlk2QjJUTVFWOWJwM0pELV9Wc0J4RUR2VDNCV0ZjTmRzWmRMZHlBMS1LVjZtSG5MdHBVbE9QVEVqZkRpcTlPRWtmR1BQbFllSEFBVG8?oc=5"
+  },
+  {
+   "id": "e27ac5784b00",
+   "title": "LINEヤフーのLINEギフトでブラックフライデー特集 最大50％OFF",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tM1dYX0xPTUM3ak90NlNBcW9XVEJkMzZPclNzLXJNSFZnb3V3OEpTUlg2MmJfWkxLdk9iUUJ4bFhPOFZ0YXc?oc=5"
+  },
+  {
+   "id": "df32862317b9",
+   "title": "「ミュウミュウ」に抜擢された新星モデルNonoka 福岡から世界へ、負けず嫌いが切り開いた道",
+   "url": "https://www.wwdjapan.com/articles/2558137"
+  },
+  {
+   "id": "b31893d899b8",
+   "title": "「モンチッチ×ポムポムプリン」が神コラボ！しまむら限定のプチプラミニトートを購入レビュー (ぴあ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0YxTE9MenBRNFZYSzBGaTF0aFNLUGl5ZUNjQmRXU1hzNGMza09xVzJGQ1FGYnpNVDBZYnU1QzZUUk9TSEpNRUFndHZ5RlpLQkJ3Z0ctSXVJRWJJbzBXd1N0czB5eEVJXzBUR3RIRURhYXl5Y3ZNbV82QU5zWTk5TWM0dEdYX09iMGt6U0Fn?oc=5"
+  },
+  {
+   "id": "54bfdb085744",
+   "title": "長期金利は一時2.100%に急上昇、来年度予算への警戒も #エキスパートトピ(久保田博幸)へのコメント",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkJBYVNEWHlFdlRIYUlMcklIVVF0Z2NyZlJ1YXNQdXRGc2IwTGtYcTlEX2F5STI0YW43NnVHam5ZZ2xLampBay1mSmREZmdBY1Vva1doNlFrS2k4ZkJrdHlZZ1JVcGRIeVhpYlQ4WWd5Yl9uMWhfV3ZxTlBSSGdLWjEtNVl2NEI3d256U0ZR?oc=5"
+  },
+  {
+   "id": "0394942174e7",
+   "title": "ワークマンハウスとは｜北海道31店・1,030室、工事関係者の宿の立地と料金",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDF1d2lHYkZfajNQS2JTeElsOEdxQl9JX1Z2R3VUWklYQzBYTUQzZFZncl80cHpaSHFGcmw0MWx0VllOZ3RKandQVGNXVkpFY2RxU1poTHRDOUt5bTB4V2FtZmNCeFB1b2pEYXg3OWFwVDEtQXJzWEg2UG9GYWtHMjFWZEQwR1JkT296VjVNcHctMkJfRzViS2xjOW5LRHdmNmxZ?oc=5"
+  },
+  {
+   "id": "9eb5ae2437c2",
+   "title": "安斉星来＞カルバン・クラインのセットアップで美スタイル際立つ着こなし ウエットなヘアでクールに (毎日キレイ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2dnampXMDhyXzJWUlBCLVBHT0p2LXdrVTNPaXlCQUhMYzNKWlM4NTFWLW05OTFtMHlhR2lObXRaSFlralI1MU02R3d2b1RMc21tRFNvampzR29sSEtIOGJMTmJjdG1ZZngyZUN1Z0k5MGVzLUJmamdSeERLWUlnbE8yYk50TWoxc29wekp3?oc=5"
+  },
+  {
+   "id": "8198239de5ec",
+   "title": "【しまむら】ポムポムプリン×モンチッチの刺繍が可愛い！サブバッグにぴったりなトートバッグ登場（実物レビュー）",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaME41NGpGTm5sYU9FVFpyeU1ybllPUFpwQ2NhRzlaREd2Ujdpbko4NGNxRWVMU0hOc0tvRGN4MU9rU2JEb3k1MkdpZFpicFEza3pYWE9lcEVtY1lwSVZIQjJ3MVp5OVFfTDFKY00ySUFqcHpLUjA1Yg?oc=5"
+  },
+  {
+   "id": "68fc545ce949",
+   "title": "NHK文化センター、講座受講者ら約121万人の個人情報漏洩を公表",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iOXA0Z3JzdGVWOTFxYmJ6Yk5famxZd0tPWGJLMlh3RzVpMy1idEdLU3RIVUdYS214bGlGUnNadjcySmdtMnhYcGd2QUE2NWdPTzNKbi0yMnp4T3c2YWhvNTdVbEJsYkU?oc=5"
+  },
+  {
+   "id": "33572f9350d0",
+   "title": "「ソックスにしておくのはもったいないくらいふかふか！」 しまむらの“2足649円モコモコソックス”を履いてみた 「締め付け感ゼロ」「足が柔らかく包まれる」（ねとらぼ）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SX28tY0FKYmRyVjRaOGpUdWlfRG9wdTc2Y09CcVFNaGZDNGhubV9lcEZJRlZRWHg4N1Y3THZFUVJQQ2tOSWtjMENXdVBLcUhpOXJhd0ZHd2t2dVJXNmg0RXZhbm5PMk84dVlERXhBeUQxeGlhNmlIa25sT3hVQUE?oc=5"
+  },
+  {
+   "id": "89b47c8c278e",
+   "title": "【しまむら】刺繍がキュートな「モンチッチ×ポムポムプリン」のコラボトートは裏地まで激かわ仕様！ (ぴあ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3JFQ0VvLXcwbk15cExTWlBnbXVubEhZUFZHcmF2TktIQ2Zaald2OEhwSUZIQmN0MUlWV3FaNzQ2TkxXbV9ZU1hPTkJJT1lHWFZhU2xUY0ZKSUJGQlZtOHk5cHV5WmU5TjdkeWpEZkZfWEdkTzBpNzlBdWZDc2I0emZUZ3V5eElmU1BkMktR?oc=5"
+  },
+  {
+   "id": "0172315e1d95",
+   "title": "＜画像1 / 20＞そっくり!? 上戸彩と剛力彩芽が揃って記者会見に出席",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRHFmd2l6aVdfVlVIcnRtWXg1WmdTRVZPdWpMRFVsUE43YzN2eHlZLW1oU0YxbHlOc0dWXy1GNXNOV1lBaEpMeEIzMExaQlVIejhYTy01em9BMkhPQ0dwR295SHFQaHZT?oc=5"
+  },
+  {
+   "id": "ce01fe81d224",
+   "title": "この安さで高見え＆多機能！ワークマン「スエード調リュック」が仕事にも旅行にも活躍",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mTG5nMGlLQXlrUzFrZUptaWlQa3VLTGZjRW9xZHpuT0s2VUY0dGpCMFlBQ2duOWhvVmFDaHF5dUluMFVJenQtaGZWS25FQjZhMlNQRGpZWGRSWl90cmow?oc=5"
+  },
+  {
+   "id": "7ca25639dc5e",
+   "title": "星野リゾート トマムにゲレンデ直結の新拠点「Adventure Base」が12月1日誕生 (2026年11月29日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUbXB5Zzg2SFpMMU1BRXBrNWxuN0swUDl6dFYwUVY4NmVicy1pY0xzdng5dkhXekNTd2Vockp6NXRCMTZ1YUFUMVFsMVpNcDlvd2lvRmRua0hyem9JSEE?oc=5"
+  },
+  {
+   "id": "3a1d2b77c8fa",
+   "title": "「賃上げ定着に全力」 日西会長退任、後任に南部谷氏 連合胆振地協が総会",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEQnd2YzNpYUVKeVJoUm9qS1cxNjg0dzFrVDJ0VGN6NDZpUF9WMUhLU1JPbHpBS3pWVjRsNERfSmFsVjhaelBuVWI0SQ?oc=5"
+  },
+  {
+   "id": "0a2b430dcceb",
+   "title": "21年ぶり再結成のFin.K.Lに何が？「めちゃくちゃ」発言の理由",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHhkRm5IXzNwbC1UQndzNk1EYWtvM3VOZnliRHZuQXY0cS13NUM0NlYxVXZWUDRCQnR4SVR4NWVqQzlzT2RNaGFmRnpTYnhSVlJYUDJOUVo2N0xsQ1pZZi1RQ2hySlRLanNEZ0dnLWtoVFJMZndPakQ5UjNYMUhxRDdBZVVEWnc?oc=5"
+  },
+  {
+   "id": "863c58432ec3",
+   "title": "秋サケ漁獲量 10月末現在でほぼ半減 北海道で困惑も",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83221"
+  },
+  {
+   "id": "c75abc6f1df0",
+   "title": "デジタル変革フェア - グリーン消費とハノイ眠れない夜2026：夜が更けるにつれて割引率が上がり、多くの商品が最大100％オフになります。",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb3kzbm5tcmtRM3RSbkZwSTQ4U3hISHpSVklKV1d4UmlIRGI3dEJvckZEcFBRdGxMa1ZsdUxEenRlV3BkZ2dSRjJYem56SlZNanI4Wks3WkZWaWFXUE16MTJPVk9PZVROalZJWEg0aWdrdGxMQ1EyVS1faGdFSkpULVBXeUlDRk9Za3R3YVVpT1VEUUVZRUZFN3k4VXB0UGhoQUN2SEJGRnZ6eFhtOGJPRlJzZU96OC13ZGdTajRCNy1xNENXdXZmOC1rMUEtYkpkbUI0ZmVDUVlGN1Awbndj?oc=5"
+  },
+  {
+   "id": "2fc2dcdc499a",
+   "title": "ブルガリ・グループ会長が死去、渋谷大規模再開発の詳細発表…【5分でわかる主要ニュース 11/22〜11/28】",
+   "url": "https://www.fashionsnap.com/article/roundup-november-28/"
+  },
+  {
+   "id": "6707953446ec",
+   "title": "乾燥対策本格化！「クラランス」「キールズ」「オサジ」のボディーケアアイテムが登場 今週発売のビューティーアイテム9選【11/30〜12/6】",
+   "url": "https://www.wwdjapan.com/articles/2451330"
+  },
+  {
+   "id": "5cea49925d6d",
+   "title": "快適さと洒落感を両立、大人の装いを格上げするイージーパンツをピックアップ",
+   "url": "https://www.fashionsnap.com/article/fstore26aw-easy-pants/"
+  },
+  {
+   "id": "9e216b110db8",
+   "title": "Neolix、日本法人を設立し、Smart Logistics Expoに初出展、現地サービス体制の強化へ",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9INHhTc2FRczVsY1B1dkhDVzExeF9jVWN1ZThhVmVHRllmQWE5eExyNUg2THVwZGxzVlVaSnVRQWRNOWdCbl9pbDln?oc=5"
+  },
+  {
+   "id": "14043430fd6d",
+   "title": "「ハッチ」がチョコをモチーフにしたコレクションを発売 好評の“ボディウォッシュ BEE ショコラ”は定番化",
+   "url": "https://www.wwdjapan.com/articles/2561840"
+  },
+  {
+   "id": "0f767e6e2839",
+   "title": "天翔天音：藤岡弘、の次女 “超ミニ”キャミワンピで魅了 「全てが美しすぎ」と話題に",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3QzBrVENnZmFkTUowWnZzbEYxUmZCbWNORWxVdV9xeVZLdkJPdGFSUzY2Uy1IT1lqNEZUQm52NVBuVmhNTnlhSnlOeDhONF9FWExmRVotUkcwM0cwWktSUnA2NWdqVHQzX2I4?oc=5"
+  },
+  {
+   "id": "af5df5a3873c",
+   "title": "「カフェ キツネ」の新業態「マッチャ キツネ」が京都にオープン 世界初の常設店で限定メニューを提供",
+   "url": "https://www.wwdjapan.com/articles/2562787"
+  },
+  {
+   "id": "480abab6fc29",
+   "title": "長嶋茂雄―松井秀喜―織田翔希､国民的スターの系譜がつながる｢メークドラマ｣なるか？",
+   "url": "https://toyokeizai.net/articles/-/965940?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "505a77f52eea",
+   "title": "共和党大敗､関税への｢消費者の反乱｣で民主党は全米の利益と地域の利害の綱引きに回帰､自由貿易の復権は見通せず",
+   "url": "https://toyokeizai.net/articles/-/965924?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "09598b5c7293",
+   "title": "アライアがホリデーコレクション発表、ハート型「ル クール」の巾着やシューズが登場",
+   "url": "https://www.fashionsnap.com/article/2026-11-29/alaia-holiday-2026/"
+  },
+  {
+   "id": "c5ee83858249",
+   "title": "【2026年クリスマスコフレ特集】リップ：うるおいとツヤをまとう洗練カラー",
+   "url": "https://www.fashionsnap.com/article/holiday-2026-rip/"
+  },
+  {
+   "id": "a9d9ac41d033",
+   "title": "【11月29日更新】楽天モバイルキャンペーンまとめ - 14,000ポイントもらえる三木谷社長の紹介キャンペーン詳しく解説＆新規・乗り換えで人気iPhoneもお得",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkdFV2VE1DRENIOGt0ZTFDNXBYdmI3VFJ4UXpJQlRCM2NDZlZiczZoTlNDTzQ1UWJ1SkcxTjNQQW9EeC1Ic2xtTl9OOVNod01XUmRuTjR5bjRtRFI0VWlPZGpDem92RklENkE?oc=5"
+  },
+  {
+   "id": "0eb1fbce7dbf",
+   "title": "緩衝包装材の世界市場（2026年～2032年）、市場規模（発泡ポリスチレン、発泡ポリエチレン、発泡ポリウレタン、成形パルプ、気泡緩衝材および空気充填袋、その他）・分析レポートを発表",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40UXlRUjIyc0ltTEhPTHZtTXIyUXFfZ0RRUjhXQWNtQlREMjlnS2xrVzVYNFRWVHEzR0syYzF1eHppbUZtQ2NrWklfUzlTNGs?oc=5"
+  },
+  {
+   "id": "0a3c9fc4ea9d",
+   "title": "「コスメキッチン アダプテーション」からアフタヌーンティーが登場 季節野菜を使った食事でせわしい季節にひとときを",
+   "url": "https://www.wwdjapan.com/articles/2563130"
+  },
+  {
+   "id": "13bba74882c8",
+   "title": "「財布も銀行も底見えてまう」しまむらの『グラップラー刃牙』グッズに反響。物欲刺激のラインナップに歓喜の声",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnNHRlZrZWVncHBZcXAwem1KRGE5VTlsVjItMnA5ZjJQS1pEMjZsd2ZuUmNDUldqRVpLc2s1SnJtUjF3YVdHV0hMMFR4U0ZJNm45VEtqOFlUREU5REhoUVJBalJrWVViNm16RHVscnpfU1ZOczFEbDQxZjFNZmgwejZpNVloWURz0gGIAUFVX3lxTFBKc0dGVmtlZWdwcFlxcDB6bUpEYTlVOWxWMi0ycDlmMlBLWkQyNmx3Zm5SY0NSV2pFWktzazVKcm1SMXdhV0dXSEwwVHhTRkk2bjlUS2o4WVRERTlESGhRUkFqUmtZVWI2bXpEdWxyel9TVk5zMURsNDFmMU1maDB6Nmk1WWhZRHM?oc=5"
+  },
+  {
+   "id": "82803b62fe6d",
+   "title": "りんご丸 (@__ringooo02) on X",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xOFlWU2NjZUgyWFNiZzJPTEh3bjVVdnB3TEtkTmhzeFgtN1Z6ZmFxWDBOMEVWcjhHc1NF?oc=5"
+  },
+  {
+   "id": "ebbd92004d41",
+   "title": "ミスターマックス、熊本地震で被災した「MrMax熊本インター店」をリニューアルオープン",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UME5vVmdmX1VxUDlPNFhESjdQMHI1X3UyaV93YnZZS2xSbjZySmd4c3dwbE1pNUwxbnl6eFo1LWY2bURDVDA1bHZ1ZlUtUmhOMlc4?oc=5"
+  },
+  {
+   "id": "fa6e010b9eae",
+   "title": "「Tomorrowland」タイで初の大規模フェス開催。Swedish House Mafia、Martin Garrixら100組以上出演でチケットは完売。当日は配信も予定",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wYmlpcFJxLU1vT0FYR3pxc2NnVWo3Y2dhd3B1RFppT0RaeGVJeWd1X0pyM0tOLWtLb0JyU0tXYkpwTmNabzAw?oc=5"
+  },
+  {
+   "id": "1b91119d4c36",
+   "title": "近藤健介、栗原陵矢、周東佑京が「こんちゃんBASE」に集結！ パ・リーグWARトップ3の豪華共演が話題に",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NYXowS1lOUnV1SzR4X0hkeUphOGVTQlRhN2I4ZmxUTFhLRnVQNGl2bnRyZk9JUmw1dmhOQXFYZDluT1h4a2o5TEZNQVlIZ3VYUm4zc3FkYlFubEN6M2c?oc=5"
+  },
+  {
+   "id": "4574cd6b3c1b",
+   "title": "Z世代の半数が「返品前提」でネット購入──なぜ環境意識と消費行動が矛盾して見えるのか",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBYnZUdUdLSnhza2FMNVpIR3RnT1huVjRxVWRLWXJIclRHQ0ROdVUtNmZlUDQ4dXdvaEhPbzJ3NlRWdFpPN0pHRTRvN1dFT1pTeC1WWmhB?oc=5"
+  },
+  {
+   "id": "91b8108ee01d",
+   "title": "PLSTの新作ワンピ＆セットアップは1着あると便利！コーデが決まる♡きれいめアイテム5選",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obFIzam5VcDh2aWpZYjV1OTl3enhRWHNnalo3NFpfaEo0blJSYjBkUjliOWNaWFFERTJDa01PRnFKTDVidmpXODhyNW5MS1owalNTYmkwcVVocE5vOFdR?oc=5"
+  },
+  {
+   "id": "0ebc215bf952",
+   "title": "パリバゲット、「Golden」のEJAEとタッグ ロックフェラーセンターを3年連続で彩る",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaWVpZZE5RTmZiOEJlWGw0eUFHZFVsc1hZV21tLWo5aXBPd0pNbjRGQkVBNGlvc28zZjl5SUNxa3lYOHdwekVZb0VRNlZoNnJZZ3lVTFBaNGlEQnM?oc=5"
+  },
+  {
+   "id": "b41d70172b3e",
+   "title": "無印良品「薬用リンクルスムース」シリーズ発売 シワ改善とシミ予防を実現",
+   "url": "https://www.fashionsnap.com/article/2026-11-29/muji-wrinkle-mousse/"
+  },
+  {
+   "id": "51cbbfe34f9a",
+   "title": "【一粒万倍日】「ヴィヴィアン・ウエストウッド」最強開運日に向けたレザーグッズ発売 日本限定財布も",
+   "url": "https://www.wwdjapan.com/articles/2562712"
+  },
+  {
+   "id": "b0909de3a28b",
+   "title": "【12月】すべてのお客様が対象！ポイント還元のお知らせ",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WExhcHJvWkpIbUpxOXRVYTc2VXhINWFwOXpLTGw5TkQzQ1UzXzNKNTdEU0VFNFRBUkZMZ3VyNXpKSXlLT18xeW5aeXVxMU5tSkk4SEdWbk9wQXNkREtERGxGa0xxVW9vOUFCOWhPVzVNb3M?oc=5"
+  },
+  {
+   "id": "f6abb8473440",
+   "title": "ＴＥＮＴＩＡＬ、累計５００万枚突破のＢＡＫＵＮＥにクリスマス限定商品 - https://kabu-ir.com/",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05TGxCRW9VeEhuR19UTnkyci1qNVJpd01mWmtCTnBwVERfUjVtbk85aTM1QWVSRXlULUgxQTJUSEZSaS03ekJTT3JreU1WaUVsSWNHVw?oc=5"
+  },
+  {
+   "id": "2d9c9964f0b8",
+   "title": "｢過去最高の受験者数｣と書いたら検定事業の売り上げが急増→受験者殺到で企業が劇的に変わった \"PR表現\"の考え方",
+   "url": "https://toyokeizai.net/articles/-/964311?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "0faaa2cb0b4c",
+   "title": "英紙「金利の上昇が日本で『世代間戦争』を引き起こす」 上下の格差から「高齢者 vs. 若者」へ（クーリエ・ジャポン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12OGVWWnlyTVRKekM3dmJYUWRLSzd2RkJrZGhqUzgyX2N0aGVBZjZ3VjJfUkNGVDNBV0pDcVBRNDRHUHR2NzJlYXlFYU9MdVMtczY3a2MtOEQ1ekdiUnZFblRrWjVVRThKaVo5YktFd3lkZnpGZU5DNE5hQUgyb2s?oc=5"
+  },
+  {
+   "id": "96682bcc2f62",
+   "title": "しまむらで三菱「DELICA」「PAJERO」グッズがオンライン販売！車種を大きくデザインした帽子やバッグ、GIベルトも (インサイド)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlJSRDZkU2xTck9FRDlJWVA2SGZldnUyTTlQR0xyU0RoS3UtblhkMlpKM3FEancyUzcwZld5aDM1SUU2V2IxbU9kanFyTEJPX2ZEcGRIN29lamxWTEMyckVLejd6Ym02Y1M5ZTlnbVRhejJNcGlnUlJBOXltYkxQUmY1U0lOWXNMY3hYamRB?oc=5"
+  },
+  {
+   "id": "fb07e3605257",
+   "title": "しまむらの「頭文字D」福袋/ハッピーバッグが豪華！“藤原とうふ店（自家用）”ツールボックス入り10点セット、カー用品9点セットを用意（インサイド）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yTEFkTzBVcDRtQ0t3dThIb3dXZndOcU40TjNyMEluY1lVWUVYbF9DNVFQNkNuVTgtRGVVTnZLdEM0V01IZ3g4alluSXA2SGMtd2lNUmstUG90UC1uWWsyY0ROWG5DTE9EcFpKSVp1UEhsWEJLbFFHRmxUUUNSRFk?oc=5"
+  },
+  {
+   "id": "fe18ad0ecd73",
+   "title": "半導体設計のアームはライセンス収入5割増 AI需要は｢まったく減速していない｣ 自社チップ売上見通し最大20億ドルへ",
+   "url": "https://toyokeizai.net/articles/-/965066?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "928d1c7ccf35",
+   "title": "ミスターマックスの逆襲",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IaGNZam9GUU4zLWxlallGaUx1d1NTS1ZkNFIyeVpvYkJLeklhQzNZZFNDWHR0WHp1cU9IM2FEQWpvZGpSZDdWX0NPN2U5M3BSUlBITDI3NWV6dw?oc=5"
+  },
+  {
+   "id": "ee10ff361a77",
+   "title": "すぽんと着るだけであったかい…！ワークマンの「大人かわいいトップス」おしりや背中がポカポカしてくるの！《購入レビュー》",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkFWU1ZEMFZ3czRBM2xXZ1NrN3h2UmNud1NheGZPdkhXT3BUVEFhaVhiX0VpM05iNTZwNkdvX2hVbTNFcndiNTI4YXNUVkxyZnVzQi1ySnBNZ01ZdlVCZWJJVjFzREZCZHU1UGNhbzIyY0dreTJRZjRGY2d2cVg5OFR0UVo4UmMtZnpnd25n?oc=5"
+  },
+  {
+   "id": "1f4417ad8359",
+   "title": "「マンダロリアン・アンド・グローグー」ハッピーバッグがしまむらオンラインで先行販売！Tシャツやバッグ、ポーチなど豪華8点セット",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fM2VfNU1abjJ6bmZIamN5XzlHYW5pYW1CS3NaelFXUTdFeEl5a3pHN2ota1hRMWtHd2hLV2FXcnBXaXVpWEtLTExVR0xhRmNwajlqLUc3aWNzaWYyV2lIRmozUTJqcnhPWWc?oc=5"
+  },
+  {
+   "id": "bd4803799d66",
+   "title": "“恋のお守り”「シピシピ」のプランパーに甘く濃厚なショコラトーン2色が限定登場",
+   "url": "https://www.wwdjapan.com/articles/2562778"
+  },
+  {
+   "id": "21ccc7349bf3",
+   "title": "｢戦略17分野｣への投資より､給料を上げたほうが日本は豊かになる､｢知日派ジャーナリスト｣が語る経済復活の処方箋",
+   "url": "https://toyokeizai.net/articles/-/965942?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "dcbc353e6a53",
+   "title": "【深刻バトル】オープンAIvs.アップル､機密情報の不正利用や雇用慣行を巡って訴訟合戦",
+   "url": "https://toyokeizai.net/articles/-/966255?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "62b211e2ed0a",
+   "title": "【2026年の賃上げ動向を業種別に徹底比較！】全15産業の1人平均賃金改定率ランキングTOP15",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DVXZGaXJhbkgzM2FZYW01dnAxQTRZcVlHbVROay1mUkRnXzZURXg3dmNkbnFWWFhqbWhHMUhhd3ZPLWR2LURj?oc=5"
+  },
+  {
+   "id": "c0466a50fb03",
+   "title": "【2027年春コスメ】「ファンケル」は“生き生きとした春の花園の風景”をイメージ 淡いカラーのチークやリップなど5アイテムを用意",
+   "url": "https://www.wwdjapan.com/articles/2561249"
+  },
+  {
+   "id": "046cf36dad55",
+   "title": "「見た瞬間に欲しくなった！」“手荷物から解放”で話題沸騰、アウターとバッグを両立 ワークマン開発のワケ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QaW1ZMFo1MFY2YU9XUVd4YWg0ZlI0c2R1Q3JlNmVTU2xITVRmVWJBLV9KdVYyd3pZa2ZKQjlXTG41cExFVzVZdU9hVUxnakFsV3Jn?oc=5"
+  },
+  {
+   "id": "2b7208132111",
+   "title": "レトロなハローキティ柄〈しまむら3300円福袋〉バッグなど4点セット。赤とアイボリーの2種。どちらも可愛い！（LIMO）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GeXR5eVU4dm1tMHVxRWZWS2R5Z0lQN0xQZEtLYVVBQkpZZUJ2eVVYYTl6cWR1MUp0eWVmd19uaXFPbFptdXFaZGJHdHhNRnF0VnpnUjRBQzJCTFBpTGVZUVZuNzRZZFZqczlRRk1neTVKN0tGLVVYRGdjbFE1eWc?oc=5"
+  },
+  {
+   "id": "42c2d1535585",
+   "title": "Amazonブラックフライデー2026完全攻略法は？お得に安く買うためにやるべきこと",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGxuYzlxeUxnVFRnbWl2TzN5X1ZCVWxRV2lJbG9OeHJVeE55UTlGM1dLakJrenFUdHRPZ1ZRU2c2NHcxaWVVSC1CN2xTS2w4RENUV1JxZ3J2UDAxWV9IT3EtU0szZ2tEWkxfUk9CaFlQMjc4ZEdKNG5DLU1TLTl1MWsxdFJnYU42a0xJWVV1dHFVOUJ0UFF5bERRZWcwVHR0X3l6RFJveHVMM0NtNExKd21qT0UyY3NwYk11Sy05a3h2RFVHY0VaLWJKS0tWU2NNU3c?oc=5"
+  },
+  {
+   "id": "1f326b7bd1f4",
+   "title": "秀長は\"正室だけを愛した\"と思いきや…ひとりだけいた《側室の存在》と2人の間の娘のその後",
+   "url": "https://toyokeizai.net/articles/-/965453?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "af46bbfd6e42",
+   "title": "最大何％ポイントアップ？Amazonブラックフライデー2026のキャンペーン一覧",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1VUbHE4ZS1WcTZVMVh3UERreE9XVEZaRGRXOUNoUmpYeWdoVk15M3I4N19CS05QU0JYSUxDRHJiQ1RNcy1GUzBTZU9Lajh5a2d6XzktSFJJWjU1eFB4ZERNeGNXZXI3QTNaUnF3V0x2QTdEZlVSLUlMRlpQelVqUE04ck1GU0NSNUlaMUhaaGFjR0xnMEtKUUtnTTY4RHFSOG1NZnlaYkNsVDloSGtLM0JBQ20wUndBSG5tb0YtZXlSRnlxdmhwSg?oc=5"
+  },
+  {
+   "id": "4141971f61c6",
+   "title": "「美しい香り」とは？ 嗅覚デザイン「アオイロ」吉国志津子が語る「いい違和感」【美の価値観—あなたの「美しさ」とは？】",
+   "url": "https://www.wwdjapan.com/articles/2562108"
+  },
+  {
+   "id": "03de19a518f9",
+   "title": "「A.P.C.」と「グレゴリー」の日本限定コラボ再び 定番バックパックをデニムでアレンジ",
+   "url": "https://www.fashionsnap.com/article/2026-11-29/apc-gregory-2nd/"
+  },
+  {
+   "id": "b76adcb964c7",
+   "title": "｢夫がゲームに夢中なら…｣ 喜界島へ嫁いだオタク妻が､孤独の果てに\"ドハマり\"した意外なモノ 多趣味夫婦の最適距離感",
+   "url": "https://toyokeizai.net/articles/-/966047?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "6658aa5f71aa",
+   "title": "\"動物のお医者さん\"になりたかったけど…｢1匹の死を無駄にしたくない｣と男性がたどり着いた､もう1つの命の救い方",
+   "url": "https://toyokeizai.net/articles/-/965663?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "f76a1d65ce41",
+   "title": "「着回し力抜群」「これは推せる」【しまむら】大人がヘビロテしたい『1軍トップス』",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTNFaEl2VDZaUlFKb1g4Q2d0dnhadTZvbXluZG9UWWxXdlEwa3FxT2N3UVFjWU1jQmpFRVB4RWtuQTF5TjMwUFBTaURBZkRpSnJxTXN6cG0yMmFmOXdSeHllWU9uNGFySFpKTC0wRWgtY1ZVc2NNSWtyd255c09xbDR1Mm9JM28wdVlZNlVFcDdXYTUxZmR5VmQtVDRyVW1SN3BtTXBERdIBpwFBVV95cUxPUTNFaEl2VDZaUlFKb1g4Q2d0dnhadTZvbXluZG9UWWxXdlEwa3FxT2N3UVFjWU1jQmpFRVB4RWtuQTF5TjMwUFBTaURBZkRpSnJxTXN6cG0yMmFmOXdSeHllWU9uNGFySFpKTC0wRWgtY1ZVc2NNSWtyd255c09xbDR1Mm9JM28wdVlZNlVFcDdXYTUxZmR5VmQtVDRyVW1SN3BtTXBERQ?oc=5"
+  },
+  {
+   "id": "fbe14ce2b554",
+   "title": "追悼｢いのちのスープ｣辰巳芳子さん《料理研究家の枠を超えた101年》受け継ぐ\"食といのち\"への思い 阿古真理がつづる",
+   "url": "https://toyokeizai.net/articles/-/966138?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "0007f5c928f5",
+   "title": "｢人口はうそをつかない｣､だから不動産一本やりでなく｢不動産の商社化｣で勝ち残る､新たな事業も収益の柱になる",
+   "url": "https://toyokeizai.net/articles/-/965948?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "5bbf6e99c7ae",
+   "title": "｢食っていけるかどうか｣で職業をランク付けする人への静かな憎悪…｢食っていける｣仕事しかない世界は楽しいか？",
+   "url": "https://toyokeizai.net/articles/-/965945?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "45b44b2817fd",
+   "title": "「思わず頬をすりすりしたくなる」 しまむらの“2189円ボアジャケット” 「着た瞬間からぬくぬく」「風をほぼ通さない」 (ねとらぼ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZy13OTFSVkhmeUw4SHBiQVdpWVJTWGtJTlV1ZTNFLXk5aHVhbS1HRWJzMGVfVlRTM1hLcWkydXNqTTdycElTV1ZzR3VNQmowcWxOQ3JucVVUcG5tTDZjNTF2czhWN3daSjZ4cnRIZEl1MjZHU3YtZW05Q2g4OWJybFhzV01XTk83a3c4UzZR?oc=5"
+  },
+  {
+   "id": "f3fcbe65edd6",
+   "title": "【しまむら】の赤い1100円巾着→開けたら…… 「しまむらありがとう」大興奮の中身に「これほしかった！」 (ねとらぼ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGIzTE9hbFhDU3Mxd1hTMlJ5UEtneWM4VGRZMHBrRTJTTVRkcl8xdkVkSlluWE1sVmtrUHFIUDVHeFZxZXhuT01sMU55RmtVU2VrV0pHcDlrSHViM2RsLUU2cjFLOVBuaHZBZFM5SXB0X2dtYXNBdjRZb2pwc1ZzOVZITDFnSmdMQlJubVdB?oc=5"
+  },
+  {
+   "id": "7f483c6c4bfa",
+   "title": "｢高齢化した恋リア｣が次々ヒットの異例…NetflixやPrime Videoがリードする､｢日本の地上波｣が見落とした市場",
+   "url": "https://toyokeizai.net/articles/-/965994?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "886c95704a3e",
+   "title": "《日本メディアでは珍しい天皇、皇后両陛下の「素顔写真」》チリ大統領専属カメラマンが捉えた“皇居へ向かう瞬間”や“車内から見た景色”も",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2U4UmxLVkhZVzc5VzVCdklaclRQTWsxOW5fNVJZM3JnU2lha0RjbENsdGRtSGdfRFFXcWk1cURxSExpUS1qNmpwUk80ZjZSdGljX2dwWDBzeE5DQWRMMmtNRlNBWS0wUmdHS2ZiSXlSRWMzVG92TXI4Y3ZoUG9FclhSamZXM2tfYUFoY3hGY1ZxTFU?oc=5"
+  },
+  {
+   "id": "2d0cff47ca1a",
+   "title": "日本人が海外に出ないのは「国の危機」 エクスペディア日本法人トップの有給改革論",
+   "url": "https://www.itmedia.co.jp/business/articles/2611/29/news009.html"
+  },
+  {
+   "id": "d74b76afbcff",
+   "title": "｢お母さんの夢は何？｣に答えられず…｢女の子に学問はいらない｣と高1で進学を諦めた女性が46歳で大学に合格するまで",
+   "url": "https://toyokeizai.net/articles/-/966008?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "a847fdfadba9",
+   "title": "｢嵐｣社長《タレントの政治利用に異議》が｢戦争賛成者｣と批判殺到…実は反戦と縁が深い？ジャニタレの\"意外な背景\"",
+   "url": "https://toyokeizai.net/articles/-/966236?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "a05663812228",
+   "title": "中国の統計から消えた｢4700万人の失業者｣を暴き大反響も､55歳の若さで急逝…｢良心の経済学者｣高善文博士が遺したもの",
+   "url": "https://toyokeizai.net/articles/-/963554?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "f9f7b05d69d7",
+   "title": "人口わずか110人の小さな村が､なぜ｢羨望の高級住宅地｣に？田園調布の隣･尾山台を歩いてわかった\"意外なルーツ\"",
+   "url": "https://toyokeizai.net/articles/-/966088?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "bc3b4a55dd56",
+   "title": "１２月２６日大阪 RIZIN大晦日前に青木真也 T-hawk組でタッグ挑戦 『閉ざされたドアの向こうに新しい何かが待っていて』の巻",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVVlCQm5hUTRrSmtLSU9jalpCSGMwa042aHFHQWQtOEVMWUdQbjVGUjI3X29YZkVGM2NxRDZrczN4THp3bkFaYXZhYlZOSUsx?oc=5"
+  },
+  {
+   "id": "88fe3b28415c",
+   "title": "＜トレンド・着心地＞妥協しない！【しまむらマニア】のこだわり満載♡『冬の新作』",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcUFGbnBmYTJPX2g5aV9OQThrSlR1Z245NVpYbXdPamJVTFZvaS1uUm9IdVZMa0g4QmtIOXVKVkJLMXJQQ3J1QXNVdUxxY3Qxd190MEJySEkzQkh3MFhVcDNvMFJSMy1WeEtnQ0o2UjBZNzduckNWOFlUQ2ltTHRfWE53dkV2eklxTzREWWEwQk4xTWY5aVBtd1VwN1FtQ2JVMWlsNlZmanFvTUFlRXhDM0JUcUZvYUZoa3fSAboBQVVfeXFMTnFBRm5wZmEyT19oOWlfTkE4a0pUdWduOTVaWG13T2piVUxWb2ktblJvSHVWTGtIOEJrSDl1SlZCSzFyUENydUFzVXVMcWN0MXdfdDBCckhJM0JIdzBYVXAzbzBSUjMtVnhLZ0NKNlIwWTc3bnJDVjhZVENpbUx0X1hOd3ZFdnpJcU80RFlhMEJOMU1mOWlQbXdVcDdRbUNiVTFpbDZWZmpxb01BZUV4QzNCVHFGb2FGaGt3?oc=5"
+  },
+  {
+   "id": "08d96e3207ee",
+   "title": "日出郎のプロフィール・画像・写真",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uQW5FU2Fsb0tqMDFVZFYyUUM5RUE3OXliVzNVYmNaWU5wc2V6RmstazVNeExBemM1bjk2Y2VxUktCQWxRVGgwMXZPbw?oc=5"
+  },
+  {
+   "id": "b70479cc32e1",
+   "title": "くにジョブで子ども議会を開催",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVnNuUjl4WTEwVkdoRmNRekl5c0EwUXQxUjFzRWVKTFJkOThjQ0NmSWdyRWYxVVBsSHR3REJub0V3eENGSFNjRGg4akxEcFBRQ2JwcmNidVpLaUdra3ZmbDhlUjZ4MlhTNlVCTTF4TUZmdTdpUWhxd29uNWEteHpSQnAzLS1EV2tjUmpVV1hqaWkxczdqVFZma3lWY1VzS0dXaHZqOERuTWVwVHFGcHloeVMzcnRJX2NtSXRhS1FJZ1FOczVYWjZzbHRORUYyMTMxSDFCaDZKa1gwMkxSSnpiNDdBT2l6aVZzVGJIczR3X0cyTGV3S1F4M3ZMVmh0YW52TEFoVVRyc0dMaHRtSTBacnFtc1I?oc=5"
+  },
+  {
+   "id": "c09896d8da95",
+   "title": "『VOGUE JAPAN』アワードはSixTONES、高橋文哉、戸田恵梨香ら8組が受賞 きょうからインタビュー公開【受賞者一覧】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlc05lUWlHQVRpSExtUkkzX3lTN3d3cTJucEctYi1laEhwZ2hTMnpuR2xrNVotNVlrU3BodXZpcXZSaHl0ZHh0bUhfeUxUQXVyR0VKam5ZUnlIdw?oc=5"
+  }
+ ],
+ "feeds": [
+  {
+   "feed": "wwd",
+   "http": 200,
+   "n": 13
+  },
+  {
+   "feed": "fsnap",
+   "http": 200,
+   "n": 8
+  },
+  {
+   "feed": "g_suit_cos",
+   "http": 200,
+   "n": 12
+  },
+  {
+   "feed": "g_suit_mkt",
+   "http": 200,
+   "n": 36
+  },
+  {
+   "feed": "g_apparel",
+   "http": 200,
+   "n": 85
+  },
+  {
+   "feed": "g_ec",
+   "http": 200,
+   "n": 7
+  },
+  {
+   "feed": "g_ec_platform",
+   "http": 200,
+   "n": 21
+  },
+  {
+   "feed": "g_crm",
+   "http": 200,
+   "n": 11
+  },
+  {
+   "feed": "g_consume",
+   "http": 200,
+   "n": 1
+  },
+  {
+   "feed": "g_post",
+   "http": 200,
+   "n": 0
+  },
+  {
+   "feed": "itm_biz",
+   "http": 200,
+   "n": 1
+  },
+  {
+   "feed": "toyokeizai",
+   "http": 200,
+   "n": 20
+  },
+  {
+   "feed": "nhk_econ",
+   "http": 301,
+   "n": 1
+  },
+  {
+   "feed": "g_macro",
+   "http": 200,
+   "n": 6
+  },
+  {
+   "feed": "g_labor",
+   "http": 200,
+   "n": 61
+  },
+  {
+   "feed": "jpcert",
+   "http": 200,
+   "n": 22
+  },
+  {
+   "feed": "ipa",
+   "http": 200,
+   "n": 1
+  },
+  {
+   "feed": "itm_news",
+   "http": 200,
+   "n": 0
+  },
+  {
+   "feed": "g_sec",
+   "http": 200,
+   "n": 13
+  },
+  {
+   "feed": "g_rule",
+   "http": 200,
+   "n": 4
+  },
+  {
+   "feed": "g_policy",
+   "http": 200,
+   "n": 0
+  }
+ ],
+ "logs": [
+  "取得 234件 → 新着 197件（直近28時間）",
+  "判定の手本：0件",
+  "quota: used=0 budget_this_run=60",
+  "上限：地域0件・レビュー4件・告知等0件・相場コメント0件／大きく報道：消費税減税法案:15本/11媒体／地域・海外で数えなかった記事：なし",
+  "enrich: S・A 9話題 本文ok 5／冒頭のみ 1／なし 3（補完 1・まとめ 0）写真 9 66秒",
+  "summary: S→B「Google Chrome脆弱性修正と1Pass」",
+  "summary: 9話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 1） AI 2回"
+ ]
+}
