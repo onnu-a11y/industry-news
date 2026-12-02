@@ -39,11 +39,11 @@
    }
   },
   "refill": {
-   "tries": 1,
+   "tries": 2,
    "targets": 1,
-   "done": 0,
+   "done": 1,
    "requests": 1,
-   "left": 1
+   "left": 0
   }
  },
  "counts": {
@@ -3185,7 +3185,27 @@
    "theme": "",
    "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "ヨックモックがShopify移行で受注管理の一元化と検索流入増を実現",
+    "when": "記事に記載なし",
+    "me": "自社ECの基盤移行やモールとの受注一元化の参考にする。"
+   },
+   "points": [
+    "フルスクラッチからShopifyへの移行で受注管理をOMSと一元化",
+    "ECサイトとコーポレートサイトの統合により検索順位が向上",
+    "複数配送や三温度帯での出荷など複雑なギフト要件をShopify上で実現",
+    "人気商品の発売時も大量アクセスに耐える安定したインフラを実現"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "Shopify移行の成果",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -12735,6 +12755,9 @@
   "summary: 62話題（失敗 1・数字の不一致で一部削除 6・Sから下げ 0） AI 35回",
   "refill: 要約が欠けた1話題を作り直します（1回目）",
   "enrich: S・A 1話題 本文ok 1／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 1 3秒",
-  "summary: 0話題（失敗 1・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
+  "summary: 0話題（失敗 1・数字の不一致で一部削除 0・Sから下げ 0） AI 1回",
+  "refill: 要約が欠けた1話題を作り直します（2回目）",
+  "enrich: S・A 1話題 本文ok 1／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 1 3秒",
+  "summary: 1話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
