@@ -41,142 +41,22 @@
     "ワークマンのヒット商品": 2
    },
    "market": 1
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 3,
+   "done": 3,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
-  "S": 4,
-  "A": 51,
+  "S": 3,
+  "A": 52,
   "B": 236,
   "C": 69
  },
  "stories": [
-  {
-   "story": "消費税減税法案",
-   "level": "S",
-   "summary": "消費税減税届出特例の課税期間末までの取下げ可否",
-   "why": "税務処理の適正化に直結するため。",
-   "tags": [
-    "制度・法令",
-    "税・価格"
-   ],
-   "company": "",
-   "lanes": [
-    "economy"
-   ],
-   "sources": [
-    "税務研究会",
-    "公明党",
-    "朝日新聞",
-    "BigGo ファイナンス",
-    "Yahoo!ニュース",
-    "TBS NEWS DIG",
-    "山陰中央新報デジタル",
-    "日本農業新聞"
-   ],
-   "latest": "2026-12-05T05:02:48+09:00",
-   "articles": [
-    {
-     "id": "233d0d65da1a",
-     "title": "＜どうなる消費減税＞給付までの資金繰り支援 免税・簡易課税事業者に 農相",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtemhLTEFKR1NxbGhyWmZpN3cwa3NjVTloN0ptRUhQUld4LTJac1NKUng1RE1WS0pNM1lfeWFSOHNXc2EzWmQ2TEpldGF2d3p6R1pQNVpLVQ?oc=5",
-     "source": "日本農業新聞",
-     "published": "2026-12-05T05:02:48+09:00",
-     "level": "A",
-     "src_url": "https://www.agrinews.co.jp/news/index/423595"
-    },
-    {
-     "id": "0d39b9935061",
-     "title": "減税開始前の便乗値上げ対応 参院特別委で財務相",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VOHV3YTNtcUtTR2NsVUFRZGRCQ2VxSU9qa3dQY0lObk9idFlWeXF3X0dNQXJ3bHNndnQtM29lUDM1VlJmNXRUWkhoNzBiaXFla0RwOTMxSk41UEk?oc=5",
-     "source": "山陰中央新報デジタル",
-     "published": "2026-12-05T04:00:00+09:00",
-     "level": "A",
-     "src_url": "https://www.sanin-chuo.co.jp/articles/-/1128710"
-    },
-    {
-     "id": "46494c6275e3",
-     "title": "支援金1人最大10万円、子ども加算4万円 29年度から政府検討 [消費税減税 給付付き税額控除]",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aSTc1R0lubjgtUkV6SHVObTVYTWR1TjBJVWtIa1hGZ1RUOGhoOVBpMktiYnVDYjYycVNGZW95b0xhR2h4ejdlVWJTMTZkb2xoT2tYaVZ1MGtiQTh6ZmoyY3dBcENTS2s?oc=5",
-     "source": "朝日新聞",
-     "published": "2026-12-04T18:14:52+09:00",
-     "level": "A",
-     "src_url": "https://www.asahi.com/articles/ASVD42VPLVD4ULFA019M.html"
-    },
-    {
-     "id": "a15d01d69a18",
-     "title": "消費税減税 届出特例に係る課税期間末までの取下げの可否",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYbVM4LVg2TGxGaHUxVVJJa19KX29ZNUYzRWgyS2xFU0RFVGRkSkNOR2kwLUFZemgzSEdwMnl4MGtRNmN5ZkFsRnA0bFVmaW1aU0Z1eng3ajZxUDh5UWtoM2VmQXhkd0EwaEI0X1NBTzdONU41ay1pVw?oc=5",
-     "source": "税務研究会",
-     "published": "2026-12-04T17:00:00+09:00",
-     "level": "S",
-     "src_url": "https://www.zeiken.co.jp/zeimutusin/article/no3927/TA00039270101.html"
-    },
-    {
-     "id": "ef1a3d3d616a",
-     "title": "1人あたり最大10万円程度で調整 食料品の消費税減税に合わせた支援金制度 2029年度以降…年収480万円程度まで 子ども1人4万円程度加算",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90MXFkM3lDRTRXTWo2U1dRM2tuQlJXaEJyejZsTDdaRHVrRUc1dURUY040WUN5T1lJZXNfdGQzRmFEelJ4dzA2YXpwZHctcmJ0azU1RThnRQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-04T16:07:00+09:00",
-     "level": "A"
-    },
-    {
-     "id": "d093b51b8349",
-     "title": "食料品の消費税減税めぐり 外食産業の「割引クーポン」を補助へ 便乗値上げの相談窓口設置も",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5abjdxMVdtQU9iYUs4cExydFE5eHJYaGE2b1ZWaG1zckEtUnZVWFRWUS1HaE1yYXpYVUNrSElxeWhycFR6d3lFNTBCWmQ5Y1RUeGZTVTZObw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-04T13:32:38+09:00",
-     "level": "A"
-    },
-    {
-     "id": "06928d8632b5",
-     "title": "中低所得者支援 最大10万円で調整",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmbDYxTlFSbVEtRk9KMEZtTEo4ZlRDUlZVd2p4NVYza0Z5Y2EyaURyZ2I0SXZKVHV3S3dRZmdtZGplbUdXMS1NMFo1Y3c1MGY2?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-04T12:46:37+09:00",
-     "level": "A"
-    },
-    {
-     "id": "997df6b707aa",
-     "title": "【独自】1人あたり最大10万円程度で調整 食料品の消費税減税に合わせた中低所得者への支援金制度 2029年度以降…所得上限480万円程度 子ども1人4万円加算（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBleWlFdUxEdkpORjViTGxzNTlxWHRHUmJaNjMtdVdrQjFzV2syUzVNSXpFUUxud0RnWWxscUNaN1VZeTU4U19YanJFZm5zc1EwXzgwMmlaSGVUcHdRb1NaSy1DU3R2V2Qzb0g3TkdYMGVMXzVUZ0cwaVZxd0g0MGs?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-04T11:38:21+09:00",
-     "level": "A"
-    },
-    {
-     "id": "9827532249c1",
-     "title": "外食支援に数百億円、政府が補正予算計上へ 減税の「税率差」緩和狙い",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42QXVLVkR6a0pIUXk2dVZJRWJoaDY5M3pSbEFxMlVxQkJEMWFlZ1FEX1BqSmtzWV9tMHV5MF9qMGV1enkycTQ2Und3Uk1yc2V5MjdBNjhmZTc1b05Pc05UbjJ1Sk9DaUY1S3FMMGphTFlkUlRw?oc=5",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-04T10:05:00+09:00",
-     "level": "A"
-    },
-    {
-     "id": "8db6791b15c1",
-     "title": "消費減税に伴う外食支援に数百億円検討 政府、補正予算に計上へ [消費税減税 給付付き税額控除]",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0a3lOUTFwZVg3NGxsdzBERFczSGlOTWdxSkQ1VnNXVkFXcWRZRWx5N3h5R3pnX3pNSUZYSlQ2aU1ZLUFNNmRwWUcydEZmdWN4b0hyLUpuZ0xxZDUyMjMyREV4V3VXSGM?oc=5",
-     "source": "朝日新聞",
-     "published": "2026-12-04T09:44:00+09:00",
-     "level": "A"
-    },
-    {
-     "id": "1699cdcedfce",
-     "title": "消費減税 具体的設計を法案に示せ／支援金対象外、別の対策必要",
-     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQTmN6UFRYVGpCMDhnYzI4cktSZWhzbFlLVU15RkFsenVpOUE0UHk2LVlUWGx2WU5SQUxZVy1BWWkzeXV6cXhwZ1pENVZqVGdyOUlQWUtMQ0JIUWxvUmV2V0tnamdMVmtXMGY5eGV5VjhHNWZVMjFSekRhMkVQa0JxT1pzRmdXYkp0OXlibGgyakFuU0tPZDMtRTNNNXpBZlJqQU02anU4VWgyUkx2UXRDMmwzeHNLQmdjY3NxY3FsTHlpamlXQU5fQU9iMWdVcW1Md3lRY2xRNTdRaXpJY1hGYnBkcEREUlJHTnE0N1Y1UXYwNXFEbE5RcjZid0hVQ3g2UE9kcjVNZDFocWszMVFDNE9FbGZQemZmOWIyOVlmeXppWW43Qk9Wb2l0aVVxUUpGZlc3QVF6b2R6bG9iUHFqWG9Ba1BVVm8zMWVLTlBPUW9ubDI2bmdGalJCVG9qcUIySEtmTXVOanE0TWhoX3hVZloycEFDMUNO?oc=5",
-     "source": "公明党",
-     "published": "2026-12-04T07:10:41+09:00",
-     "level": "A"
-    }
-   ],
-   "key": "2026-12-05:消費税減税法案",
-   "first_seen": "2026-11-28",
-   "theme": "消費税減税法案",
-   "big": 33,
-   "image": "https://www.agrinews.co.jp/media/2026/12/04/20261204_jzvzyic6bjzckafm6lme.jpg",
-   "body": "ok",
-   "questions": [],
-   "todo": false
-  },
   {
    "story": "イード情報流出",
    "level": "S",
@@ -340,6 +220,155 @@
    "questions": [
     "いつから適用？"
    ],
+   "todo": false
+  },
+  {
+   "story": "消費税減税法案",
+   "level": "A",
+   "summary": "消費税減税届出特例の課税期間末までの取下げ可否",
+   "why": "税務処理の適正化に直結するため。",
+   "tags": [
+    "制度・法令",
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "税務研究会",
+    "公明党",
+    "朝日新聞",
+    "BigGo ファイナンス",
+    "Yahoo!ニュース",
+    "TBS NEWS DIG",
+    "山陰中央新報デジタル",
+    "日本農業新聞"
+   ],
+   "latest": "2026-12-05T05:02:48+09:00",
+   "articles": [
+    {
+     "id": "233d0d65da1a",
+     "title": "＜どうなる消費減税＞給付までの資金繰り支援 免税・簡易課税事業者に 農相",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtemhLTEFKR1NxbGhyWmZpN3cwa3NjVTloN0ptRUhQUld4LTJac1NKUng1RE1WS0pNM1lfeWFSOHNXc2EzWmQ2TEpldGF2d3p6R1pQNVpLVQ?oc=5",
+     "source": "日本農業新聞",
+     "published": "2026-12-05T05:02:48+09:00",
+     "level": "A",
+     "src_url": "https://www.agrinews.co.jp/news/index/423595"
+    },
+    {
+     "id": "0d39b9935061",
+     "title": "減税開始前の便乗値上げ対応 参院特別委で財務相",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VOHV3YTNtcUtTR2NsVUFRZGRCQ2VxSU9qa3dQY0lObk9idFlWeXF3X0dNQXJ3bHNndnQtM29lUDM1VlJmNXRUWkhoNzBiaXFla0RwOTMxSk41UEk?oc=5",
+     "source": "山陰中央新報デジタル",
+     "published": "2026-12-05T04:00:00+09:00",
+     "level": "A",
+     "src_url": "https://www.sanin-chuo.co.jp/articles/-/1128710"
+    },
+    {
+     "id": "46494c6275e3",
+     "title": "支援金1人最大10万円、子ども加算4万円 29年度から政府検討 [消費税減税 給付付き税額控除]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aSTc1R0lubjgtUkV6SHVObTVYTWR1TjBJVWtIa1hGZ1RUOGhoOVBpMktiYnVDYjYycVNGZW95b0xhR2h4ejdlVWJTMTZkb2xoT2tYaVZ1MGtiQTh6ZmoyY3dBcENTS2s?oc=5",
+     "source": "朝日新聞",
+     "published": "2026-12-04T18:14:52+09:00",
+     "level": "A",
+     "src_url": "https://www.asahi.com/articles/ASVD42VPLVD4ULFA019M.html"
+    },
+    {
+     "id": "a15d01d69a18",
+     "title": "消費税減税 届出特例に係る課税期間末までの取下げの可否",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYbVM4LVg2TGxGaHUxVVJJa19KX29ZNUYzRWgyS2xFU0RFVGRkSkNOR2kwLUFZemgzSEdwMnl4MGtRNmN5ZkFsRnA0bFVmaW1aU0Z1eng3ajZxUDh5UWtoM2VmQXhkd0EwaEI0X1NBTzdONU41ay1pVw?oc=5",
+     "source": "税務研究会",
+     "published": "2026-12-04T17:00:00+09:00",
+     "level": "S",
+     "src_url": "https://www.zeiken.co.jp/zeimutusin/article/no3927/TA00039270101.html"
+    },
+    {
+     "id": "ef1a3d3d616a",
+     "title": "1人あたり最大10万円程度で調整 食料品の消費税減税に合わせた支援金制度 2029年度以降…年収480万円程度まで 子ども1人4万円程度加算",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90MXFkM3lDRTRXTWo2U1dRM2tuQlJXaEJyejZsTDdaRHVrRUc1dURUY040WUN5T1lJZXNfdGQzRmFEelJ4dzA2YXpwZHctcmJ0azU1RThnRQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-04T16:07:00+09:00",
+     "level": "A"
+    },
+    {
+     "id": "d093b51b8349",
+     "title": "食料品の消費税減税めぐり 外食産業の「割引クーポン」を補助へ 便乗値上げの相談窓口設置も",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5abjdxMVdtQU9iYUs4cExydFE5eHJYaGE2b1ZWaG1zckEtUnZVWFRWUS1HaE1yYXpYVUNrSElxeWhycFR6d3lFNTBCWmQ5Y1RUeGZTVTZObw?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-04T13:32:38+09:00",
+     "level": "A"
+    },
+    {
+     "id": "06928d8632b5",
+     "title": "中低所得者支援 最大10万円で調整",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmbDYxTlFSbVEtRk9KMEZtTEo4ZlRDUlZVd2p4NVYza0Z5Y2EyaURyZ2I0SXZKVHV3S3dRZmdtZGplbUdXMS1NMFo1Y3c1MGY2?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-04T12:46:37+09:00",
+     "level": "A"
+    },
+    {
+     "id": "997df6b707aa",
+     "title": "【独自】1人あたり最大10万円程度で調整 食料品の消費税減税に合わせた中低所得者への支援金制度 2029年度以降…所得上限480万円程度 子ども1人4万円加算（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBleWlFdUxEdkpORjViTGxzNTlxWHRHUmJaNjMtdVdrQjFzV2syUzVNSXpFUUxud0RnWWxscUNaN1VZeTU4U19YanJFZm5zc1EwXzgwMmlaSGVUcHdRb1NaSy1DU3R2V2Qzb0g3TkdYMGVMXzVUZ0cwaVZxd0g0MGs?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-04T11:38:21+09:00",
+     "level": "A"
+    },
+    {
+     "id": "9827532249c1",
+     "title": "外食支援に数百億円、政府が補正予算計上へ 減税の「税率差」緩和狙い",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42QXVLVkR6a0pIUXk2dVZJRWJoaDY5M3pSbEFxMlVxQkJEMWFlZ1FEX1BqSmtzWV9tMHV5MF9qMGV1enkycTQ2Und3Uk1yc2V5MjdBNjhmZTc1b05Pc05UbjJ1Sk9DaUY1S3FMMGphTFlkUlRw?oc=5",
+     "source": "BigGo ファイナンス",
+     "published": "2026-12-04T10:05:00+09:00",
+     "level": "A"
+    },
+    {
+     "id": "8db6791b15c1",
+     "title": "消費減税に伴う外食支援に数百億円検討 政府、補正予算に計上へ [消費税減税 給付付き税額控除]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0a3lOUTFwZVg3NGxsdzBERFczSGlOTWdxSkQ1VnNXVkFXcWRZRWx5N3h5R3pnX3pNSUZYSlQ2aU1ZLUFNNmRwWUcydEZmdWN4b0hyLUpuZ0xxZDUyMjMyREV4V3VXSGM?oc=5",
+     "source": "朝日新聞",
+     "published": "2026-12-04T09:44:00+09:00",
+     "level": "A"
+    },
+    {
+     "id": "1699cdcedfce",
+     "title": "消費減税 具体的設計を法案に示せ／支援金対象外、別の対策必要",
+     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQTmN6UFRYVGpCMDhnYzI4cktSZWhzbFlLVU15RkFsenVpOUE0UHk2LVlUWGx2WU5SQUxZVy1BWWkzeXV6cXhwZ1pENVZqVGdyOUlQWUtMQ0JIUWxvUmV2V0tnamdMVmtXMGY5eGV5VjhHNWZVMjFSekRhMkVQa0JxT1pzRmdXYkp0OXlibGgyakFuU0tPZDMtRTNNNXpBZlJqQU02anU4VWgyUkx2UXRDMmwzeHNLQmdjY3NxY3FsTHlpamlXQU5fQU9iMWdVcW1Md3lRY2xRNTdRaXpJY1hGYnBkcEREUlJHTnE0N1Y1UXYwNXFEbE5RcjZid0hVQ3g2UE9kcjVNZDFocWszMVFDNE9FbGZQemZmOWIyOVlmeXppWW43Qk9Wb2l0aVVxUUpGZlc3QVF6b2R6bG9iUHFqWG9Ba1BVVm8zMWVLTlBPUW9ubDI2bmdGalJCVG9qcUIySEtmTXVOanE0TWhoX3hVZloycEFDMUNO?oc=5",
+     "source": "公明党",
+     "published": "2026-12-04T07:10:41+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-05:消費税減税法案",
+   "first_seen": "2026-11-28",
+   "theme": "消費税減税法案",
+   "big": 33,
+   "image": "https://www.agrinews.co.jp/media/2026/12/04/20261204_jzvzyic6bjzckafm6lme.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "食料品消費税減税と中低所得者向け支援金の検討",
+    "when": "27年4月から、29年度以降本格導入",
+    "me": "価格設定やクーポン施策の見直しが必要になる。"
+   },
+   "points": [
+    "政府は来春の消費減税に合わせ支援金を検討",
+    "27〜28年度は先行導入、29年度以降に本格化",
+    "子育て世帯への子ども加算や外食の割引クーポン補助などを検討"
+   ],
+   "diagram": {
+    "type": "change",
+    "title": "支援金の支給額変更",
+    "rows": [
+     {
+      "label": "時期別支給額",
+      "before": "先行導入時（1人2.5万円程度）",
+      "after": "29年度以降（最大10万円程度）"
+     }
+    ]
+   },
+   "level_orig": "S",
+   "questions": [],
    "todo": false
   },
   {
@@ -1994,7 +2023,23 @@
    "theme": "",
    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003727/10013812/2048",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "メルカリがスマホマイナカード本人確認を導入",
+    "when": "記事に記載なし",
+    "me": "ECサイトのセキュリティ強化の参考に動向を注視する。"
+   },
+   "points": [
+    "メルカリがWeb版にDC APIを日本初導入",
+    "スマホのマイナカードで手軽に本人確認が可能",
+    "アカウント復旧時のパスキー乗っ取りを防ぐ"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -2029,6 +2074,20 @@
    "theme": "",
    "image": "https://iotnews.jp/wp-content/uploads/605fc2af59f6bb3dfeb11afc28a18f38.jpg",
    "body": "ok",
+   "quick": {
+    "what": "ZOZOTOWNが商品選び支援の生成AI機能を導入",
+    "when": "2026年12月2日から",
+    "me": "自社ECサイトにおける接客AI導入のベンチマークとする。"
+   },
+   "points": [
+    "商品ページから対話形式でAIに相談が可能",
+    "素材やサイズ、レビュー要約、コーデを提案",
+    "会話履歴の保存やパーソナライズ機能を搭載"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
    "questions": [],
    "todo": false
   },
@@ -12210,6 +12269,10 @@
   "summary 10: 読めない応答 on gemini-3.5-flash-lite",
   "summary 10: 読めない応答 on gemini-3.1-flash-lite",
   "summary 10: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 52話題（失敗 3・数字の不一致で一部削除 2・Sから下げ 0） AI 37回"
+  "summary: 52話題（失敗 3・数字の不一致で一部削除 2・Sから下げ 0） AI 37回",
+  "refill: 要約が欠けた3話題を作り直します（1回目）",
+  "enrich: S・A 3話題 本文ok 3／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 3 35秒",
+  "summary: S→A「消費税減税法案」",
+  "summary: 3話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 1） AI 1回"
  ]
 }
