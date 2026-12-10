@@ -37,6 +37,13 @@
    "not_counted": {
     "消費税減税法案": 2
    }
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 1,
+   "done": 0,
+   "requests": 1,
+   "left": 1
   }
  },
  "counts": {
@@ -13255,6 +13262,9 @@
   "summary 7: 読めない応答 on gemini-3.5-flash-lite",
   "summary 7: 読めない応答 on gemini-3.1-flash-lite",
   "summary 7: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 58話題（失敗 1・数字の不一致で一部削除 3・Sから下げ 3） AI 25回"
+  "summary: 58話題（失敗 1・数字の不一致で一部削除 3・Sから下げ 3） AI 25回",
+  "refill: 要約が欠けた1話題を作り直します（1回目）",
+  "enrich: S・A 1話題 本文ok 1／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 1 3秒",
+  "summary: 0話題（失敗 1・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
