@@ -38,6 +38,13 @@
     "消費税減税法案": 3
    },
    "market": 1
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 3,
+   "done": 3,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
@@ -233,7 +240,18 @@
    "theme": "楽天証券の情報漏えい",
    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90483/20261211de90483_E0000268417_1_l.jpg",
    "body": "partial",
-   "questions": [],
+   "quick": {
+    "what": "楽天証券で不正アクセスによる大量の情報漏えいが発生",
+    "when": "記事に記載なし",
+    "me": "自社ECの顧客情報管理とセキュリティ体制を見直す"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -311,7 +329,18 @@
    "key": "2026-12-13:23a346a3ba7e",
    "theme": "",
    "body": "none",
-   "questions": [],
+   "quick": {
+    "what": "AOKIが服装白書を発表し、働く女性の意識を公開",
+    "when": "記事に記載なし",
+    "me": "レディーススーツや女性向け販促の訴求を検証する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -549,14 +578,25 @@
    "key": "2026-12-13:c723188c2174",
    "theme": "サントリーシステム障害",
    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90540/20261212de90540_E0000268664_1_l.jpg",
-   "body": "ok",
+   "body": "partial",
    "refill": {
     "source": "newsdig.tbs.co.jp",
     "title": "サントリーにサイバー攻撃 システム障害で酒類や食品の出荷停止 忘年会シーズン直撃…代替システム構築であす再開へ 個人情報漏えいも調査",
     "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3151977?display=1",
     "sim": 0.72
    },
-   "questions": [],
+   "quick": {
+    "what": "サイバー攻撃を受けたサントリーが代替システムで出荷再開",
+    "when": "記事に記載なし",
+    "me": "自社ECや物流システムのセキュリティ対策を確認する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -6863,6 +6903,9 @@
   "summary 1: 読めない応答 on gemini-3.5-flash-lite",
   "summary 1: 読めない応答 on gemini-3.1-flash-lite",
   "summary 1: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 11話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 0） AI 10回"
+  "summary: 11話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 0） AI 10回",
+  "refill: 要約が欠けた3話題を作り直します（1回目）",
+  "enrich: S・A 3話題 本文ok 0／冒頭のみ 2／なし 1（補完 1・まとめ 0）写真 2 30秒",
+  "summary: 3話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
