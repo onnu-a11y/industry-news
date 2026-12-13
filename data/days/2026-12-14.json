@@ -39,6 +39,13 @@
     "消費税減税法案": 2,
     "不正アクセス全般": 4
    }
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 4,
+   "done": 1,
+   "requests": 8,
+   "left": 3
   }
  },
  "counts": {
@@ -825,7 +832,18 @@
    "theme": "",
    "image": "https://news.walkerplus.com/article/1342742/16715654_615.jpg",
    "body": "partial",
-   "questions": [],
+   "quick": {
+    "what": "AOKIがスヌーピーデザインのリカバリーウェア春夏新作を発売",
+    "when": "記事に記載なし",
+    "me": "競合のキャラクターコラボ施策を参考に、自社の販促企画を検討する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -6242,6 +6260,13 @@
   "summary 4: 読めない応答 on gemini-3.5-flash-lite",
   "summary 4: 読めない応答 on gemini-3.1-flash-lite",
   "summary 4: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 19話題（失敗 4・数字の不一致で一部削除 0・Sから下げ 0） AI 18回"
+  "summary: 19話題（失敗 4・数字の不一致で一部削除 0・Sから下げ 0） AI 18回",
+  "refill: 要約が欠けた4話題を作り直します（1回目）",
+  "enrich: S・A 4話題 本文ok 2／冒頭のみ 2／なし 0（補完 0・まとめ 0）写真 4 19秒",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.1-flash-lite",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.5-flash-lite",
+  "summary: 1話題（失敗 3・数字の不一致で一部削除 0・Sから下げ 0） AI 8回"
  ]
 }
