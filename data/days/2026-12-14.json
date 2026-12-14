@@ -41,11 +41,11 @@
    }
   },
   "refill": {
-   "tries": 1,
-   "targets": 4,
-   "done": 1,
-   "requests": 8,
-   "left": 3
+   "tries": 2,
+   "targets": 3,
+   "done": 3,
+   "requests": 3,
+   "left": 0
   }
  },
  "counts": {
@@ -617,7 +617,29 @@
    "big": 9,
    "image": "https://cybersecurity-jp.com/wp-content/uploads/2026/12/img_120741.png",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "Notionの委託先で不正アクセス、国内企業に影響",
+    "when": "記事に記載なし",
+    "me": "社内で使う生成AIの入力ルールや委託先を確認する。"
+   },
+   "points": [
+    "Notionの委託先米Fireworks AIへの不正アクセスが発生",
+    "Notion AIのチャット記録が流出したおそれがある",
+    "国内上場企業約20社に影響が波及し公表が相次ぐ",
+    "キリンなどで従業員や採用応募者の情報が含まれていた",
+    "パスワードやAPIキーなどの認証情報の更新を要請"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "社内AIの確認項目",
+    "impact": [
+     "EC基盤",
+     "メルマガ"
+    ]
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -652,6 +674,26 @@
    "big": 9,
    "image": "https://cybersecurity-jp.com/wp-content/uploads/2026/12/img_120760.png",
    "body": "ok",
+   "quick": {
+    "what": "SU-PAYの顧客管理システムで不正アクセスと情報流出",
+    "when": "12月7日検知、12月11日公表",
+    "me": "自社の顧客データの保管場所や閲覧権限を見直す。"
+   },
+   "points": [
+    "電子マネーサービス顧客管理システムへ不正アクセス",
+    "約1万300名の個人情報が外部に流出",
+    "メールアドレス、氏名、マイナンバーカード表面等が含まれる",
+    "クレジットカード番号や銀行口座の漏洩は確認なし",
+    "アクセス遮断と修正適用、対象者への連絡を実施"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "顧客データ管理の対策",
+    "impact": [
+     "EC基盤",
+     "価格設定"
+    ]
+   },
    "questions": [],
    "todo": false
   },
@@ -1290,7 +1332,18 @@
    "theme": "",
    "image": "https://chemicaldaily.com/pb5001h/wp-content/uploads/2026/05/denshiban_ogp2605.jpg",
    "body": "partial",
-   "questions": [],
+   "quick": {
+    "what": "賃上げの好循環に向けた中小企業支援の必要性",
+    "when": "2026年12月14日",
+    "me": "記事に記載なし"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
    "todo": false
   },
   {
@@ -6267,6 +6320,11 @@
   "summary 0: 読めない応答 on gemini-3.1-flash-lite",
   "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 0: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 1話題（失敗 3・数字の不一致で一部削除 0・Sから下げ 0） AI 8回"
+  "summary: 1話題（失敗 3・数字の不一致で一部削除 0・Sから下げ 0） AI 8回",
+  "refill: 要約が欠けた3話題を作り直します（2回目）",
+  "enrich: S・A 3話題 本文ok 2／冒頭のみ 1／なし 0（補完 0・まとめ 0）写真 3 13秒",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.1-flash-lite",
+  "summary: 3話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 3回"
  ]
 }
