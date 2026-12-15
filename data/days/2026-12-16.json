@@ -35,6 +35,13 @@
     "不正アクセス全般:10本/9媒体"
    ],
    "not_counted": {}
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 3,
+   "done": 3,
+   "requests": 3,
+   "left": 0
   }
  },
  "counts": {
@@ -528,6 +535,24 @@
     "url": "https://rocket-boys.co.jp/security-measures-lab/meitetsu-kanko-cyberattack-data-breach-4000000-20261215/",
     "sim": 0.54
    },
+   "quick": {
+    "what": "名鉄観光サービスのWeb予約システムに不正アクセス、最大約400万件の情報流出の恐れ",
+    "when": "2026年12月10日〜12月15日",
+    "me": "自社ECでの個人情報管理やセキュリティ体制の再点検を行う。"
+   },
+   "points": [
+    "最大約400万件のデータが調査対象で、氏名や住所、パスポート番号などが含まれる",
+    "12月10日の不正アクセス発生後、Webサイトの予約・変更サービスを停止してネットワークを遮断",
+    "予約済みの旅行の変更やキャンセルは電話で個別に対応している",
+    "10月にも別のメール配信システム経由で約13万人の情報漏洩の可能性を公表していた"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "情報漏洩への対応",
+    "impact": [
+     "EC基盤"
+    ]
+   },
    "questions": [],
    "todo": false
   },
@@ -568,7 +593,26 @@
     "url": "https://finance.biggo.jp/news/a7ae5627-bf72-4e3e-91f4-9cb0b63a874a",
     "sim": 0.78
    },
-   "questions": [],
+   "quick": {
+    "what": "ラコステのオンラインストアで不正アクセス、約2万6000人分の個人情報が流出",
+    "when": "記事に記載なし",
+    "me": "アパレルECにおける過去の購買データや決済情報の保管期間・管理体制を確認する。"
+   },
+   "points": [
+    "商品を購入した顧客約2万6000人分の個人情報が外部に流出した",
+    "流出した決済情報はカードのブランド、番号下4桁、名義人名などで、全桁や有効期限は含まれない",
+    "委託先を含むデータ管理が十分でなく、長期間情報が残存していたと説明している"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "アパレルの情報流出",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -2015,7 +2059,18 @@
    "theme": "",
    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92067/20261215de92067_E0000277980_1_l.jpg",
    "body": "partial",
-   "questions": [],
+   "quick": {
+    "what": "自民党の議員連盟が来年度予算案に向けて成長投資の抜本的な拡充を要望",
+    "when": "記事に記載なし",
+    "me": "政府の経済政策や予算案の動向を把握する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -9836,6 +9891,11 @@
   "summary 7: 読めない応答 on gemini-3.1-flash-lite",
   "summary 7: 読めない応答 on gemini-3.5-flash-lite",
   "summary 7: HTTPError 503 on gemini-3.5-flash-lite",
-  "summary: 38話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 0） AI 46回"
+  "summary: 38話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 0） AI 46回",
+  "refill: 要約が欠けた3話題を作り直します（1回目）",
+  "enrich: S・A 3話題 本文ok 2／冒頭のみ 1／なし 0（補完 2・まとめ 0）写真 3 28秒",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.1-flash-lite",
+  "summary: 3話題（失敗 0・数字の不一致で一部削除 1・Sから下げ 0） AI 3回"
  ]
 }
