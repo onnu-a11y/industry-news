@@ -40,6 +40,13 @@
     "不正アクセス全般": 1
    },
    "market": 1
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 5,
+   "done": 5,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
@@ -161,7 +168,30 @@
    "big": 26,
    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "食料品消費税率の引き下げや生活保護費・中小企業減税への影響",
+    "when": "2026-12-14から2028年頃まで",
+    "me": "記事に記載なし"
+   },
+   "points": [
+    "来年4月から2年間、食料品の消費税率を8%から1%に引き下げる法律が成立",
+    "厚生労働省は生活保護費の生活扶助基準額に減税の影響を反映させる方針",
+    "ドラッグストアでは約1万点のポップ貼り替えやレジシステムの改修が必要に"
+   ],
+   "diagram": {
+    "type": "change",
+    "title": "食料品消費税率の変更",
+    "rows": [
+     {
+      "label": "食料品消費税率",
+      "before": "8%",
+      "after": "1%"
+     }
+    ]
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
    "todo": false
   },
   {
@@ -272,7 +302,23 @@
    "theme": "",
    "image": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "Movable TypeのOSコマンドインジェクション脆弱性注意喚起",
+    "when": "2026-12-01公開、2026-12-10更新",
+    "me": "記事に記載なし"
+   },
+   "points": [
+    "Movable TypeにおけるOSコマンドインジェクションの脆弱性が確認された",
+    "悪用された場合、遠隔の第三者が任意のOSコマンドを実行する可能性がある",
+    "シックス・アパート社は修正済みバージョンへのアップデートや回避策を推奨している"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
    "todo": false
   },
   {
@@ -2156,7 +2202,23 @@
    "theme": "",
    "image": "https://biz.chosun.com/resizer/v2/AOUGTJ5FPVD5PHVK52FDZVVKPU.png?auth=09195b450e8d9e64990f8172459b47799adca5bf677d747c1a210ee3ff6c15f8&width=572&height=300&smart=true",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "スマイルゲートで外部者による不正アクセスにより個人情報流出が発生",
+    "when": "2026-12-13確認、12-16発表",
+    "me": "記事に記載なし"
+   },
+   "points": [
+    "外部者による内部システムへの不正アクセスを確認",
+    "メールアドレスや会員番号など6953件の個人情報が流出",
+    "決済情報や住民登録番号などの流出は含まれていない"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
    "todo": false
   },
   {
@@ -2252,7 +2314,40 @@
    "theme": "",
    "image": "https://cdn.gyumesy.com/articles/ttwpa9/ogp.png",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "松屋がau PAY決済を対象とした最大20%Ponta還元キャンペーンを開催",
+    "when": "2026年12月18日から2027年1月17日まで",
+    "me": "記事に記載なし"
+   },
+   "points": [
+    "公式アプリでのau PAYネット決済を対象にPontaポイント還元を実施",
+    "決済回数に応じて還元率が1回目最大10%、2回目最大15%、3回目最大20%と上昇",
+    "税込800円以上の事前決済が条件で、店頭の券売機での支払いは対象外"
+   ],
+   "diagram": {
+    "type": "change",
+    "title": "au PAY還元率の変動",
+    "rows": [
+     {
+      "label": "1回目",
+      "before": "記事に記載なし",
+      "after": "最大10%"
+     },
+     {
+      "label": "2回目",
+      "before": "記事に記載なし",
+      "after": "最大15%"
+     },
+     {
+      "label": "3回目",
+      "before": "記事に記載なし",
+      "after": "最大20%"
+     }
+    ]
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
    "todo": false
   },
   {
@@ -2286,7 +2381,23 @@
    "theme": "",
    "image": "https://rocket-boys.co.jp/wp-content/uploads/2026/12/jera-power-plant-task-app-data-breach-395-202612.png",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "JERAの発電所員向けタスク管理アプリへの不正アクセスで個人情報流出",
+    "when": "2026-12-07確認、12-16発表",
+    "me": "記事に記載なし"
+   },
+   "points": [
+    "発電所員向けのタスク管理アプリが不正アクセスを受けた",
+    "社員と取引先関係者の氏名・メールアドレス計395件が外部に流出した",
+    "発電所の運転や電力の安定供給への影響はないとしている"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
    "todo": false
   },
   {
@@ -13171,6 +13282,9 @@
   "summary 7: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 7: 読めない応答 on gemini-3.1-flash-lite",
   "summary 11: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 52話題（失敗 5・数字の不一致で一部削除 1・Sから下げ 0） AI 36回"
+  "summary: 52話題（失敗 5・数字の不一致で一部削除 1・Sから下げ 0） AI 36回",
+  "refill: 要約が欠けた5話題を作り直します（1回目）",
+  "enrich: S・A 5話題 本文ok 5／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 5 16秒",
+  "summary: 5話題（失敗 0・数字の不一致で一部削除 5・Sから下げ 0） AI 1回"
  ]
 }
