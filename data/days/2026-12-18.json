@@ -1,0 +1,4761 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T05:18+09:00",
+ "hours": 28,
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "requests_sent": 9,
+  "failed_batches": 0,
+  "cluster_requests": 1,
+  "enrich": {
+   "mode": "body",
+   "stories": 25,
+   "ok": 14,
+   "partial": 11,
+   "none": 0,
+   "refilled": 0,
+   "image": 25,
+   "merged": 0,
+   "secs": 196,
+   "decode_ok": 0,
+   "decode_ng": 0
+  },
+  "summary": {
+   "requests": 12,
+   "done": 23,
+   "failed": 2,
+   "dropped_fields": 0,
+   "demoted": 3
+  },
+  "final": {
+   "region": 0,
+   "review": 0,
+   "promo": 0,
+   "big": [],
+   "not_counted": {}
+  }
+ },
+ "counts": {
+  "S": 2,
+  "A": 23,
+  "B": 93,
+  "C": 11
+ },
+ "stories": [
+  {
+   "story": "",
+   "level": "S",
+   "summary": "2028年10月より自動車税に新課税方式導入",
+   "why": "社用車や配送車両の維持コストに影響するため。",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T18:12:46+09:00",
+   "articles": [
+    {
+     "id": "6f0afa32d93c",
+     "title": "自動車税 EVやハイブリッド車など対象に新たな課税方式導入へ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93257",
+     "source": "NHK 経済",
+     "published": "2026-12-17T18:12:46+09:00",
+     "level": "S"
+    }
+   ],
+   "key": "2026-12-18:6f0afa32d93c",
+   "theme": "自動車税改正",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93257/20261217de93257_E0000285019_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "自動車税における新たな課税方式の導入決定",
+    "when": "2028年10月から",
+    "me": "記事に記載なし"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "自社への影響は？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "S",
+   "summary": "法人事業税の地方再配分を約52％に引き上げへ",
+   "why": "企業の税負担や地方税制に関わるため。",
+   "tags": [
+    "制度・法令",
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T19:59:00+09:00",
+   "articles": [
+    {
+     "id": "553033395cb4",
+     "title": "東京と地方の税収格差是正 再配分割合を約52％に引き上げへ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+     "source": "NHK 経済",
+     "published": "2026-12-17T19:59:00+09:00",
+     "level": "S"
+    }
+   ],
+   "key": "2026-12-18:553033395cb4",
+   "theme": "法人事業税再配分",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000285021_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "法人事業税の地方再配分割合の引き上げ方針了承",
+    "when": "記事に記載なし",
+    "me": "記事に記載なし"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？",
+    "自社への影響は？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "日銀金融政策",
+   "level": "A",
+   "summary": "日銀金融政策決定会合始まる ことし3回目の利上げか最終判断へ",
+   "why": "金利や為替の変動は購買意欲やコストに影響するため。",
+   "tags": [
+    "為替・金利",
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-18T05:11:15+09:00",
+   "articles": [
+    {
+     "id": "a809e9845380",
+     "title": "日銀 きょう金融政策決定会合2日目 利上げを決定か",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+     "source": "NHK 経済",
+     "published": "2026-12-18T05:11:15+09:00",
+     "level": "A"
+    },
+    {
+     "id": "3f586479dca6",
+     "title": "日銀金融政策決定会合始まる ことし3回目の利上げか最終判断へ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93129",
+     "source": "NHK 経済",
+     "published": "2026-12-17T17:10:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:日銀金融政策",
+   "first_seen": "2026-11-27",
+   "theme": "日銀金融政策決定会合",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93415/20261218de93415_E0000287721_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "日銀が金融政策決定会合2日目を開き、政策金利の引き上げを決定する見通し。",
+    "when": "記事に記載なし",
+    "me": "金利変動に伴う消費動向や調達コストへの影響を注視し、価格設定等に備える。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "IISとASP.NETの脆弱性「NemesIIS」への対応",
+   "why": "自社ECサイトのサーバー基盤に関わる重大な脆弱性のため。",
+   "tags": [
+    "セキュリティ",
+    "障害・規約"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "IPA 重要なセキュリティ情報"
+   ],
+   "latest": "2026-12-17T00:00:00+09:00",
+   "articles": [
+    {
+     "id": "fc12fde11f2b",
+     "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+     "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+     "source": "IPA 重要なセキュリティ情報",
+     "published": "2026-12-17T00:00:00+09:00",
+     "level": "S"
+    }
+   ],
+   "key": "2026-12-18:fc12fde11f2b",
+   "theme": "NemesIIS脆弱性",
+   "image": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "IISとASP.NETの脆弱性に対する再度の注意喚起",
+    "when": "2026年12月17日",
+    "me": "自社ECシステムの脆弱性有無とパッチ適用状況を確認する"
+   },
+   "points": [
+    "IISとASP.NETに関連する脆弱性（CVE-2026-142748、NemesIIS）に関する対応の再周知が実施され",
+    "国内の企業・組織から悪用による被害事案の報告が複数寄せられている",
+    "調査対象サーバのセキュリティ更新プログラム適用状況や、侵害の有無を確認する必要がある",
+    "未適用パッチがある場合は速やかに適用し、インターネット非接続のサーバも調査対象とする"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "ECシステム確認",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "level_orig": "S",
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "ロレアルがアルマーニの株式10％取得で経営参画へ",
+   "why": "アパレル・ラグジュアリー業界の資本提携の動きとして重要。",
+   "tags": [
+    "競合",
+    "決算・業績"
+   ],
+   "company": "ロレアル",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T07:17:00+09:00",
+   "articles": [
+    {
+     "id": "28f5d9e72489",
+     "title": "ロレアルがアルマーニの株式10％取得で合意 約40年の提携から経営参画へ",
+     "url": "https://www.wwdjapan.com/articles/2577417",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T07:17:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:28f5d9e72489",
+   "theme": "",
+   "image": "https://media.wwdjapan.com/wp-content/uploads/2026/12/17071127/armani_OG.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "ロレアルがアルマーニの株式10％を取得し経営参画へ",
+    "when": "2027年第1四半期の早い時期に完了する見通し",
+    "me": "ラグジュアリー市場の動向として把握し、競合のブランド戦略やライセンス展開の参考にす"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "Googleが検索のAIモードをオフにする機能を追加",
+   "why": "検索体験の変化はECサイトのSEOや集客に直結するため。",
+   "tags": [
+    "EC・販促",
+    "セキュリティ"
+   ],
+   "company": "Google",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T07:28:11+09:00",
+   "articles": [
+    {
+     "id": "69095a7d06ee",
+     "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T07:28:11+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:69095a7d06ee",
+   "theme": "Google検索AIモード",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004101/10015005/2048",
+   "body": "ok",
+   "quick": {
+    "what": "Googleが学校や保護者向けに検索のAIモードをオフにする機能を追加",
+    "when": "今後数カ月以内",
+    "me": "子ども向けサービスや検索連動広告への影響を注視する"
+   },
+   "points": [
+    "Googleが学校管理者がAIモード等を省いた検索を選べるようにすると発表",
+    "保護者もファミリーリンクを通じて子どものアカウントに同じ設定を適用可能",
+    "米FTCとの和解に伴う措置で10億ドルの支払いに合意",
+    "COPPA規則違反を巡り13歳未満の子どものアカウント設定が問題視された"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "AIモードオフ機能の影響",
+    "impact": [
+     "競合調査"
+    ]
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "忍者ブログに不正アクセス、パスワード流出",
+   "why": "顧客情報の管理体制を見直す上での注意喚起として重要。",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "忍者ツールズ",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T08:17:01+09:00",
+   "articles": [
+    {
+     "id": "5298ac6296da",
+     "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T08:17:01+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:5298ac6296da",
+   "theme": "不正アクセス全般",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004103/10015012/2048",
+   "body": "ok",
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "タイムズカーで脆弱性放置による情報漏えい",
+   "why": "脆弱性管理の不備が招くリスクとして自社運用の参考になる。",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "タイムズモビリティ",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T10:32:25+09:00",
+   "articles": [
+    {
+     "id": "1f79dd68c23b",
+     "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T10:32:25+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:1f79dd68c23b",
+   "theme": "不正アクセス全般",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004102/10015010/2048",
+   "body": "ok",
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "アルマーニ株15％をロレアルなどが取得",
+   "why": "競合他社の資本提携や経営戦略の把握のため",
+   "tags": [
+    "競合"
+   ],
+   "company": "Giorgio Armani",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T10:56:59+09:00",
+   "articles": [
+    {
+     "id": "bd041495cf86",
+     "title": "アルマーニ株15％をロレアルやエシロールなどが取得 独立性は維持",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/armani-loreal-essilorluxottica/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T10:56:59+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:bd041495cf86",
+   "theme": "",
+   "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/da88e62d-b79c-4de1-9359-6cf5049a7e34.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "アルマーニ財団が株式15％をロレアルなどに売却",
+    "when": "記事に記載なし",
+    "me": "競合の動向として把握し、自社ブランド戦略の参考にする"
+   },
+   "points": [
+    "アルマーニ財団が株式の15％をロレアルなどに売却する",
+    "取得比率はロレアルが10％、相続人が3％、エシロールが2％",
+    "ロレアルは取締役会の議席を1席獲得する",
+    "アイウェアのライセンス契約が延長された"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "アバクロが銀座の旗艦店を2027年1月に閉店",
+   "why": "競合やアパレル市場の動向把握のため",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "Abercrombie & Fitch",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T11:20:00+09:00",
+   "articles": [
+    {
+     "id": "64c68b48624b",
+     "title": "「アバクロ」が銀座の旗艦店を閉店 国内店舗はアウトレット2店に",
+     "url": "https://www.wwdjapan.com/articles/2577483",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T11:20:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:64c68b48624b",
+   "theme": "",
+   "image": "https://media.wwdjapan.com/wp-content/uploads/2026/12/17110631/abercrombie_ginza_close_og.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "アバクロが銀座の旗艦店を2027年1月に閉店",
+    "when": "2027年1月3日",
+    "me": "競合の動向として把握し、EC販売継続の施策を注視する。"
+   },
+   "points": [
+    "アバクロが東京・銀座の旗艦店を2027年1月3日に閉店する",
+    "国内実店舗はアウトレット2店舗のみとなり、今後はECに注力する",
+    "米国の親会社は小型店やオムニチャネル重視へ舵を切り業績が回復している"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "日経平均株価が1700円以上値上がり",
+   "why": "株価の急激な変動は消費マインドに影響するため",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T11:28:00+09:00",
+   "articles": [
+    {
+     "id": "cab7f97abfff",
+     "title": "株価 1700円以上値上がり 半導体関連銘柄に買い注文",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92880",
+     "source": "NHK 経済",
+     "published": "2026-12-17T11:28:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:cab7f97abfff",
+   "theme": "",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92880/20261217de92880_E0000284887_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "東京株式市場で半導体関連銘柄に買い注文が広がり、日経平均株価が1700円以上値上がり。",
+    "when": "記事に記載なし",
+    "me": "株価上昇による富裕層の消費マインドの変化や、アパレル需要への波及効果を確認する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "個人の金融資産が過去最高2522兆円に到達",
+   "why": "消費者の購買余力や市場環境の把握に役立つため",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T12:04:27+09:00",
+   "articles": [
+    {
+     "id": "e007f0c3d9f2",
+     "title": "個人の金融資産 過去最高2522兆円 株式や投資信託等の残高増で",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92928",
+     "source": "NHK 経済",
+     "published": "2026-12-17T12:04:27+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:e007f0c3d9f2",
+   "theme": "",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92928/20261217de92928_E0000283941_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "個人の金融資産が9月末時点で過去最高の2522兆円あまりに到達。",
+    "when": "記事に記載なし",
+    "me": "資産効果による高価格帯スーツやオーダー需要への追い風を見据えた訴求を考える。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "電子契約「ジンジャーサイン」に不正アクセス",
+   "why": "SaaS利用時のセキュリティリスク管理の参考になるため。",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "ジンジャー",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T12:18:42+09:00",
+   "articles": [
+    {
+     "id": "c79be154357a",
+     "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T12:18:42+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:c79be154357a",
+   "theme": "不正アクセス全般",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004125/10015055/2048",
+   "body": "ok",
+   "quick": {
+    "what": "電子契約「ジンジャーサイン」で不正アクセスが発生",
+    "when": "2026年12月13日",
+    "me": "自社で利用する外部サービスのセキュリティ体制や認証設定を確認する。"
+   },
+   "points": [
+    "電子契約サービス「ジンジャーサイン」が不正アクセスを受けた",
+    "5社の契約書PDFが閲覧されたほか、個人情報が漏えいした恐れがある",
+    "画面認証の仕組みが第三者に悪用された",
+    "同社はサービスを一時停止し、設定変更等の対策を実施して再開した"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "セキュリティ影響",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "ピザハットで407万件の顧客データ漏えい",
+   "why": "ECサイト運営におけるセキュリティリスクの教訓として重要。",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "日本ピザハット",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T13:22:34+09:00",
+   "articles": [
+    {
+     "id": "fbac1c4560a6",
+     "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T13:22:34+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:fbac1c4560a6",
+   "theme": "不正アクセス全般",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004131/10015064/2048",
+   "body": "ok",
+   "quick": {
+    "what": "ピザハットのオンライン注文関連で407万件のデータ漏えい",
+    "when": "2026年10月19日（攻撃発生）",
+    "me": "自社ECサイトの決済APIや顧客情報の管理体制を点検する。イミテーションに注意。"
+   },
+   "points": [
+    "国内向けオンライン注文サービスへの不正アクセスで407万件が漏えい",
+    "カード番号の下4桁と有効期限、パスワードのハッシュ値なども含まれる",
+    "決済情報をやり取りするAPIの脆弱性が悪用された",
+    "すでにIP遮断やアクセス制御の設定変更などの対応を実施済み"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "セキュリティ影響",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "今年度の国の税収 初めて90兆円を超える見通し",
+   "why": "景気動向や個人消費の把握に役立つため。",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T13:27:00+09:00",
+   "articles": [
+    {
+     "id": "1c271b206d4c",
+     "title": "今年度の国の税収 初めて90兆円を超える見通し",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92987",
+     "source": "NHK 経済",
+     "published": "2026-12-17T13:27:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:1c271b206d4c",
+   "theme": "",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92987/20261217de92987_E0000284620_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "今年度の国の税収が当初の見込みを上回り、初めて90兆円を超える見通し。",
+    "when": "記事に記載なし",
+    "me": "マクロ経済の動向として把握し、今後の景気や消費税等の動向に留意する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ",
+   "why": "自社ECサイトの基盤に関わる重大な脆弱性のため。",
+   "tags": [
+    "セキュリティ",
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T13:52:50+09:00",
+   "articles": [
+    {
+     "id": "5acc8ead75f9",
+     "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T13:52:50+09:00",
+     "level": "S"
+    }
+   ],
+   "key": "2026-12-18:5acc8ead75f9",
+   "theme": "PHP緊急脆弱性",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004135/10015071/2048",
+   "body": "ok",
+   "quick": {
+    "what": "PHPの「緊急」脆弱性を修正するセキュリティリリース予告",
+    "when": "記事に記載なし",
+    "me": "使用中のPHPバージョンの更新準備を進める"
+   },
+   "points": [
+    "PHP開発プロジェクトが深刻度「緊急」の脆弱性を修正するセキュリティリリースを予告した",
+    "サポート中のすべてのPHPバージョンに影響が及ぶ",
+    "「緊急」と評価された問題は既定でない設定や一般的でない構成を必要とする",
+    "3カ月連続での緊急脆弱性修正となり、ユーザーへ速やかなアップグレードが呼びかけられている"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "PHP脆弱性対応",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "level_orig": "S",
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "NTTドコモが11月の通信障害を陳謝",
+   "why": "ECサイトやアプリの通信基盤に関わるため。",
+   "tags": [
+    "障害・規約"
+   ],
+   "company": "NTTドコモ",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T14:27:00+09:00",
+   "articles": [
+    {
+     "id": "e10a5d4eac78",
+     "title": "NTTドコモ 11月の3度の通信障害を陳謝 原因や再発防止策を説明",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93022",
+     "source": "NHK 経済",
+     "published": "2026-12-17T14:27:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:e10a5d4eac78",
+   "theme": "通信障害",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93022/20261217de93022_E0000003646_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "NTTドコモが11月の通信障害について陳謝し原因等を説明",
+    "when": "記事に記載なし",
+    "me": "自社ECや店舗の通信環境・決済システムへの影響を確認する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "青山商事が新作アウター「着るおひさま」を発売 軽さと暖かさを両立",
+   "why": "直接競合の新商品展開の動向把握のため。",
+   "tags": [
+    "競合",
+    "新商品・サービス"
+   ],
+   "company": "青山商事",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T16:18:15+09:00",
+   "articles": [
+    {
+     "id": "c2777d53f05d",
+     "title": "青山商事が新作アウター「着るおひさま」を発売 軽さと暖かさを両立",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/aoyama-ohisama-2way/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T16:18:15+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:c2777d53f05d",
+   "theme": "",
+   "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/2636a4a6-8ca0-4c85-827f-a0390f141ddb.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "青山商事が新作アウター「着るおひさま」を発売",
+    "when": "記事に記載なし",
+    "me": "直接競合の防寒アウターの訴求方法や価格設定をベンチマークする。"
+   },
+   "points": [
+    "青山商事が蓄熱プリントを活用した新作アウター「着るおひさま」を発売",
+    "「洋服の青山」の主要200店舗と公式オンラインストアで取り扱う",
+    "アウター（5489円）とベスト（4389円）の2モデルをラインナップ",
+    "防風・撥水・ストレッチ機能を備えた2WAY仕様となっている"
+   ],
+   "diagram": {
+    "type": "change",
+    "title": "価格と商品仕様",
+    "rows": [
+     {
+      "label": "アウター",
+      "before": "記事に記載なし",
+      "after": "5489円"
+     },
+     {
+      "label": "ベスト",
+      "before": "記事に記載なし",
+      "after": "4389円"
+     }
+    ]
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "無印良品が酒類市場に参入、270店舗で販売",
+   "why": "異業種による小売市場の動向として参考になるため。",
+   "tags": [
+    "競合"
+   ],
+   "company": "良品計画",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T17:00:00+09:00",
+   "articles": [
+    {
+     "id": "c26e2d5d210e",
+     "title": "「無印良品」が酒類に参入 飲む人にも、飲まない人にも",
+     "url": "https://www.wwdjapan.com/articles/2577663",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T17:00:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:c26e2d5d210e",
+   "theme": "",
+   "image": "https://media.wwdjapan.com/wp-content/uploads/2026/12/17151944/9c293470-4a07-4035-85a6-e7d2276e1f18.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "無印良品が酒類市場へ参入し270店舗で販売を開始",
+    "when": "11月11日",
+    "me": "異業種ブランドのライフスタイル提案や店舗展開の手法を参考にする。"
+   },
+   "points": [
+    "無印良品が酒類市場に参入し、ワインやカクテル、モクテルを発売した",
+    "国内店舗の約4割にあたる270店舗で展開している",
+    "計画の2倍のペースで売れている",
+    "飲む人も飲まない人も一緒に食卓を楽しめる商品を開発した"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "高市首相 東京と地方の税収格差 自民党内の検討状況報告受ける",
+   "why": "税制改正の議論の進展を把握するため。",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T17:18:00+09:00",
+   "articles": [
+    {
+     "id": "35b24481b6e8",
+     "title": "高市首相 東京と地方の税収格差 自民党内の検討状況報告受ける",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93164",
+     "source": "NHK 経済",
+     "published": "2026-12-17T17:18:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:35b24481b6e8",
+   "theme": "令和8年度税制改正大綱",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93164/20261217de93164_E0000284948_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "高市首相が東京と地方の税収格差に関する自民党内の検討状況の報告を受けた",
+    "when": "記事に記載なし",
+    "me": "今後の税制改正の動向が自社ビジネスに与える影響を注視する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる",
+   "why": "自社ECサイトの基盤に関わる重大な脆弱性のため。",
+   "tags": [
+    "セキュリティ",
+    "障害・規約"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T18:23:31+09:00",
+   "articles": [
+    {
+     "id": "1ee5d7526a3a",
+     "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T18:23:31+09:00",
+     "level": "S"
+    }
+   ],
+   "key": "2026-12-18:1ee5d7526a3a",
+   "theme": "PHP緊急脆弱性",
+   "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004148/10015100/2048",
+   "body": "ok",
+   "quick": {
+    "what": "PHPの緊急脆弱性対応に伴う官民サービスの相次ぐ一時停止",
+    "when": "記事に記載なし",
+    "me": "自社サービスのメンテナンス予定や影響を確認する"
+   },
+   "points": [
+    "PHPの脆弱性修正プログラム公開の予告を受け、官民の多くのサービスが一時停止を予定している",
+    "ゲームアプリや保育園アプリ、公的機関のサイトやサービスなどが対象に含まれる",
+    "脆弱性はサポート中の全PHPバージョンに影響する"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "サービス停止影響",
+    "impact": [
+     "EC基盤"
+    ]
+   },
+   "level_orig": "S",
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
+   "why": "税制改正の動向は企業の財務や経済状況に影響するため。",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T18:50:00+09:00",
+   "articles": [
+    {
+     "id": "22fb4d3ced03",
+     "title": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
+     "source": "NHK 経済",
+     "published": "2026-12-17T18:50:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:22fb4d3ced03",
+   "theme": "令和8年度税制改正大綱",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93300/20261217de93300_E0000286330_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "自民税制調査会が法人事業税の地方再配分割合52%引き上げを了承",
+    "when": "18日",
+    "me": "税制改正大綱の決定内容を確認し、自社への影響を把握する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "リテール業界の人材不足と社内トレーナーの活用",
+   "why": "店舗スタッフの育成・定着は接客力向上に直結するため。",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T18:59:00+09:00",
+   "articles": [
+    {
+     "id": "3af9db24a8c3",
+     "title": "店長の負担を減らして、ブランドの接客力を底上げ 社内トレーナーという選択",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/retail-training-team/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T18:59:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:3af9db24a8c3",
+   "theme": "",
+   "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/0264c4ac-8a03-4cee-aca6-64e1590393d7.jpg",
+   "body": "ok",
+   "quick": {
+    "what": "リテール業界の人材不足に対し、社内トレーナーを構築して育成を一貫化する手法の解説。",
+    "when": "記事に記載なし",
+    "me": "店長の教育負担軽減と接客力平準化のため、育成専門チームや兼務型の仕組みを検討する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "impact",
+    "title": "社内トレーナー導入の効果",
+    "impact": [
+     "採用・人件費"
+    ]
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "11月の首都圏新築マンション平均価格が4か月ぶり上昇",
+   "why": "消費者の購買力や景況感の判断材料となるため。",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T20:00:00+09:00",
+   "articles": [
+    {
+     "id": "ebf48c5f5b77",
+     "title": "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93314",
+     "source": "NHK 経済",
+     "published": "2026-12-17T20:00:00+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:ebf48c5f5b77",
+   "theme": "",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93314/20261217de93314_E0000286771_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "11月の首都圏新築マンション平均価格が4か月ぶりに上昇",
+    "when": "記事に記載なし",
+    "me": "首都圏の不動産価格動向を顧客層の購買マインドの参考とする"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "A",
+   "summary": "中国が米中貿易摩擦の「休戦」延長の方針を示す",
+   "why": "為替や原材料調達コストへの影響を注視するため。",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T23:53:13+09:00",
+   "articles": [
+    {
+     "id": "e6bfb13100c7",
+     "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93377",
+     "source": "NHK 経済",
+     "published": "2026-12-17T23:53:13+09:00",
+     "level": "A"
+    }
+   ],
+   "key": "2026-12-18:e6bfb13100c7",
+   "theme": "米中貿易摩擦",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93377/20261217de93377_E0000287678_1_l.jpg",
+   "body": "partial",
+   "quick": {
+    "what": "中国商務省が米中貿易摩擦の休戦延長の方針を示した",
+    "when": "1月10日",
+    "me": "今後の貿易動向やアパレル関連のサプライチェーンへの影響に備える"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [],
+   "todo": false
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "NECが人的資本経営とAI活用について説明",
+   "why": "",
+   "tags": [
+    "人・採用"
+   ],
+   "company": "NEC",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T05:30:00+09:00",
+   "articles": [
+    {
+     "id": "ca33338c5404",
+     "title": "NEC、AIで働き方が“激変” 長田CHROが語る「人的資本経営」の現在地",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news034.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T05:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:ca33338c5404",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "AIへの相談と本人確認の重要性について",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T05:30:00+09:00",
+   "articles": [
+    {
+     "id": "05f23f8a2228",
+     "title": "「部下の本音が分からないからAIに聞こう」 その後の“ある行動”を省くとトラブルが3.4倍に、防ぐには？",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news015.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T05:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:05f23f8a2228",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日本企業がRobloxに参入する理由",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "セガ",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T05:30:00+09:00",
+   "articles": [
+    {
+     "id": "2c9cef0929a0",
+     "title": "セガやカルビー、自治体も参入する「ロブロックス」 いったい何が魅力的なのか？【幹部が語る】",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news013.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T05:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:2c9cef0929a0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Googleが防御特化AI「Gemini Titanium」発表",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "Google",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T06:44:56+09:00",
+   "articles": [
+    {
+     "id": "df0654c32d53",
+     "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T06:44:56+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:df0654c32d53",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Audible日本代表のキャリアと復活劇",
+   "why": "",
+   "tags": [
+    "人・採用"
+   ],
+   "company": "Audible",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T07:00:00+09:00",
+   "articles": [
+    {
+     "id": "1ad46bc623b0",
+     "title": "一度トップを降りて現場へ→再びトップに就任 元NY弁護士のAudible日本代表が語る「挫折からの復活劇」",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news018.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T07:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:1ad46bc623b0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "退職代行利用が増加、組織の課題と対策",
+   "why": "",
+   "tags": [
+    "人・採用"
+   ],
+   "company": "",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T07:00:00+09:00",
+   "articles": [
+    {
+     "id": "9aaa940d89d8",
+     "title": "「薬を飲んで何とかしろ」――退職代行を「200回」使われた企業の実態と、組織が放置する「小さな王さま」",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news012.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T07:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:9aaa940d89d8",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "DeNAのAI活用による業務変革事例",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "DeNA",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T07:00:00+09:00",
+   "articles": [
+    {
+     "id": "914c30e0e513",
+     "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T07:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:914c30e0e513",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "三井不動産が都内に半導体開発施設を開設",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "三井不動産",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T07:00:00+09:00",
+   "articles": [
+    {
+     "id": "a8527e70f2ca",
+     "title": "なぜ、三井不動産は「半導体開発」施設を開くのか 都内の新プロジェクト、その狙いは？",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T07:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:a8527e70f2ca",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "国産インディーゲームが世界販売250万本を突破",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T07:45:00+09:00",
+   "articles": [
+    {
+     "id": "8b190fc7dc5f",
+     "title": "国産ゲームが発売1週間で世界販売250万本を突破…｢酒を飲んで吐く｣という異色の作品が爆売れした理由",
+     "url": "https://toyokeizai.net/articles/-/967747?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T07:45:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:8b190fc7dc5f",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ムーンスターが京都に旗艦店をオープン",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "ムーンスター",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T08:00:00+09:00",
+   "articles": [
+    {
+     "id": "eadef6d46e7b",
+     "title": "「普通の靴ならムーンスター」を目指して ムーンスター京都店出店の背景とブランドの現在地",
+     "url": "https://www.fashionsnap.com/article/moonstar-kyoto/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T08:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:eadef6d46e7b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ARグラス「XREAL AURA」の仕事での活用検証",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "XREAL",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T08:00:00+09:00",
+   "articles": [
+    {
+     "id": "b9e69c077743",
+     "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T08:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:b9e69c077743",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "IHIが航空機エンジン部品試験でルール違反、製造停止",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "IHI",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T08:00:36+09:00",
+   "articles": [
+    {
+     "id": "a7c98d157d29",
+     "title": "IHI 航空機エンジン部品試験で社内ルール違反 一部の製造停止",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92788",
+     "source": "NHK 経済",
+     "published": "2026-12-17T08:00:36+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:a7c98d157d29",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "税理士がAIで業務システムを自作した事例",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T08:10:00+09:00",
+   "articles": [
+    {
+     "id": "a65953278e95",
+     "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T08:10:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:a65953278e95",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "若手の主体性を引き出すための上司の関わり方",
+   "why": "",
+   "tags": [
+    "人・採用"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T08:15:00+09:00",
+   "articles": [
+    {
+     "id": "e06b79d6204c",
+     "title": "若手は\"主体性がない\"の正体…｢この形式でよいですか｣｢進めてよいですか｣と聞く部下を量産する上司に欠けた視点",
+     "url": "https://toyokeizai.net/articles/-/966834?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T08:15:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:e06b79d6204c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "卵の需要期における飼育環境と欧州の動向",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T08:30:00+09:00",
+   "articles": [
+    {
+     "id": "e86791d5ab72",
+     "title": "12月が需要ピーク《卵の\"不都合な真実\"》雄のひなは生まれてすぐ｢処分｣される現実…ケージ飼い採卵鶏の｢高い代償｣",
+     "url": "https://toyokeizai.net/articles/-/967367?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T08:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:e86791d5ab72",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "カシオが2026年のG-SHOCK人気ランキングを発表",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "カシオ計算機",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T08:59:00+09:00",
+   "articles": [
+    {
+     "id": "593f0664e404",
+     "title": "カシオが2026年「G-SHOCK」人気ランキングを発表、1位は5600シリーズ",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/best-selling-gshock/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T08:59:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:593f0664e404",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "パルファム ジバンシイの2027年春コレクション",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "パルファム ジバンシイ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T09:00:00+09:00",
+   "articles": [
+    {
+     "id": "71236b0f441c",
+     "title": "【2027年春コスメ】クチュールの美学に着想を得た「パルファム ジバンシイ」のスプリングコレクション",
+     "url": "https://www.wwdjapan.com/articles/2577282",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T09:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:71236b0f441c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "デジタル世代の判断力を見抜くための4つの問い",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T09:00:00+09:00",
+   "articles": [
+    {
+     "id": "b0b71539759b",
+     "title": "｢若手や子どもはデジタルに詳しい｣は危険な思い込み 年齢や学歴ではわからない｢本当の実力｣を見抜く\"4つの問い\"",
+     "url": "https://toyokeizai.net/articles/-/967046?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T09:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:b0b71539759b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Googleが全二重AIモデル「Gemini Live」を発表",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "Google",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T09:05:30+09:00",
+   "articles": [
+    {
+     "id": "67414583f9d0",
+     "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T09:05:30+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:67414583f9d0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ディプティックが大英博物館の庭園プロジェクトに参加",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "ディプティック",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T09:15:30+09:00",
+   "articles": [
+    {
+     "id": "d9a92f680124",
+     "title": "ディプティックが大英博物館の庭園「センサリー・トレイル」のメインパートナーに",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/diptyque-british-museum/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T09:15:30+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:d9a92f680124",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日本と台湾が技術革新や防災で協力枠組みを設置",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T09:53:00+09:00",
+   "articles": [
+    {
+     "id": "542e0940adbe",
+     "title": "日台の窓口機関が技術革新や防災など協力へ対話枠組みを設置",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92804",
+     "source": "NHK 経済",
+     "published": "2026-12-17T09:53:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:542e0940adbe",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ヴァージル・アブローの回顧展がNYで開幕",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T10:00:00+09:00",
+   "articles": [
+    {
+     "id": "ed4f8490e57a",
+     "title": "ヴァージル・アブローの回顧展「THE CODES」がNYで開幕 アーカイブ約1000点を展示",
+     "url": "https://www.wwdjapan.com/articles/2576506",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T10:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:ed4f8490e57a",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "仕事が予定通りに進まない心理的要因と対策",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T10:00:00+09:00",
+   "articles": [
+    {
+     "id": "11f032c4fa7c",
+     "title": "朝一番にメールをチェックしているのに…いつも仕事が《予定倒れ》に終わってしまう人が知るべき｢根本的な勘違い｣",
+     "url": "https://toyokeizai.net/articles/-/966920?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T10:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:11f032c4fa7c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "花王が汗のベタつきを低減する新技術を構築",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "花王",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T10:20:14+09:00",
+   "articles": [
+    {
+     "id": "95bb12bd8580",
+     "title": "汗のベタつきを低減 花王が撥水性の凹凸塗膜を瞬時に形成する技術を構築",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/kao-ase-tomaku/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T10:20:14+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:95bb12bd8580",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Metaが動画・画像生成AIの新モデルを公開",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "Meta",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T10:20:39+09:00",
+   "articles": [
+    {
+     "id": "3dc66a2e63b6",
+     "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T10:20:39+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:3dc66a2e63b6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "地域別の働く価値観と人材採用・定着戦略",
+   "why": "",
+   "tags": [
+    "人・採用"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T10:30:00+09:00",
+   "articles": [
+    {
+     "id": "fbae12c8683e",
+     "title": "帰属意識が高い鳥取と､プライベート重視な高知！最新データから紐解く地域別の｢人材採用･定着戦略｣",
+     "url": "https://toyokeizai.net/articles/-/962665?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T10:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:fbae12c8683e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Adobeが生成AI機能の一括オフ設定を追加",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "Adobe",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T10:57:52+09:00",
+   "articles": [
+    {
+     "id": "b7377e96fac1",
+     "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T10:57:52+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:b7377e96fac1",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "WWDJAPAN編集部が選ぶベストコスメ紹介",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "9a30e4a71da2",
+     "title": "【2026年下半期 編集部ベストコスメ】“すっぴん見え”に、さようなら。 「ルナソル」のベージュアイパレットで盛る",
+     "url": "https://www.wwdjapan.com/articles/2575932",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:9a30e4a71da2",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "生成AIを悪用した選挙介入の巧妙化とリスク",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "6c2de227dab6",
+     "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない",
+     "url": "https://toyokeizai.net/articles/-/967705?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:6c2de227dab6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ホンダ「ヴェゼル」一部改良で新グレード追加",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ホンダ",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T11:00:00+09:00",
+   "articles": [
+    {
+     "id": "70572968ab4e",
+     "title": "新グレード｢トレイルスポーツ｣追加､｢RS｣にS+シフトを設定…ホンダ｢ヴェゼル｣一部改良でわかるホンダの新戦略",
+     "url": "https://toyokeizai.net/articles/-/967357?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T11:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:70572968ab4e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "オンが未年限定コレクション発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "オン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T11:06:39+09:00",
+   "articles": [
+    {
+     "id": "07a2e1fe12e2",
+     "title": "オンが未年限定コレクション発売 ランニングシューズからライフスタイルアパレルまで",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/on-atmos/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T11:06:39+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:07a2e1fe12e2",
+   "theme": "オンの限定コレクション"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "オサジの2027年春コスメラインナップ紹介",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "OSAJI",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T11:10:30+09:00",
+   "articles": [
+    {
+     "id": "6707d0c8ccca",
+     "title": "【2027年春コスメ】オサジ：スキンケアとメイクアップを融合してうるおいや輝きを宿す",
+     "url": "https://www.fashionsnap.com/article/osaji-2027-spring/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T11:10:30+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:6707d0c8ccca",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日本郵政と日本郵便の合併検討が望ましいとの報道",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "日本郵便",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T11:26:43+09:00",
+   "articles": [
+    {
+     "id": "0caa0b129e10",
+     "title": "おはBiz 12/17 日本郵政・日本郵便“合併検討望ましい”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92811",
+     "source": "NHK 経済",
+     "published": "2026-12-17T11:26:43+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:0caa0b129e10",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "AppleとMicronが米国製メモリで提携拡大",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "Apple",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T11:34:06+09:00",
+   "articles": [
+    {
+     "id": "ec22ff3d6145",
+     "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T11:34:06+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:ec22ff3d6145",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "韓国ブランド「ローロー」が神宮前に日本初常設店",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "RAWROW",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T11:40:58+09:00",
+   "articles": [
+    {
+     "id": "4ec54298400b",
+     "title": "韓国発「ローロー」が日本初の常設店を神宮前にオープン NASAとのコラボコレクションも",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/raw-row-new-store/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T11:40:58+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:4ec54298400b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "せいろと鍋を活用した二段調理のレシピ紹介",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T12:00:00+09:00",
+   "articles": [
+    {
+     "id": "221eaddabea3",
+     "title": "せいろの下の鍋も活用！ ｢蒸しパンとポトフ風スープ｣が一度に作れる､おもてなしにも便利な二段調理",
+     "url": "https://toyokeizai.net/articles/-/966852?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T12:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:221eaddabea3",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ニューバランスがバクラヴァとコラボシューズ発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "New Balance",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T12:19:15+09:00",
+   "articles": [
+    {
+     "id": "5b8e7cadb1a1",
+     "title": "ニューバランスがバクラヴァとコラボ 00年代のスニーカーから着想したオリジナルフォルム",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/new-balance-baklava-collaboration/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T12:19:15+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:5b8e7cadb1a1",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "三井不動産が「おせっかいな大家」を掲げ事業多角化",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "三井不動産",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T12:30:00+09:00",
+   "articles": [
+    {
+     "id": "3f59ea919c58",
+     "title": "三井不動産が「おせっかいな大家」を自認するワケ 植田俊社長が語ったこと",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T12:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:3f59ea919c58",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "オンが2027年未年限定コレクション発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "オン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T13:00:00+09:00",
+   "articles": [
+    {
+     "id": "0558ca89693d",
+     "title": "「オン」が2027年“未年”限定コレクションを発売 羊ロゴを配したシューズやウエアが登場",
+     "url": "https://www.wwdjapan.com/articles/2577100",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T13:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:0558ca89693d",
+   "theme": "オンの限定コレクション"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "インディテックスがLVMHから時価総額トップ奪還",
+   "why": "",
+   "tags": [
+    "決算・業績"
+   ],
+   "company": "インディテックス",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T13:22:50+09:00",
+   "articles": [
+    {
+     "id": "75d9c77b9a19",
+     "title": "「ザラ」擁するインディテックス、LVMHから欧州時価総額トップの座を奪還 約10年ぶり",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/inditex-market-capitalization/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T13:22:50+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:75d9c77b9a19",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ボルトルームとマーモットがコラボ第2弾を発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "Marmot",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T13:25:11+09:00",
+   "articles": [
+    {
+     "id": "9fff8bcd4284",
+     "title": "ボルトルーム × マーモット第2弾 アーカイヴモデルを再解釈したダウンなど全3型",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/vaultroom-marmot-collaboration/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T13:25:11+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:9fff8bcd4284",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "米4州がAI大手に対し安全評価の仕組み構築を提訴",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T13:32:43+09:00",
+   "articles": [
+    {
+     "id": "2178dbda1221",
+     "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T13:32:43+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:2178dbda1221",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "アグがファッションアカデミーと協業",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "アグ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T14:00:00+09:00",
+   "articles": [
+    {
+     "id": "8dbe44247070",
+     "title": "「アグ」がヴォートレイル ファッションアカデミーと協業 学生によるアップサイクル作品28点を発表",
+     "url": "https://www.wwdjapan.com/articles/2577464",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T14:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:8dbe44247070",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "伊藤潤二×サンリオのポップアップ開催",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T14:00:00+09:00",
+   "articles": [
+    {
+     "id": "fafce3c3e0d0",
+     "title": "伊藤潤二×サンリオキャラクターズのポップアップが再び開催 “ギャル富江”などホラーでカワイイアイテム",
+     "url": "https://www.wwdjapan.com/articles/2577542",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T14:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:fafce3c3e0d0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "エクセルが新作リキッドファンデを発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "エクセル",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T15:00:00+09:00",
+   "articles": [
+    {
+     "id": "c06613ee1084",
+     "title": "「エクセル」が水分感とカバー力を両立する新作ファンデを発売 7年かけて開発した独自技術を採用",
+     "url": "https://www.wwdjapan.com/articles/2577578",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T15:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:c06613ee1084",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ヨーク、ザ トウキョウ、プラス フェニックスがコラボ",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ヨーク",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T15:41:57+09:00",
+   "articles": [
+    {
+     "id": "b658c827778c",
+     "title": "ヨーク、ザ トウキョウ、プラス フェニックスがトリプルコラボ アウター2型を発売",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/yoke-the-tokyo-phenix/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T15:41:57+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:b658c827778c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Cisco製品のヒープベースバッファーオーバーフロー脆弱性",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "JPCERT/CC"
+   ],
+   "latest": "2026-12-17T15:50:00+09:00",
+   "articles": [
+    {
+     "id": "6465cf5cb9a7",
+     "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
+     "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+     "source": "JPCERT/CC",
+     "published": "2026-12-17T15:50:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:6465cf5cb9a7",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "VOTISの2026AWコレクション発表",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "VOTIS",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T15:57:19+09:00",
+   "articles": [
+    {
+     "id": "f2dac169d1d4",
+     "title": "VOTIS 2026AW コレクション",
+     "url": "https://www.fashionsnap.com/collection/votis/2026aw/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T15:57:19+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:f2dac169d1d4",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "エテュセが数量限定アイパレットを発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "エテュセ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T16:00:00+09:00",
+   "articles": [
+    {
+     "id": "e7a9f4a871d1",
+     "title": "「エテュセ」が水光ドロップラメきらめく、“涙メイク”アイパレットを発売",
+     "url": "https://www.wwdjapan.com/articles/2577644",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T16:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:e7a9f4a871d1",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "いすゞ自動車がトラック5車種22万台をリコール",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "いすゞ自動車",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T16:15:44+09:00",
+   "articles": [
+    {
+     "id": "7e678203bd5c",
+     "title": "いすゞ自動車 トラック5車種 約22万台 リコール",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93086",
+     "source": "NHK 経済",
+     "published": "2026-12-17T16:15:44+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:7e678203bd5c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "アルペンが新宿に新旗艦店を12月18日オープン",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "アルペン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T16:16:20+09:00",
+   "articles": [
+    {
+     "id": "2f2ca905fe7d",
+     "title": "「アルペン」新たな旗艦店は高感度層にフォーカス ハイロックスコーナーを初導入",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/alpen-tokyo-shinjuku-sanchome/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T16:16:20+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:2f2ca905fe7d",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ヨーグルトや飲料など 乳製品の値上げ発表相次ぐ",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "明治",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T16:48:00+09:00",
+   "articles": [
+    {
+     "id": "684141778ccb",
+     "title": "ヨーグルトや飲料など 乳製品の値上げ発表相次ぐ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93102",
+     "source": "NHK 経済",
+     "published": "2026-12-17T16:48:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:684141778ccb",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "スーパーホテルが半導体工場需要で出店加速",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "スーパーホテル",
+   "lanes": [
+    "retail_ec"
+   ],
+   "sources": [
+    "ITmedia ビジネス"
+   ],
+   "latest": "2026-12-17T17:00:00+09:00",
+   "articles": [
+    {
+     "id": "c87e12a18962",
+     "title": "半導体工場の「宿泊需要」つかめるか？ 地酒が無料の「スーパーホテル」、広島・熊本・北海道の出店戦略",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/17/news042.html",
+     "source": "ITmedia ビジネス",
+     "published": "2026-12-17T17:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:c87e12a18962",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "SBIホールディングス子会社 地銀提供のシステムに不正アクセス",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "SBIホールディングス",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T17:29:48+09:00",
+   "articles": [
+    {
+     "id": "30c84aae3e3b",
+     "title": "SBIホールディングス子会社 地銀提供のシステムに不正アクセス",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93179",
+     "source": "NHK 経済",
+     "published": "2026-12-17T17:29:48+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:30c84aae3e3b",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "トーガとタビオのコラボソックス第7弾発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "タビオ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T17:32:04+09:00",
+   "articles": [
+    {
+     "id": "7277efdc272a",
+     "title": "トーガ × タビオ第7弾 ウエスタンモチーフをあしらったアメリブソックスなど4型",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/toga-tabio-7/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T17:32:04+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:7277efdc272a",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "トランジットHDなど3社が中華レストラン事業へ",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "トランジットホールディングス",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T17:40:22+09:00",
+   "articles": [
+    {
+     "id": "34c56f4bd0d6",
+     "title": "トランジットHDなど3社がタッグ 本格中華レストランブランド立ち上げへ",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/transit-joint-venture/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T17:40:22+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:34c56f4bd0d6",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ゴールドウインが富山の大規模施設開業を延期",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "ゴールドウイン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T17:43:43+09:00",
+   "articles": [
+    {
+     "id": "1cb52454ad0e",
+     "title": "ゴールドウインが富山に建設中の大規模アウトドア施設の開業を延期 中東情勢の影響を受け",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/goldwin-project-delay/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T17:43:43+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:1cb52454ad0e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "サンキュロがディズニー限定スエットを発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "サンキュロ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T18:00:00+09:00",
+   "articles": [
+    {
+     "id": "ca6ccba53e51",
+     "title": "ディズニー作品「ミッキーのお化け退治」をモチーフにした限定スエットが「サンキュロ」から20枚限定で発売 ディズニー古着のセールも実施",
+     "url": "https://www.wwdjapan.com/articles/2577680",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T18:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:ca6ccba53e51",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ローン借入額など情報漏えいのおそれ 全銀協の会長が陳謝",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T18:09:45+09:00",
+   "articles": [
+    {
+     "id": "980a0773c62f",
+     "title": "ローン借入額など情報漏えいのおそれ 全銀協の会長が陳謝",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93241",
+     "source": "NHK 経済",
+     "published": "2026-12-17T18:09:45+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:980a0773c62f",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "相澤陽介の新ブランド「スタクティス」始動",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "スタクティス",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T18:28:57+09:00",
+   "articles": [
+    {
+     "id": "41caaf2aebd0",
+     "title": "相澤陽介が手掛ける新ブランド「スタクティス」が始動 27年1月にパリでコレクションを披露",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/stactis-launch-paris/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T18:28:57+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:41caaf2aebd0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "日中経済協会が来年3月に北京訪問団を派遣",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T18:31:00+09:00",
+   "articles": [
+    {
+     "id": "f57ff8db013e",
+     "title": "日中経済協会訪問団 日商小林会頭 経済面から関係改善に意欲",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93230",
+     "source": "NHK 経済",
+     "published": "2026-12-17T18:31:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:f57ff8db013e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "ソニー銀行",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T18:39:01+09:00",
+   "articles": [
+    {
+     "id": "bda740778d3e",
+     "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T18:39:01+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:bda740778d3e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "伊藤忠テクノソリューションズのクラウドで認証情報漏えい",
+   "why": "",
+   "tags": [
+    "セキュリティ"
+   ],
+   "company": "伊藤忠テクノソリューションズ",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T18:48:23+09:00",
+   "articles": [
+    {
+     "id": "12b5d8311ce0",
+     "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T18:48:23+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:12b5d8311ce0",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ストーンアイランドのキャンペーンに鈴木敏夫を起用",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "ストーンアイランド",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T19:00:00+09:00",
+   "articles": [
+    {
+     "id": "7276928141b4",
+     "title": "スタジオジブリの鈴木敏夫が「ストーンアイランド」のキャンペーンに登場 「死ぬまでStone Islandを着つづけます」",
+     "url": "https://www.wwdjapan.com/articles/2577617",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T19:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:7276928141b4",
+   "theme": "ストーンアイランドキャンペーン"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ストーンアイランド、鈴木敏夫をヴィジュアルに起用",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "ストーンアイランド",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T19:00:00+09:00",
+   "articles": [
+    {
+     "id": "7c97b16f995f",
+     "title": "ストーンアイランド、キャンペーンヴィジュアルにスタジオジブリの鈴木敏夫を起用",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/stone-island-27ss-toshio-suzuki/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T19:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:7c97b16f995f",
+   "theme": "ストーンアイランドキャンペーン"
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "小髙真理がニットで叶えるデイリーウェア",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T19:00:00+09:00",
+   "articles": [
+    {
+     "id": "b7662b382099",
+     "title": "今週のポッドキャスト | \"おしゃれは我慢\"を変える小髙真理がニットで叶える、心躍るデイリーウェア",
+     "url": "https://www.fashionsnap.com/podcast/fstore-004/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T19:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:b7662b382099",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "2027年の株式市場とAIバブルの行方",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-17T19:00:00+09:00",
+   "articles": [
+    {
+     "id": "75b05fba45a7",
+     "title": "【2027年の株式市場】AIバブル「崩壊」の行き着く先／エヌビディアがもう「取り戻せないもの」／オープンAIの価値は「ゼロに」？ ／「夢見る自転車操業」の終焉／ファン氏は今後もトランプ追及材料に",
+     "url": "https://toyokeizai.net/articles/-/967921?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-17T19:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:75b05fba45a7",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "旧原宿駅外観を再現する商業施設が2027年4月開業",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "JR東日本",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T19:00:55+09:00",
+   "articles": [
+    {
+     "id": "b3895571e714",
+     "title": "旧原宿駅の外観を再現する商業施設が2027年4月に開業 5店舗が入居",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/harajuku-new-commercial-facility/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T19:00:55+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:b3895571e714",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "バッファローが外付けSSD最大6割値下げ",
+   "why": "",
+   "tags": [
+    "税・価格"
+   ],
+   "company": "バッファロー",
+   "lanes": [
+    "it_sec"
+   ],
+   "sources": [
+    "ITmedia NEWS"
+   ],
+   "latest": "2026-12-17T19:03:13+09:00",
+   "articles": [
+    {
+     "id": "d2e18375713e",
+     "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
+     "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
+     "source": "ITmedia NEWS",
+     "published": "2026-12-17T19:03:13+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:d2e18375713e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "メルカリが2026年トレンドワードを発表",
+   "why": "",
+   "tags": [
+    "トレンド"
+   ],
+   "company": "メルカリ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T19:09:05+09:00",
+   "articles": [
+    {
+     "id": "a7a45eefa412",
+     "title": "ファッションでは「アディダス」がトップ メルカリが26年のトレンドワードを発表",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/mercari-trend-2026/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T19:09:05+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:a7a45eefa412",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "政府がデータセンター整備の行動計画を公表",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T19:40:00+09:00",
+   "articles": [
+    {
+     "id": "fb449cbc58db",
+     "title": "政府 データセンターの円滑な整備に向け行動計画を公表",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93318",
+     "source": "NHK 経済",
+     "published": "2026-12-17T19:40:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:fb449cbc58db",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "金融庁がタマホーム問題を受け損保協会に点検要請",
+   "why": "",
+   "tags": [
+    "制度・法令"
+   ],
+   "company": "タマホーム",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T19:43:00+09:00",
+   "articles": [
+    {
+     "id": "c08d43902cfd",
+     "title": "金融庁 タマホームの問題受けて損保協会に点検求める",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93322",
+     "source": "NHK 経済",
+     "published": "2026-12-17T19:43:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:c08d43902cfd",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "資生堂「アネッサ」が2027年3月に欧州進出",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "資生堂",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T19:47:01+09:00",
+   "articles": [
+    {
+     "id": "d05f583f4b71",
+     "title": "資生堂「アネッサ」が欧州進出 2027年3月にスペイン、イタリア、フランスで展開",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/anessa-global/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T19:47:01+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:d05f583f4b71",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "東証が取引時間拡大ニーズ検討の会議体を設置へ",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "東京証券取引所",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T19:57:00+09:00",
+   "articles": [
+    {
+     "id": "c75f34f789f2",
+     "title": "東京証券取引所 取引時間拡大ニーズ検討で会議体設置へ",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93312",
+     "source": "NHK 経済",
+     "published": "2026-12-17T19:57:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:c75f34f789f2",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "「ニコ」のユーカリイヤリング紹介",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ニコ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T20:00:00+09:00",
+   "articles": [
+    {
+     "id": "73221ae608bf",
+     "title": "【マイスタンダード】繊細な葉の重なりで装いを彩る、「ニコ」のユーカリイヤリング",
+     "url": "https://www.fashionsnap.com/article/mystandard-nico-eucalyptus-earrings/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T20:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:73221ae608bf",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "漂流音楽が5周年記念イベントを2月20日に開催",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T20:00:00+09:00",
+   "articles": [
+    {
+     "id": "75f1029be47e",
+     "title": "インディペンデント音楽メディア「漂流音楽」が5周年記念イベントを27年2月20日に渋谷で開催 maya ongaku、DONGURIZU、w.a.uらが出演 ZINE第5弾も発売",
+     "url": "https://www.wwdjapan.com/articles/2577792",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T20:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:75f1029be47e",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "プルデンシャル生命の不適切金銭受領が62億円に",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "プルデンシャル生命",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T20:09:00+09:00",
+   "articles": [
+    {
+     "id": "1c3b2bb6b0de",
+     "title": "プルデンシャル生命 不適切な金銭受領が62億円に",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93316",
+     "source": "NHK 経済",
+     "published": "2026-12-17T20:09:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:1c3b2bb6b0de",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ゴールドウイン、富山の施設開業を2度目の延期",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "ゴールドウイン",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T20:55:00+09:00",
+   "articles": [
+    {
+     "id": "9b25f091931f",
+     "title": "ゴールドウイン、富山県で建設中の「プレイアースパーク」 2度目の開業延期",
+     "url": "https://www.wwdjapan.com/articles/2578001",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T20:55:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:9b25f091931f",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "Stray Kidsが渋谷109の冬セールに登場",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "SHIBUYA109エンタテイメント",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T21:10:00+09:00",
+   "articles": [
+    {
+     "id": "004992f6c331",
+     "title": "Stray Kidsが渋谷109の冬セールに降臨 ポップアップは全国4都市、限定カフェも",
+     "url": "https://www.wwdjapan.com/articles/2577959",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T21:10:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:004992f6c331",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか",
+   "why": "",
+   "tags": [
+    "セキュリティ",
+    "EC・販促"
+   ],
+   "company": "シロ",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T21:31:43+09:00",
+   "articles": [
+    {
+     "id": "a4dcd352edaf",
+     "title": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93360",
+     "source": "NHK 経済",
+     "published": "2026-12-17T21:31:43+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:a4dcd352edaf",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "サカイのグループ会社が上目黒にカフェをオープン",
+   "why": "",
+   "tags": [
+    "出店・閉店"
+   ],
+   "company": "サカイ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-17T22:00:00+09:00",
+   "articles": [
+    {
+     "id": "ef8497802db4",
+     "title": "「サカイ」のグループ会社が上目黒にカフェ 関祐介が内装、ユージーン・ワンが食器をデザイン",
+     "url": "https://www.wwdjapan.com/articles/2578028",
+     "source": "WWDJAPAN",
+     "published": "2026-12-17T22:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:ef8497802db4",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "タナカが旗艦店でサンクスギビングイベント開催",
+   "why": "",
+   "tags": [
+    "EC・販促"
+   ],
+   "company": "タナカ",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-17T22:39:11+09:00",
+   "articles": [
+    {
+     "id": "203595a9d946",
+     "title": "タナカが旗艦店でサンクスギビングイベント開催 パリコレ控え「後悔ないようやり切る」",
+     "url": "https://www.fashionsnap.com/article/2026-12-17/tanaka-thanks-giving/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-17T22:39:11+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:203595a9d946",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "EUがTikTokに中毒性のある設計で制裁金",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "TikTok",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T22:47:37+09:00",
+   "articles": [
+    {
+     "id": "134d0534ecf9",
+     "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93347",
+     "source": "NHK 経済",
+     "published": "2026-12-17T22:47:37+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:134d0534ecf9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "コナミスポーツ 旧オンラインショップでカード番号など流出",
+   "why": "",
+   "tags": [
+    "セキュリティ",
+    "EC・販促"
+   ],
+   "company": "コナミスポーツ",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-17T23:22:06+09:00",
+   "articles": [
+    {
+     "id": "7758eba36584",
+     "title": "コナミスポーツ 旧オンラインショップでカード番号など流出",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93385",
+     "source": "NHK 経済",
+     "published": "2026-12-17T23:22:06+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:7758eba36584",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "クリニークが花モチーフの限定コスメ発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "クリニーク",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-18T00:00:00+09:00",
+   "articles": [
+    {
+     "id": "d26f703311cc",
+     "title": "【2027年春コスメ】「クリニーク」が花をモチーフにした限定デザインのチーク・リップを発売 鮮やかな発色の限定カラー",
+     "url": "https://www.wwdjapan.com/articles/2561704",
+     "source": "WWDJAPAN",
+     "published": "2026-12-18T00:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:d26f703311cc",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ディプティックから限定キャンドル発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ディプティック",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-18T00:00:00+09:00",
+   "articles": [
+    {
+     "id": "9cc6a029f2ce",
+     "title": "「ディプティック」からグルメキャンドル“アマンド”が登場 フランス伝統菓子のガレット・デ・ロアに着想",
+     "url": "https://www.wwdjapan.com/articles/2565955",
+     "source": "WWDJAPAN",
+     "published": "2026-12-18T00:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:9cc6a029f2ce",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ディオールが春コレクションを2027年1月1日に発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ディオール",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "WWDJAPAN"
+   ],
+   "latest": "2026-12-18T00:00:00+09:00",
+   "articles": [
+    {
+     "id": "12c583567ec9",
+     "title": "「ディオール」の春コレクションは黄色い花々に着想 リップやアイシャドウパレットの限定色を用意",
+     "url": "https://www.wwdjapan.com/articles/2577596",
+     "source": "WWDJAPAN",
+     "published": "2026-12-18T00:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:12c583567ec9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "マッドハッピーがパラシュートと協業しホームコレクション発売",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "マッドハッピー",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-18T00:00:00+09:00",
+   "articles": [
+    {
+     "id": "2252d15ac570",
+     "title": "マッドハッピーが「パラシュート」と協業、初のホームコレクションを発売",
+     "url": "https://www.fashionsnap.com/article/2026-12-18/madhappy-parachute-sleep-collection/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-18T00:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:2252d15ac570",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ディオールから新リップとフレグランス登場",
+   "why": "",
+   "tags": [
+    "新商品・サービス"
+   ],
+   "company": "ディオール",
+   "lanes": [
+    "industry"
+   ],
+   "sources": [
+    "FASHIONSNAP"
+   ],
+   "latest": "2026-12-18T00:00:31+09:00",
+   "articles": [
+    {
+     "id": "c574ac663aaa",
+     "title": "「ディオール アディクト」から新リップマキシマイザーとフレグランスが登場",
+     "url": "https://www.fashionsnap.com/article/2026-12-18/dior-addict-new/",
+     "source": "FASHIONSNAP",
+     "published": "2026-12-18T00:00:31+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:c574ac663aaa",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "円相場 小幅に値下がり“積極的な取引 控えられた”",
+   "why": "",
+   "tags": [
+    "為替・金利"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-18T00:46:38+09:00",
+   "articles": [
+    {
+     "id": "5c0ef53c1c8d",
+     "title": "円相場 小幅に値下がり“積極的な取引 控えられた”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93274",
+     "source": "NHK 経済",
+     "published": "2026-12-18T00:46:38+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:5c0ef53c1c8d",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "相鉄線鶴ケ峰駅付近の連続立体交差事業",
+   "why": "",
+   "tags": [
+    "その他"
+   ],
+   "company": "相鉄",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-18T04:30:00+09:00",
+   "articles": [
+    {
+     "id": "7daa206f4ae9",
+     "title": "相鉄｢電車が走る線路の下｣で進む大工事の今後 姿は見えない｢巨大シールドマシン｣が地中を掘削",
+     "url": "https://toyokeizai.net/articles/-/967577?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-18T04:30:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:7daa206f4ae9",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+   "why": "",
+   "tags": [
+    "為替・金利"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "NHK 経済"
+   ],
+   "latest": "2026-12-18T04:40:22+09:00",
+   "articles": [
+    {
+     "id": "4fb9646dfb7c",
+     "title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
+     "source": "NHK 経済",
+     "published": "2026-12-18T04:40:22+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:4fb9646dfb7c",
+   "theme": ""
+  },
+  {
+   "story": "",
+   "level": "B",
+   "summary": "ふるさと納税1人当たり寄附額ランキング",
+   "why": "",
+   "tags": [
+    "消費・市況"
+   ],
+   "company": "",
+   "lanes": [
+    "economy"
+   ],
+   "sources": [
+    "東洋経済オンライン"
+   ],
+   "latest": "2026-12-18T05:00:00+09:00",
+   "articles": [
+    {
+     "id": "a1eee378bbd0",
+     "title": "トップは40万円超！｢ふるさと納税の1人当たり寄附額｣市区町村ランキング…3位は長野県軽井沢町､2位は東京都渋谷区､1位は？",
+     "url": "https://toyokeizai.net/articles/-/967872?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+     "source": "東洋経済オンライン",
+     "published": "2026-12-18T05:00:00+09:00",
+     "level": "B"
+    }
+   ],
+   "key": "2026-12-18:a1eee378bbd0",
+   "theme": ""
+  }
+ ],
+ "c_items": [
+  {
+   "t": "今や蜜芋ブームの主役なのに｢べちゃべちゃしてダメ｣と酷評の過去…干し芋で常識を変えた革命児《べにはるか》の軌跡",
+   "u": "https://toyokeizai.net/articles/-/967431?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T07:00:00+09:00"
+  },
+  {
+   "t": "｢舐めすぎちゃうか｣｢芸人さんに対して｣丸山隆平の\"K批判\"が物議→番組を観ればわかる\"ただの悪口\"とは言えない背景",
+   "u": "https://toyokeizai.net/articles/-/967740?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T07:15:00+09:00"
+  },
+  {
+   "t": "まだ間に合う！最終回刑事ドラマ『ボーダーズ』『ダウト』の見どころ､浅見光彦が\"集結\"も⋯『相棒』亀山は本当に卒業か",
+   "u": "https://toyokeizai.net/articles/-/967711?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T07:30:00+09:00"
+  },
+  {
+   "t": "え､それやりすぎでは？ 初デートで腕を組み､手をつなぎ…40代女性が見せた大胆行動 婚活中のスキンシップが難しいワケ",
+   "u": "https://toyokeizai.net/articles/-/967169?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T08:00:00+09:00"
+  },
+  {
+   "t": "｢ひとりっ子はワガママで自己中｣という\"罪深い思い込み\"はなぜ広まったのか､研究から検証する《ひとりっ子への偏見》",
+   "u": "https://toyokeizai.net/articles/-/967123?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T08:45:00+09:00"
+  },
+  {
+   "t": "｢大酒飲み｣の遺体を解剖すると何が見えるのか…法医学者が明かすアルコールの\"本当の恐ろしさ\"",
+   "u": "https://toyokeizai.net/articles/-/967618?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T09:30:00+09:00"
+  },
+  {
+   "t": "ストリートスタイル: Job: モデル",
+   "u": "https://www.fashionsnap.com/streetstyle/2026-12-17/552057/",
+   "lane": "industry",
+   "date": "2026-12-17T10:00:59+09:00"
+  },
+  {
+   "t": "自衛官ら5人逮捕でも収束しない…隊員の｢私的訓練での死亡事件｣が､文民統制まで揺るがす《国家の重大事》であるワケ",
+   "u": "https://toyokeizai.net/articles/-/967878?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T14:35:00+09:00"
+  },
+  {
+   "t": "自衛官｢拷問訓練｣で高市政権\"最大の危機\"のはずが… 動きたくても動けない野党｢小沢新党ショック｣の深刻すぎる波紋",
+   "u": "https://toyokeizai.net/articles/-/967899?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "lane": "economy",
+   "date": "2026-12-17T17:00:00+09:00"
+  },
+  {
+   "t": "自動運転「レベル4」へ 国交相が普及の取り組み加速化を指示",
+   "u": "https://news.web.nhk/newsweb/na/nd-20261217de93008",
+   "lane": "economy",
+   "date": "2026-12-17T19:07:27+09:00"
+  },
+  {
+   "t": "アメリカ議会上院 中国車などの販売・製造 禁止法案を可決",
+   "u": "https://news.web.nhk/newsweb/na/nd-20261217de93012",
+   "lane": "economy",
+   "date": "2026-12-17T19:30:37+09:00"
+  }
+ ],
+ "items": [
+  {
+   "id": "62bfa8e3e911",
+   "title": "アメリカ議会上院 中国車などの販売・製造 禁止法案を可決",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93012"
+  },
+  {
+   "id": "76b05ea053d3",
+   "title": "自動運転「レベル4」へ 国交相が普及の取り組み加速化を指示",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93008"
+  },
+  {
+   "id": "22fb4d3ced03",
+   "title": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300"
+  },
+  {
+   "id": "1ee5d7526a3a",
+   "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/"
+  },
+  {
+   "id": "35b24481b6e8",
+   "title": "高市首相 東京と地方の税収格差 自民党内の検討状況報告受ける",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93164"
+  },
+  {
+   "id": "6465cf5cb9a7",
+   "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
+  },
+  {
+   "id": "5acc8ead75f9",
+   "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/"
+  },
+  {
+   "id": "1c271b206d4c",
+   "title": "今年度の国の税収 初めて90兆円を超える見通し",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92987"
+  },
+  {
+   "id": "a809e9845380",
+   "title": "日銀 きょう金融政策決定会合2日目 利上げを決定か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415"
+  },
+  {
+   "id": "4fb9646dfb7c",
+   "title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380"
+  },
+  {
+   "id": "5c0ef53c1c8d",
+   "title": "円相場 小幅に値下がり“積極的な取引 控えられた”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93274"
+  },
+  {
+   "id": "7758eba36584",
+   "title": "コナミスポーツ 旧オンラインショップでカード番号など流出",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93385"
+  },
+  {
+   "id": "a4dcd352edaf",
+   "title": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93360"
+  },
+  {
+   "id": "12b5d8311ce0",
+   "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/"
+  },
+  {
+   "id": "bda740778d3e",
+   "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/"
+  },
+  {
+   "id": "980a0773c62f",
+   "title": "ローン借入額など情報漏えいのおそれ 全銀協の会長が陳謝",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93241"
+  },
+  {
+   "id": "30c84aae3e3b",
+   "title": "SBIホールディングス子会社 地銀提供のシステムに不正アクセス",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93179"
+  },
+  {
+   "id": "3f586479dca6",
+   "title": "日銀金融政策決定会合始まる ことし3回目の利上げか最終判断へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93129"
+  },
+  {
+   "id": "684141778ccb",
+   "title": "ヨーグルトや飲料など 乳製品の値上げ発表相次ぐ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93102"
+  },
+  {
+   "id": "c2777d53f05d",
+   "title": "青山商事が新作アウター「着るおひさま」を発売 軽さと暖かさを両立",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/aoyama-ohisama-2way/"
+  },
+  {
+   "id": "fbac1c4560a6",
+   "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/"
+  },
+  {
+   "id": "c79be154357a",
+   "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/"
+  },
+  {
+   "id": "1f79dd68c23b",
+   "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/"
+  },
+  {
+   "id": "5298ac6296da",
+   "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/"
+  },
+  {
+   "id": "73221ae608bf",
+   "title": "【マイスタンダード】繊細な葉の重なりで装いを彩る、「ニコ」のユーカリイヤリング",
+   "url": "https://www.fashionsnap.com/article/mystandard-nico-eucalyptus-earrings/"
+  },
+  {
+   "id": "a7a45eefa412",
+   "title": "ファッションでは「アディダス」がトップ メルカリが26年のトレンドワードを発表",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/mercari-trend-2026/"
+  },
+  {
+   "id": "41caaf2aebd0",
+   "title": "相澤陽介が手掛ける新ブランド「スタクティス」が始動 27年1月にパリでコレクションを披露",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/stactis-launch-paris/"
+  },
+  {
+   "id": "b658c827778c",
+   "title": "ヨーク、ザ トウキョウ、プラス フェニックスがトリプルコラボ アウター2型を発売",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/yoke-the-tokyo-phenix/"
+  },
+  {
+   "id": "8dbe44247070",
+   "title": "「アグ」がヴォートレイル ファッションアカデミーと協業 学生によるアップサイクル作品28点を発表",
+   "url": "https://www.wwdjapan.com/articles/2577464"
+  },
+  {
+   "id": "75d9c77b9a19",
+   "title": "「ザラ」擁するインディテックス、LVMHから欧州時価総額トップの座を奪還 約10年ぶり",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/inditex-market-capitalization/"
+  },
+  {
+   "id": "0558ca89693d",
+   "title": "「オン」が2027年“未年”限定コレクションを発売 羊ロゴを配したシューズやウエアが登場",
+   "url": "https://www.wwdjapan.com/articles/2577100"
+  },
+  {
+   "id": "ec22ff3d6145",
+   "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/"
+  },
+  {
+   "id": "07a2e1fe12e2",
+   "title": "オンが未年限定コレクション発売 ランニングシューズからライフスタイルアパレルまで",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/on-atmos/"
+  },
+  {
+   "id": "ed4f8490e57a",
+   "title": "ヴァージル・アブローの回顧展「THE CODES」がNYで開幕 アーカイブ約1000点を展示",
+   "url": "https://www.wwdjapan.com/articles/2576506"
+  },
+  {
+   "id": "ca33338c5404",
+   "title": "NEC、AIで働き方が“激変” 長田CHROが語る「人的資本経営」の現在地",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news034.html"
+  },
+  {
+   "id": "a1eee378bbd0",
+   "title": "トップは40万円超！｢ふるさと納税の1人当たり寄附額｣市区町村ランキング…3位は長野県軽井沢町､2位は東京都渋谷区､1位は？",
+   "url": "https://toyokeizai.net/articles/-/967872?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "7daa206f4ae9",
+   "title": "相鉄｢電車が走る線路の下｣で進む大工事の今後 姿は見えない｢巨大シールドマシン｣が地中を掘削",
+   "url": "https://toyokeizai.net/articles/-/967577?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "c574ac663aaa",
+   "title": "「ディオール アディクト」から新リップマキシマイザーとフレグランスが登場",
+   "url": "https://www.fashionsnap.com/article/2026-12-18/dior-addict-new/"
+  },
+  {
+   "id": "d26f703311cc",
+   "title": "【2027年春コスメ】「クリニーク」が花をモチーフにした限定デザインのチーク・リップを発売 鮮やかな発色の限定カラー",
+   "url": "https://www.wwdjapan.com/articles/2561704"
+  },
+  {
+   "id": "9cc6a029f2ce",
+   "title": "「ディプティック」からグルメキャンドル“アマンド”が登場 フランス伝統菓子のガレット・デ・ロアに着想",
+   "url": "https://www.wwdjapan.com/articles/2565955"
+  },
+  {
+   "id": "12c583567ec9",
+   "title": "「ディオール」の春コレクションは黄色い花々に着想 リップやアイシャドウパレットの限定色を用意",
+   "url": "https://www.wwdjapan.com/articles/2577596"
+  },
+  {
+   "id": "2252d15ac570",
+   "title": "マッドハッピーが「パラシュート」と協業、初のホームコレクションを発売",
+   "url": "https://www.fashionsnap.com/article/2026-12-18/madhappy-parachute-sleep-collection/"
+  },
+  {
+   "id": "e6bfb13100c7",
+   "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93377"
+  },
+  {
+   "id": "134d0534ecf9",
+   "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93347"
+  },
+  {
+   "id": "203595a9d946",
+   "title": "タナカが旗艦店でサンクスギビングイベント開催 パリコレ控え「後悔ないようやり切る」",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/tanaka-thanks-giving/"
+  },
+  {
+   "id": "ef8497802db4",
+   "title": "「サカイ」のグループ会社が上目黒にカフェ 関祐介が内装、ユージーン・ワンが食器をデザイン",
+   "url": "https://www.wwdjapan.com/articles/2578028"
+  },
+  {
+   "id": "004992f6c331",
+   "title": "Stray Kidsが渋谷109の冬セールに降臨 ポップアップは全国4都市、限定カフェも",
+   "url": "https://www.wwdjapan.com/articles/2577959"
+  },
+  {
+   "id": "9b25f091931f",
+   "title": "ゴールドウイン、富山県で建設中の「プレイアースパーク」 2度目の開業延期",
+   "url": "https://www.wwdjapan.com/articles/2578001"
+  },
+  {
+   "id": "1c3b2bb6b0de",
+   "title": "プルデンシャル生命 不適切な金銭受領が62億円に",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93316"
+  },
+  {
+   "id": "75f1029be47e",
+   "title": "インディペンデント音楽メディア「漂流音楽」が5周年記念イベントを27年2月20日に渋谷で開催 maya ongaku、DONGURIZU、w.a.uらが出演 ZINE第5弾も発売",
+   "url": "https://www.wwdjapan.com/articles/2577792"
+  },
+  {
+   "id": "ebf48c5f5b77",
+   "title": "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93314"
+  },
+  {
+   "id": "553033395cb4",
+   "title": "東京と地方の税収格差是正 再配分割合を約52％に引き上げへ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
+  },
+  {
+   "id": "c75f34f789f2",
+   "title": "東京証券取引所 取引時間拡大ニーズ検討で会議体設置へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93312"
+  },
+  {
+   "id": "d05f583f4b71",
+   "title": "資生堂「アネッサ」が欧州進出 2027年3月にスペイン、イタリア、フランスで展開",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/anessa-global/"
+  },
+  {
+   "id": "c08d43902cfd",
+   "title": "金融庁 タマホームの問題受けて損保協会に点検求める",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93322"
+  },
+  {
+   "id": "fb449cbc58db",
+   "title": "政府 データセンターの円滑な整備に向け行動計画を公表",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93318"
+  },
+  {
+   "id": "d2e18375713e",
+   "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/"
+  },
+  {
+   "id": "b3895571e714",
+   "title": "旧原宿駅の外観を再現する商業施設が2027年4月に開業 5店舗が入居",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/harajuku-new-commercial-facility/"
+  },
+  {
+   "id": "7276928141b4",
+   "title": "スタジオジブリの鈴木敏夫が「ストーンアイランド」のキャンペーンに登場 「死ぬまでStone Islandを着つづけます」",
+   "url": "https://www.wwdjapan.com/articles/2577617"
+  },
+  {
+   "id": "7c97b16f995f",
+   "title": "ストーンアイランド、キャンペーンヴィジュアルにスタジオジブリの鈴木敏夫を起用",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/stone-island-27ss-toshio-suzuki/"
+  },
+  {
+   "id": "b7662b382099",
+   "title": "今週のポッドキャスト | \"おしゃれは我慢\"を変える小髙真理がニットで叶える、心躍るデイリーウェア",
+   "url": "https://www.fashionsnap.com/podcast/fstore-004/"
+  },
+  {
+   "id": "75b05fba45a7",
+   "title": "【2027年の株式市場】AIバブル「崩壊」の行き着く先／エヌビディアがもう「取り戻せないもの」／オープンAIの価値は「ゼロに」？ ／「夢見る自転車操業」の終焉／ファン氏は今後もトランプ追及材料に",
+   "url": "https://toyokeizai.net/articles/-/967921?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "3af9db24a8c3",
+   "title": "店長の負担を減らして、ブランドの接客力を底上げ 社内トレーナーという選択",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/retail-training-team/"
+  },
+  {
+   "id": "f57ff8db013e",
+   "title": "日中経済協会訪問団 日商小林会頭 経済面から関係改善に意欲",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93230"
+  },
+  {
+   "id": "6f0afa32d93c",
+   "title": "自動車税 EVやハイブリッド車など対象に新たな課税方式導入へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93257"
+  },
+  {
+   "id": "ca6ccba53e51",
+   "title": "ディズニー作品「ミッキーのお化け退治」をモチーフにした限定スエットが「サンキュロ」から20枚限定で発売 ディズニー古着のセールも実施",
+   "url": "https://www.wwdjapan.com/articles/2577680"
+  },
+  {
+   "id": "1cb52454ad0e",
+   "title": "ゴールドウインが富山に建設中の大規模アウトドア施設の開業を延期 中東情勢の影響を受け",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/goldwin-project-delay/"
+  },
+  {
+   "id": "34c56f4bd0d6",
+   "title": "トランジットHDなど3社がタッグ 本格中華レストランブランド立ち上げへ",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/transit-joint-venture/"
+  },
+  {
+   "id": "7277efdc272a",
+   "title": "トーガ × タビオ第7弾 ウエスタンモチーフをあしらったアメリブソックスなど4型",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/toga-tabio-7/"
+  },
+  {
+   "id": "c26e2d5d210e",
+   "title": "「無印良品」が酒類に参入 飲む人にも、飲まない人にも",
+   "url": "https://www.wwdjapan.com/articles/2577663"
+  },
+  {
+   "id": "c87e12a18962",
+   "title": "半導体工場の「宿泊需要」つかめるか？ 地酒が無料の「スーパーホテル」、広島・熊本・北海道の出店戦略",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news042.html"
+  },
+  {
+   "id": "0fd9c8c4073e",
+   "title": "自衛官｢拷問訓練｣で高市政権\"最大の危機\"のはずが… 動きたくても動けない野党｢小沢新党ショック｣の深刻すぎる波紋",
+   "url": "https://toyokeizai.net/articles/-/967899?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "2f2ca905fe7d",
+   "title": "「アルペン」新たな旗艦店は高感度層にフォーカス ハイロックスコーナーを初導入",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/alpen-tokyo-shinjuku-sanchome/"
+  },
+  {
+   "id": "7e678203bd5c",
+   "title": "いすゞ自動車 トラック5車種 約22万台 リコール",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93086"
+  },
+  {
+   "id": "e7a9f4a871d1",
+   "title": "「エテュセ」が水光ドロップラメきらめく、“涙メイク”アイパレットを発売",
+   "url": "https://www.wwdjapan.com/articles/2577644"
+  },
+  {
+   "id": "f2dac169d1d4",
+   "title": "VOTIS 2026AW コレクション",
+   "url": "https://www.fashionsnap.com/collection/votis/2026aw/"
+  },
+  {
+   "id": "c06613ee1084",
+   "title": "「エクセル」が水分感とカバー力を両立する新作ファンデを発売 7年かけて開発した独自技術を採用",
+   "url": "https://www.wwdjapan.com/articles/2577578"
+  },
+  {
+   "id": "4e613c38bcfd",
+   "title": "自衛官ら5人逮捕でも収束しない…隊員の｢私的訓練での死亡事件｣が､文民統制まで揺るがす《国家の重大事》であるワケ",
+   "url": "https://toyokeizai.net/articles/-/967878?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "e10a5d4eac78",
+   "title": "NTTドコモ 11月の3度の通信障害を陳謝 原因や再発防止策を説明",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93022"
+  },
+  {
+   "id": "fafce3c3e0d0",
+   "title": "伊藤潤二×サンリオキャラクターズのポップアップが再び開催 “ギャル富江”などホラーでカワイイアイテム",
+   "url": "https://www.wwdjapan.com/articles/2577542"
+  },
+  {
+   "id": "2178dbda1221",
+   "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/"
+  },
+  {
+   "id": "9fff8bcd4284",
+   "title": "ボルトルーム × マーモット第2弾 アーカイヴモデルを再解釈したダウンなど全3型",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/vaultroom-marmot-collaboration/"
+  },
+  {
+   "id": "3f59ea919c58",
+   "title": "三井不動産が「おせっかいな大家」を自認するワケ 植田俊社長が語ったこと",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html"
+  },
+  {
+   "id": "5b8e7cadb1a1",
+   "title": "ニューバランスがバクラヴァとコラボ 00年代のスニーカーから着想したオリジナルフォルム",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/new-balance-baklava-collaboration/"
+  },
+  {
+   "id": "e007f0c3d9f2",
+   "title": "個人の金融資産 過去最高2522兆円 株式や投資信託等の残高増で",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92928"
+  },
+  {
+   "id": "221eaddabea3",
+   "title": "せいろの下の鍋も活用！ ｢蒸しパンとポトフ風スープ｣が一度に作れる､おもてなしにも便利な二段調理",
+   "url": "https://toyokeizai.net/articles/-/966852?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "4ec54298400b",
+   "title": "韓国発「ローロー」が日本初の常設店を神宮前にオープン NASAとのコラボコレクションも",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/raw-row-new-store/"
+  },
+  {
+   "id": "cab7f97abfff",
+   "title": "株価 1700円以上値上がり 半導体関連銘柄に買い注文",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92880"
+  },
+  {
+   "id": "0caa0b129e10",
+   "title": "おはBiz 12/17 日本郵政・日本郵便“合併検討望ましい”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92811"
+  },
+  {
+   "id": "64c68b48624b",
+   "title": "「アバクロ」が銀座の旗艦店を閉店 国内店舗はアウトレット2店に",
+   "url": "https://www.wwdjapan.com/articles/2577483"
+  },
+  {
+   "id": "6707d0c8ccca",
+   "title": "【2027年春コスメ】オサジ：スキンケアとメイクアップを融合してうるおいや輝きを宿す",
+   "url": "https://www.fashionsnap.com/article/osaji-2027-spring/"
+  },
+  {
+   "id": "9a30e4a71da2",
+   "title": "【2026年下半期 編集部ベストコスメ】“すっぴん見え”に、さようなら。 「ルナソル」のベージュアイパレットで盛る",
+   "url": "https://www.wwdjapan.com/articles/2575932"
+  },
+  {
+   "id": "6c2de227dab6",
+   "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない",
+   "url": "https://toyokeizai.net/articles/-/967705?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "70572968ab4e",
+   "title": "新グレード｢トレイルスポーツ｣追加､｢RS｣にS+シフトを設定…ホンダ｢ヴェゼル｣一部改良でわかるホンダの新戦略",
+   "url": "https://toyokeizai.net/articles/-/967357?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "b7377e96fac1",
+   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+  },
+  {
+   "id": "bd041495cf86",
+   "title": "アルマーニ株15％をロレアルやエシロールなどが取得 独立性は維持",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/armani-loreal-essilorluxottica/"
+  },
+  {
+   "id": "fbae12c8683e",
+   "title": "帰属意識が高い鳥取と､プライベート重視な高知！最新データから紐解く地域別の｢人材採用･定着戦略｣",
+   "url": "https://toyokeizai.net/articles/-/962665?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "3dc66a2e63b6",
+   "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/"
+  },
+  {
+   "id": "95bb12bd8580",
+   "title": "汗のベタつきを低減 花王が撥水性の凹凸塗膜を瞬時に形成する技術を構築",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/kao-ase-tomaku/"
+  },
+  {
+   "id": "d5f59655f47c",
+   "title": "ストリートスタイル: Job: モデル",
+   "url": "https://www.fashionsnap.com/streetstyle/2026-12-17/552057/"
+  },
+  {
+   "id": "11f032c4fa7c",
+   "title": "朝一番にメールをチェックしているのに…いつも仕事が《予定倒れ》に終わってしまう人が知るべき｢根本的な勘違い｣",
+   "url": "https://toyokeizai.net/articles/-/966920?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "542e0940adbe",
+   "title": "日台の窓口機関が技術革新や防災など協力へ対話枠組みを設置",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92804"
+  },
+  {
+   "id": "4e547cd0d5bc",
+   "title": "｢大酒飲み｣の遺体を解剖すると何が見えるのか…法医学者が明かすアルコールの\"本当の恐ろしさ\"",
+   "url": "https://toyokeizai.net/articles/-/967618?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "d9a92f680124",
+   "title": "ディプティックが大英博物館の庭園「センサリー・トレイル」のメインパートナーに",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/diptyque-british-museum/"
+  },
+  {
+   "id": "67414583f9d0",
+   "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/"
+  },
+  {
+   "id": "71236b0f441c",
+   "title": "【2027年春コスメ】クチュールの美学に着想を得た「パルファム ジバンシイ」のスプリングコレクション",
+   "url": "https://www.wwdjapan.com/articles/2577282"
+  },
+  {
+   "id": "b0b71539759b",
+   "title": "｢若手や子どもはデジタルに詳しい｣は危険な思い込み 年齢や学歴ではわからない｢本当の実力｣を見抜く\"4つの問い\"",
+   "url": "https://toyokeizai.net/articles/-/967046?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "593f0664e404",
+   "title": "カシオが2026年「G-SHOCK」人気ランキングを発表、1位は5600シリーズ",
+   "url": "https://www.fashionsnap.com/article/2026-12-17/best-selling-gshock/"
+  },
+  {
+   "id": "51835a27132f",
+   "title": "｢ひとりっ子はワガママで自己中｣という\"罪深い思い込み\"はなぜ広まったのか､研究から検証する《ひとりっ子への偏見》",
+   "url": "https://toyokeizai.net/articles/-/967123?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "e86791d5ab72",
+   "title": "12月が需要ピーク《卵の\"不都合な真実\"》雄のひなは生まれてすぐ｢処分｣される現実…ケージ飼い採卵鶏の｢高い代償｣",
+   "url": "https://toyokeizai.net/articles/-/967367?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "e06b79d6204c",
+   "title": "若手は\"主体性がない\"の正体…｢この形式でよいですか｣｢進めてよいですか｣と聞く部下を量産する上司に欠けた視点",
+   "url": "https://toyokeizai.net/articles/-/966834?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "a65953278e95",
+   "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/"
+  },
+  {
+   "id": "a7c98d157d29",
+   "title": "IHI 航空機エンジン部品試験で社内ルール違反 一部の製造停止",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92788"
+  },
+  {
+   "id": "eadef6d46e7b",
+   "title": "「普通の靴ならムーンスター」を目指して ムーンスター京都店出店の背景とブランドの現在地",
+   "url": "https://www.fashionsnap.com/article/moonstar-kyoto/"
+  },
+  {
+   "id": "a8f46d132ec4",
+   "title": "え､それやりすぎでは？ 初デートで腕を組み､手をつなぎ…40代女性が見せた大胆行動 婚活中のスキンシップが難しいワケ",
+   "url": "https://toyokeizai.net/articles/-/967169?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "b9e69c077743",
+   "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/"
+  },
+  {
+   "id": "8b190fc7dc5f",
+   "title": "国産ゲームが発売1週間で世界販売250万本を突破…｢酒を飲んで吐く｣という異色の作品が爆売れした理由",
+   "url": "https://toyokeizai.net/articles/-/967747?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "f50de3341637",
+   "title": "まだ間に合う！最終回刑事ドラマ『ボーダーズ』『ダウト』の見どころ､浅見光彦が\"集結\"も⋯『相棒』亀山は本当に卒業か",
+   "url": "https://toyokeizai.net/articles/-/967711?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "69095a7d06ee",
+   "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/"
+  },
+  {
+   "id": "28f5d9e72489",
+   "title": "ロレアルがアルマーニの株式10％取得で合意 約40年の提携から経営参画へ",
+   "url": "https://www.wwdjapan.com/articles/2577417"
+  },
+  {
+   "id": "ea86479e8636",
+   "title": "｢舐めすぎちゃうか｣｢芸人さんに対して｣丸山隆平の\"K批判\"が物議→番組を観ればわかる\"ただの悪口\"とは言えない背景",
+   "url": "https://toyokeizai.net/articles/-/967740?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "1ad46bc623b0",
+   "title": "一度トップを降りて現場へ→再びトップに就任 元NY弁護士のAudible日本代表が語る「挫折からの復活劇」",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news018.html"
+  },
+  {
+   "id": "9aaa940d89d8",
+   "title": "「薬を飲んで何とかしろ」――退職代行を「200回」使われた企業の実態と、組織が放置する「小さな王さま」",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news012.html"
+  },
+  {
+   "id": "914c30e0e513",
+   "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html"
+  },
+  {
+   "id": "a8527e70f2ca",
+   "title": "なぜ、三井不動産は「半導体開発」施設を開くのか 都内の新プロジェクト、その狙いは？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html"
+  },
+  {
+   "id": "76b9803d1b1a",
+   "title": "今や蜜芋ブームの主役なのに｢べちゃべちゃしてダメ｣と酷評の過去…干し芋で常識を変えた革命児《べにはるか》の軌跡",
+   "url": "https://toyokeizai.net/articles/-/967431?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+   "id": "df0654c32d53",
+   "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+  },
+  {
+   "id": "05f23f8a2228",
+   "title": "「部下の本音が分からないからAIに聞こう」 その後の“ある行動”を省くとトラブルが3.4倍に、防ぐには？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news015.html"
+  },
+  {
+   "id": "2c9cef0929a0",
+   "title": "セガやカルビー、自治体も参入する「ロブロックス」 いったい何が魅力的なのか？【幹部が語る】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news013.html"
+  },
+  {
+   "id": "fc12fde11f2b",
+   "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+   "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html"
+  }
+ ],
+ "feeds": [
+  {
+   "feed": "wwd",
+   "http": 200,
+   "n": 20
+  },
+  {
+   "feed": "fsnap",
+   "http": 200,
+   "n": 34
+  },
+  {
+   "feed": "g_suit_cos",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_suit_mkt",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_apparel",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_ec",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_ec_platform",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_crm",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_consume",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_post",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "itm_biz",
+   "http": 200,
+   "n": 9
+  },
+  {
+   "feed": "toyokeizai",
+   "http": 200,
+   "n": 20
+  },
+  {
+   "feed": "nhk_econ",
+   "http": 301,
+   "n": 35
+  },
+  {
+   "feed": "g_macro",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_labor",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "jpcert",
+   "http": 200,
+   "n": 26
+  },
+  {
+   "feed": "ipa",
+   "http": 200,
+   "n": 1
+  },
+  {
+   "feed": "itm_news",
+   "http": 200,
+   "n": 18
+  },
+  {
+   "feed": "g_sec",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_rule",
+   "http": 503,
+   "n": 0
+  },
+  {
+   "feed": "g_policy",
+   "http": 503,
+   "n": 0
+  }
+ ],
+ "logs": [
+  "取得 151件 → 新着 130件（直近28時間）",
+  "判定の手本：0件",
+  "quota: used=0 budget_this_run=60",
+  "batch 1: HTTP 503 on gemini-3.5-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "上限：地域0件・レビュー0件・告知等0件・相場コメント0件／大きく報道：なし／地域・海外で数えなかった記事：なし",
+  "enrich: S・A 25話題 本文ok 14／冒頭のみ 11／なし 0（補完 0・まとめ 0）写真 25 196秒",
+  "summary: S→A「IISとASP.NETの脆弱性「NemesIIS」",
+  "summary: S→A「PHPにまた「緊急」脆弱性、17日夜修正版公開へ」",
+  "summary: S→A「PHP「緊急」脆弱性でサービス一時停止、官民に広」",
+  "summary 1: 読めない応答 on gemini-3.5-flash-lite",
+  "summary 1: 読めない応答 on gemini-3.1-flash-lite",
+  "summary 1: 読めない応答 on gemini-3.5-flash-lite",
+  "summary: 23話題（失敗 2・数字の不一致で一部削除 0・Sから下げ 3） AI 12回"
+ ]
+}
