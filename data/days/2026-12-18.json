@@ -33,6 +33,13 @@
    "promo": 0,
    "big": [],
    "not_counted": {}
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 2,
+   "done": 2,
+   "requests": 3,
+   "left": 0
   }
  },
  "counts": {
@@ -365,6 +372,16 @@
    "theme": "不正アクセス全般",
    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004103/10015012/2048",
    "body": "ok",
+   "quick": {
+    "what": "忍者ブログで不正アクセスにより情報流出が発生",
+    "when": "12月14日発表（記事に記載なし）",
+    "me": "自社ECのパスワード管理やセキュリティ体制を確認する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
    "questions": [],
    "todo": false
   },
@@ -398,6 +415,16 @@
    "theme": "不正アクセス全般",
    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004102/10015010/2048",
    "body": "ok",
+   "quick": {
+    "what": "タイムズカー漏えい問題で個人情報保護委員会が行政指導",
+    "when": "12月16日（記事に記載なし）",
+    "me": "自社ECシステムの脆弱性対応や古いフレームワークの有無を点検する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
    "questions": [],
    "todo": false
   },
@@ -4756,6 +4783,11 @@
   "summary 1: 読めない応答 on gemini-3.5-flash-lite",
   "summary 1: 読めない応答 on gemini-3.1-flash-lite",
   "summary 1: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 23話題（失敗 2・数字の不一致で一部削除 0・Sから下げ 3） AI 12回"
+  "summary: 23話題（失敗 2・数字の不一致で一部削除 0・Sから下げ 3） AI 12回",
+  "refill: 要約が欠けた2話題を作り直します（1回目）",
+  "enrich: S・A 2話題 本文ok 2／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 2 3秒",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.1-flash-lite",
+  "summary: 2話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 3回"
  ]
 }
