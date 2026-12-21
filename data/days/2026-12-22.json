@@ -40,6 +40,13 @@
     "不正アクセス全般": 3
    },
    "market": 3
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 2,
+   "done": 2,
+   "requests": 3,
+   "left": 0
   }
  },
  "counts": {
@@ -1238,6 +1245,20 @@
    "theme": "",
    "image": "https://rocket-boys.co.jp/wp-content/uploads/2026/12/nextjs-security-update-8-vulnerabilities-cve-2026-154801.png",
    "body": "ok",
+   "quick": {
+    "what": "Next.jsの脆弱性8件が修正され、更新版が公開された",
+    "when": "2026年12月15日",
+    "me": "自社ECサイトのサーバー環境を確認し、速やかに修正版へ更新する"
+   },
+   "points": [
+    "Next.jsの脆弱性8件が修正され、16.5.2および15.5.31などが公開された",
+    "認証不要のDoS攻撃やVercel認証情報、暗号鍵流出の恐れがある",
+    "セルフホスト環境やApp Router利用環境などが主な対象となる"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
    "questions": [],
    "todo": false
   },
@@ -2251,6 +2272,24 @@
    "theme": "",
    "image": "https://image.itmedia.co.jp/mobile/articles/2612/21/l_asa_PayPay_01.jpg",
    "body": "ok",
+   "quick": {
+    "what": "セブン-イレブンで最大全額還元のPayPayジャンボが実施決定",
+    "when": "2026年12月26日から2027年1月3日まで",
+    "me": "競合動向として把握し、自社の決済・ポイント施策の参考にす"
+   },
+   "points": [
+    "セブン-イレブンで税込700円以上決済すると1等最大全額戻るPayPayジャンボを実施",
+    "1等は決済金額の100%、付与上限は1回および期間あたり10万ポイント",
+    "タバコ購入分やクレジットカード支払いなどはポイント付与対象外"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "販促への影響",
+    "impact": [
+     "ポイント",
+     "競合調査"
+    ]
+   },
    "questions": [],
    "todo": false
   },
@@ -15279,6 +15318,11 @@
   "summary 15: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 15: 読めない応答 on gemini-3.1-flash-lite",
   "summary 16: HTTPError 503 on gemini-3.5-flash-lite",
-  "summary: 80話題（失敗 2・数字の不一致で一部削除 11・Sから下げ 1） AI 48回"
+  "summary: 80話題（失敗 2・数字の不一致で一部削除 11・Sから下げ 1） AI 48回",
+  "refill: 要約が欠けた2話題を作り直します（1回目）",
+  "enrich: S・A 2話題 本文ok 2／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 2 4秒",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.1-flash-lite",
+  "summary: 2話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 3回"
  ]
 }
