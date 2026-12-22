@@ -37,6 +37,13 @@
    "not_counted": {
     "不正アクセス全般": 2
    }
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 1,
+   "done": 1,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
@@ -1644,6 +1651,25 @@
    "theme": "",
    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004275/10015564/2048",
    "body": "ok",
+   "quick": {
+    "what": "AmazonがAIアシスタント「Instinct」と提携し買い物機能を強化",
+    "when": "12月21日（現地時間）",
+    "me": "競合や外部AIによる購買誘導の動向として自社ECの販促・AI活用への影響を注視する"
+   },
+   "points": [
+    "米AmazonがパーソナルAIアシスタント「Instinct」と買い物で提携した",
+    "Instinctでの相談に対し、Amazonの買い物AI「Alexa for Shopping」が商品をお薦めする",
+    "商品の提案と絞り込みをAIが行い、決済はAmazonのアプリやWebサイトで行う",
+    "日本ではInstinct自体は使えるものの今回の連携は利用できない"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "AI連携による買い物機能強化",
+    "impact": [
+     "EC基盤",
+     "競合調査"
+    ]
+   },
    "questions": [],
    "todo": false
   },
@@ -11997,6 +12023,9 @@
   "summary 6: 読めない応答 on gemini-3.1-flash-lite",
   "summary 6: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 10: 読めない応答 on gemini-3.5-flash-lite",
-  "summary: 51話題（失敗 1・数字の不一致で一部削除 1・Sから下げ 1） AI 47回"
+  "summary: 51話題（失敗 1・数字の不一致で一部削除 1・Sから下げ 1） AI 47回",
+  "refill: 要約が欠けた1話題を作り直します（1回目）",
+  "enrich: S・A 1話題 本文ok 1／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 1 2秒",
+  "summary: 1話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
