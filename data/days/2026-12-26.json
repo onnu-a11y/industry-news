@@ -40,6 +40,13 @@
     "消費税減税法案": 1
    },
    "market": 1
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 2,
+   "done": 2,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
@@ -1733,7 +1740,18 @@
    "key": "2026-12-26:91cdeccdaa9d",
    "theme": "",
    "body": "none",
-   "questions": [],
+   "quick": {
+    "what": "来年度は半数超の中小企業が賃上げへ、日商調査",
+    "when": "記事に記載なし",
+    "me": "顧客の所得動向を把握し、客単価や販促施策の価格設定に活かす。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -2051,7 +2069,18 @@
    "theme": "税制改正大綱",
    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97288/20261225de97288_E0000313345_1_l.jpg",
    "body": "partial",
-   "questions": [],
+   "quick": {
+    "what": "政府が来年度の税制改正大綱を閣議決定",
+    "when": "記事に記載なし",
+    "me": "税制改正の内容を確認し、今後の価格設定や店舗・EC運営への影響を把握する。"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -13115,6 +13144,9 @@
   "summary 7: 読めない応答 on gemini-3.1-flash-lite",
   "summary 7: 読めない応答 on gemini-3.5-flash-lite",
   "summary 8: HTTPError 503 on gemini-3.5-flash-lite",
-  "summary: 41話題（失敗 2・数字の不一致で一部削除 4・Sから下げ 2） AI 19回"
+  "summary: 41話題（失敗 2・数字の不一致で一部削除 4・Sから下げ 2） AI 19回",
+  "refill: 要約が欠けた2話題を作り直します（1回目）",
+  "enrich: S・A 2話題 本文ok 0／冒頭のみ 1／なし 1（補完 0・まとめ 0）写真 1 12秒",
+  "summary: 2話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
