@@ -33,6 +33,13 @@
    "promo": 0,
    "big": [],
    "not_counted": {}
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 4,
+   "done": 4,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
@@ -168,6 +175,25 @@
    "theme": "佐川急便を狙った不正アクセスによる情報流出",
    "image": "https://img.biggo.com/TQh4Dn9AftUQb77FPu56iyd95RxG-N8DDP_f29QmwJ8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2FiOGU0NmRkLWI0Y2ItNGI2Zi05NmFjLTA2NzQzMmVlMzJkZF8xNzk4MjgzNTU0X2RlZmF1bHQuanBn.jpg",
    "body": "ok",
+   "quick": {
+    "what": "佐川急便の不正アクセスでZoff等顧客情報流出の可能性",
+    "when": "2026年6月21日から9月30日までの配送分",
+    "me": "配送業者を装った不審な連絡への警戒と、顧客からの問い合わせへの対応準備をする。"
+   },
+   "points": [
+    "佐川急便のお荷物問い合わせサービスが第三者の不正アクセスを受けた",
+    "Zoff、シャープ、東京都などで氏名・住所・電話番号流出の可能性",
+    "クレジットカード情報やパスワードなどは対象外とされている",
+    "佐川急便などを装った不審なメールやSMS、電話に注意が必要"
+   ],
+   "diagram": {
+    "type": "impact",
+    "title": "佐川急便不正アクセスの影響",
+    "impact": [
+     "メルマガ",
+     "競合調査"
+    ]
+   },
    "questions": [],
    "todo": false
   },
@@ -290,6 +316,21 @@
    "theme": "ゆうちょ銀行不正アクセス",
    "image": "https://newsdig.ismcdn.jp/mwimgs/4/4/1200w/img_449d3be6f8906e90c547fd57af92e386386099.jpg",
    "body": "ok",
+   "quick": {
+    "what": "ゆうちょ銀行の国際送金サービスで不正アクセスと情報流出",
+    "when": "2026年12月24日から",
+    "me": "自社の決済システムや顧客データのセキュリティ対策を確認する。"
+   },
+   "points": [
+    "ゆうちょ銀行の国際送金サービスで不正アクセスが発生",
+    "被害拡大防止のため24日からWebサイトを一時停止",
+    "現時点で不正送金は確認されていないが再開時期は未定",
+    "流出件数や具体的な項目は調査中であり対象者には個別通知"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
    "questions": [],
    "todo": false
   },
@@ -345,7 +386,24 @@
    "theme": "スーツ企業の受賞・実績",
    "image": "https://img.sirabee.com/wp-content/uploads/2026/12/sirabee20261221minnnanosuit1.jpg",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "洋服の青山の「みんなのスーツ」が販売数12万着を突破",
+    "when": "記事に記載なし",
+    "me": "低価格帯セットアップの動向を把握し、自社の訴求軸の参考にする。"
+   },
+   "points": [
+    "洋服の青山やSUIT SQUAREで展開する「みんなのスーツ」が12万着突破",
+    "メンズは上下セットで12,980円、サイズはS・M・L展開",
+    "肩パッドや裏地を省きつつ、立体パターンで立体感と快適性を両立",
+    "DIMEトレンド大賞の日用品部門を受賞"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -505,6 +563,20 @@
    "theme": "",
    "image": "https://static.sanyonews.jp/image/article/size1/5/a/2/b/5a2bc15605b97f20a32d2f2791510e99_1.jpg",
    "body": "ok",
+   "quick": {
+    "what": "なにわ男子出演のAOKIフレッシャーズ向け新WEB動画公開",
+    "when": "2026年12月1日から",
+    "me": "競合のフレッシャーズ商戦のタレント起用や特設ページ展開を調査する。"
+   },
+   "points": [
+    "AOKIのキャンペーンキャラクター就任4年目のなにわ男子が出演",
+    "新WEB動画「オトナな一言」が各公式SNSやYouTubeで公開",
+    "特設ページをリニューアルしファーストスーツのおすすめなどを紹介"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": "記事に記載なし"
+   },
    "questions": [],
    "todo": false
   },
@@ -6770,6 +6842,9 @@
   "summary 1: 読めない応答 on gemini-3.1-flash-lite",
   "summary 1: 読めない応答 on gemini-3.5-flash-lite",
   "summary 1: HTTPError 503 on gemini-3.5-flash-lite",
-  "summary: 23話題（失敗 4・数字の不一致で一部削除 1・Sから下げ 1） AI 22回"
+  "summary: 23話題（失敗 4・数字の不一致で一部削除 1・Sから下げ 1） AI 22回",
+  "refill: 要約が欠けた4話題を作り直します（1回目）",
+  "enrich: S・A 4話題 本文ok 4／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 4 19秒",
+  "summary: 4話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
