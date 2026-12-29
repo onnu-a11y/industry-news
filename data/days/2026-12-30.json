@@ -37,6 +37,13 @@
    ],
    "not_counted": {},
    "market": 1
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 3,
+   "done": 3,
+   "requests": 2,
+   "left": 0
   }
  },
  "counts": {
@@ -1043,7 +1050,18 @@
    "theme": "",
    "image": "https://newsdig.ismcdn.jp/mwimgs/2/2/1200w/img_221ead1d62a6fd25751c7437c7317cc4327081.jpg",
    "body": "none",
-   "questions": [],
+   "quick": {
+    "what": "Zoff運営会社で情報流出の可能性",
+    "when": "記事に記載なし",
+    "me": "自社ECのセキュリティ対策状況を再確認する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -1541,7 +1559,19 @@
    "theme": "",
    "image": "https://static.sanyonews.jp/image/article/size1/b/a/c/b/bacbb0da2ffa697b5687019ea95f8c3c_1.jpg",
    "body": "partial",
-   "questions": [],
+   "quick": {
+    "what": "記事に記載なし",
+    "when": "記事に記載なし",
+    "me": "円安抑制による仕入れコストや消費動向の変化を注視する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
+   "questions": [
+    "いつから適用？",
+    "何が決まった？"
+   ],
    "todo": false
   },
   {
@@ -1725,6 +1755,15 @@
    "big": 10,
    "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99254/20261229de99254_E0000322705_1_l.jpg",
    "body": "partial",
+   "quick": {
+    "what": "2026年の情報漏えい件数が8.7億件超に急増",
+    "when": "2026年1月から12月下旬",
+    "me": "年末年始のECサイトのセキュリティ体制を再点検する"
+   },
+   "points": [],
+   "diagram": {
+    "type": "none"
+   },
    "questions": [],
    "todo": false
   },
@@ -5341,6 +5380,10 @@
   "summary 5: 読めない応答 on gemini-3.5-flash-lite",
   "summary 5: 読めない応答 on gemini-3.1-flash-lite",
   "summary 5: HTTPError 503 on gemini-3.5-flash-lite",
-  "summary: 30話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 0） AI 32回"
+  "summary: 30話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 0） AI 32回",
+  "refill: 要約が欠けた3話題を作り直します（1回目）",
+  "enrich: S・A 3話題 本文ok 0／冒頭のみ 2／なし 1（補完 0・まとめ 0）写真 3 16秒",
+  "summary 0: 読めない応答 on gemini-3.5-flash-lite",
+  "summary: 3話題（失敗 0・数字の不一致で一部削除 1・Sから下げ 0） AI 2回"
  ]
 }
