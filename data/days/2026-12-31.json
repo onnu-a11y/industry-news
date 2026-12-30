@@ -38,6 +38,13 @@
     "消費税減税法案": 1
    },
    "market": 1
+  },
+  "refill": {
+   "tries": 1,
+   "targets": 3,
+   "done": 0,
+   "requests": 6,
+   "left": 3
   }
  },
  "counts": {
@@ -7511,6 +7518,12 @@
   "summary 2: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 4: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 4: 読めない応答 on gemini-3.1-flash-lite",
-  "summary: 30話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 3） AI 18回"
+  "summary: 30話題（失敗 3・数字の不一致で一部削除 1・Sから下げ 3） AI 18回",
+  "refill: 要約が欠けた3話題を作り直します（1回目）",
+  "enrich: S・A 3話題 本文ok 3／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 3 4秒",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary 0: 読めない応答 on gemini-3.1-flash-lite",
+  "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
+  "summary: 0話題（失敗 3・数字の不一致で一部削除 0・Sから下げ 0） AI 6回"
  ]
 }
