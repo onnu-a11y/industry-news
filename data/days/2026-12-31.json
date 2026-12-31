@@ -40,11 +40,11 @@
    "market": 1
   },
   "refill": {
-   "tries": 1,
+   "tries": 2,
    "targets": 3,
-   "done": 0,
-   "requests": 6,
-   "left": 3
+   "done": 3,
+   "requests": 1,
+   "left": 0
   }
  },
  "counts": {
@@ -663,6 +663,21 @@
    "theme": "日銀金融政策",
    "image": "https://liv-plus.jp/wp-content/uploads/2026/12/kt-ai-news-56732-20261230000402.jpg",
    "body": "ok",
+   "quick": {
+    "what": "日銀が10月会合の議事要旨を公表、追加利上げ視点が浮き彫りに",
+    "when": "2026年12月23日",
+    "me": "金利上昇による消費・調達コストへの影響を注視する"
+   },
+   "points": [
+    "日銀が2026年12月23日に10月金融政策決定会合の議事要旨を公表",
+    "政策金利を早期に中立水準へ引き上げるべきだとする意見が示されていた",
+    "10月時点での議論の深まりが12月の追加利上げにつながる流れを浮き彫りにした",
+    "住宅ローン金利の上昇や不動産投資の借入コスト増加への注視が必要"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
    "questions": [],
    "todo": false
   },
@@ -742,6 +757,21 @@
    "theme": "",
    "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/bead4b5c-93ce-4a04-a17b-8351ae4ef91e.jpg",
    "body": "ok",
+   "quick": {
+    "what": "ロンハーマンの若年層向けメンズストア「アンダーアール」が事業終了",
+    "when": "2027年1月31日",
+    "me": "競合の動向を把握し、自社のメンズ若年層向け施策に生かす"
+   },
+   "points": [
+    "リトルリーグが運営するコンセプトストア「アンダーアール」が事業終了",
+    "2027年1月31日付で東京・千駄ヶ谷の店舗を閉店しオンライン販売も停止",
+    "若い男性客の取り込みを狙い2024年8月に1号店をオープンしていた",
+    "2025年11月にオープンした大阪・南堀江店はすでに閉店済み"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
    "questions": [],
    "todo": false
   },
@@ -1030,7 +1060,24 @@
    "theme": "パスキー実装調査",
    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004460/10012153/2048",
    "body": "ok",
-   "questions": [],
+   "quick": {
+    "what": "パスキー対応103サイトの検証で全基準を満たしたサイトがゼロと判明",
+    "when": "記事に記載なし",
+    "me": "自社ECの認証システムの実装状況や脆弱性を点検する"
+   },
+   "points": [
+    "ドイツの研究チームがパスキー対応サイトの普及状況と安全性を調査",
+    "検証した103サイト全てでWebAuthnのセキュリティ基準を完全に満たさず",
+    "緊急レベルや重要レベルの脆弱性が多数発見された",
+    "原因の多くはサイト側の不備や不適切な実装によるものだった"
+   ],
+   "diagram": {
+    "type": "none",
+    "title": ""
+   },
+   "questions": [
+    "いつから適用？"
+   ],
    "todo": false
   },
   {
@@ -7524,6 +7571,9 @@
   "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
   "summary 0: 読めない応答 on gemini-3.1-flash-lite",
   "summary 0: HTTPError 503 on gemini-3.5-flash-lite",
-  "summary: 0話題（失敗 3・数字の不一致で一部削除 0・Sから下げ 0） AI 6回"
+  "summary: 0話題（失敗 3・数字の不一致で一部削除 0・Sから下げ 0） AI 6回",
+  "refill: 要約が欠けた3話題を作り直します（2回目）",
+  "enrich: S・A 3話題 本文ok 3／冒頭のみ 0／なし 0（補完 0・まとめ 0）写真 3 4秒",
+  "summary: 3話題（失敗 0・数字の不一致で一部削除 0・Sから下げ 0） AI 1回"
  ]
 }
